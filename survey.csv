@@ -1,0 +1,1260 @@
+Age,Gender,persistent_sadness,family_history,treatment,work_interfere,interest_loss,panic_attacks,self_harm_thoughts,benefits,care_options,wellness_program,seek_help,anonymity,leave,mental_health_consequence,appetite_change,coworkers,supervisor,mental_health_interview,phys_health_interview,mental_vs_physical,obs_consequence,blood_sugar_level,blood_pressure_level
+37,Female,5,No,Yes,Often,1,1,5,Yes,Not sure,No,Yes,Yes,Somewhat easy,No,5,Some of them,Yes,No,Maybe,Yes,No,79,130
+44,M,2,No,No,Rarely,4,5,5,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,3,No,No,No,No,Don't know,No,155,103
+32,Male,5,No,No,Rarely,4,3,3,No,No,No,No,Don't know,Somewhat difficult,No,5,Yes,Yes,Yes,Yes,No,No,142,137
+31,Male,3,Yes,Yes,Often,3,1,1,No,Yes,No,No,No,Somewhat difficult,Yes,2,Some of them,No,Maybe,Maybe,No,Yes,118,112
+31,Male,5,No,No,Never,3,2,2,Yes,No,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Yes,Yes,Yes,Don't know,No,118,131
+33,Male,2,Yes,No,Sometimes,5,3,1,Yes,Not sure,No,Don't know,Don't know,Don't know,No,1,Yes,Yes,No,Maybe,Don't know,No,165,102
+35,Female,1,Yes,Yes,Sometimes,1,1,4,No,No,No,No,No,Somewhat difficult,Maybe,2,Some of them,No,No,No,Don't know,No,79,91
+39,M,1,No,No,Never,4,2,5,No,Yes,No,No,Yes,Don't know,No,3,No,No,No,No,No,No,147,92
+42,Female,2,Yes,Yes,Sometimes,2,3,3,Yes,Yes,No,No,No,Very difficult,Maybe,5,Yes,Yes,No,Maybe,No,No,92,109
+23,Male,5,No,No,Never,1,5,1,Don't know,No,Don't know,Don't know,Don't know,Don't know,No,2,Yes,Yes,Maybe,Maybe,Yes,No,80,138
+31,Male,1,No,Yes,Sometimes,3,1,1,Don't know,No,No,No,Don't know,Don't know,No,4,Some of them,Yes,No,No,Don't know,No,128,92
+29,male,2,No,No,Never,5,3,5,Don't know,Not sure,No,No,Don't know,Don't know,No,4,Yes,Yes,Yes,Yes,Don't know,No,178,108
+42,female,1,Yes,Yes,Sometimes,4,5,2,Yes,Yes,No,No,Don't know,Somewhat difficult,Yes,2,Yes,Yes,Maybe,Maybe,No,Yes,151,95
+36,Male,5,Yes,No,Never,4,5,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,5,Yes,Yes,No,No,Don't know,No,154,137
+27,Male,4,No,No,Never,4,5,1,Don't know,Not sure,Don't know,Don't know,Don't know,Somewhat easy,No,3,Some of them,Some of them,Maybe,Yes,Yes,No,149,124
+29,female,4,Yes,Yes,Rarely,4,1,2,Yes,Not sure,No,No,Don't know,Somewhat easy,No,1,Yes,Some of them,Maybe,Maybe,Don't know,No,157,128
+23,Male,4,No,Yes,Sometimes,3,5,4,Don't know,No,Don't know,Don't know,Don't know,Very easy,Maybe,5,Some of them,No,Maybe,Maybe,No,No,126,126
+32,Male,4,No,Yes,Sometimes,1,5,5,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,5,Some of them,Yes,No,No,No,No,84,123
+46,male,4,Yes,No,Sometimes,5,2,2,Yes,Not sure,Yes,Don't know,Yes,Very easy,No,1,Yes,Yes,No,Yes,Yes,Yes,163,129
+36,Male,1,Yes,No,,3,3,4,No,No,Yes,No,Yes,Somewhat easy,No,5,Some of them,Some of them,Maybe,Maybe,Don't know,No,119,90
+29,Male,5,Yes,Yes,Sometimes,3,3,1,Yes,Yes,No,No,No,Somewhat difficult,Maybe,5,Some of them,Some of them,No,No,No,No,125,134
+31,male,4,No,No,Never,2,3,1,No,No,No,No,Yes,Somewhat difficult,No,5,Some of them,Some of them,No,Maybe,Yes,No,111,127
+46,Male,4,No,Yes,Often,1,2,1,Yes,Yes,No,No,Don't know,Don't know,Maybe,2,Some of them,Yes,No,Maybe,No,No,90,127
+41,Male,2,No,Yes,Never,5,5,5,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,4,No,No,No,Yes,Don't know,No,172,110
+33,male,5,Yes,Yes,Rarely,4,5,3,Yes,Not sure,Don't know,Yes,Yes,Don't know,No,3,Yes,Yes,No,Yes,Don't know,No,156,130
+35,male,2,Yes,Yes,Sometimes,4,2,5,Yes,Yes,No,Don't know,No,Very easy,Yes,4,Some of them,Yes,No,Yes,No,No,141,109
+33,male,1,No,No,,3,5,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,No,No,No,Don't know,No,114,92
+35,Female,5,Yes,Yes,Rarely,5,2,1,Yes,Yes,Don't know,Don't know,Don't know,Don't know,No,4,Yes,Yes,Maybe,Maybe,Yes,No,161,136
+34,male,2,No,Yes,Sometimes,3,4,5,Don't know,Not sure,No,Don't know,Don't know,Somewhat difficult,No,3,Some of them,No,No,No,No,No,130,101
+37,Male,1,No,No,Sometimes,3,3,1,No,No,No,No,Don't know,Very difficult,Yes,4,Some of them,No,No,Maybe,No,No,119,95
+32,Male,4,No,No,Never,3,3,1,No,No,No,No,Don't know,Don't know,Yes,3,Some of them,Some of them,No,Maybe,No,No,120,121
+31,Male,2,Yes,No,Rarely,2,1,3,No,Yes,No,No,Don't know,Somewhat difficult,Yes,1,No,No,No,No,No,Yes,95,101
+30,male,5,Yes,Yes,Sometimes,1,4,4,Don't know,No,No,No,Yes,Somewhat easy,Maybe,1,Some of them,Yes,No,Yes,Don't know,No,80,133
+42,Male,3,Yes,Yes,Sometimes,3,2,2,Yes,Yes,Yes,Yes,Yes,Very easy,Maybe,5,Some of them,Some of them,Maybe,Yes,Don't know,No,131,112
+40,female,1,No,Yes,Sometimes,5,2,3,Yes,Yes,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,Maybe,Yes,No,168,90
+27,Male,5,No,Yes,Rarely,1,1,4,No,Yes,No,No,Don't know,Very easy,No,3,Yes,Yes,Maybe,Maybe,Don't know,No,77,138
+29,Male,3,No,No,Rarely,5,5,3,No,No,No,No,Don't know,Very easy,Yes,1,Some of them,No,No,No,Don't know,No,165,116
+38,Male,2,No,No,,5,1,2,No,Yes,No,No,Don't know,Somewhat easy,Maybe,4,Some of them,Some of them,No,Maybe,No,No,161,103
+50,M,4,No,No,,2,4,1,Yes,Yes,No,Don't know,Don't know,Don't know,No,1,Some of them,Yes,No,Maybe,Don't know,No,100,124
+35,M,3,No,Yes,Rarely,4,5,3,Yes,Yes,No,Yes,Yes,Very easy,No,2,Yes,Yes,Maybe,Maybe,Yes,No,140,117
+24,Male,1,No,Yes,Sometimes,1,1,5,No,No,No,No,Don't know,Don't know,Maybe,2,Some of them,No,No,Yes,No,Yes,88,91
+35,Male,4,No,No,,4,3,4,Yes,Not sure,Don't know,Yes,Don't know,Somewhat difficult,Yes,1,Some of them,No,No,Maybe,Don't know,No,154,128
+27,Male,3,Yes,Yes,Sometimes,4,3,5,No,Yes,No,No,Yes,Very difficult,Maybe,5,Some of them,No,No,No,Yes,No,147,110
+18,Male,4,No,No,Often,2,2,1,No,Not sure,No,No,Don't know,Somewhat difficult,Yes,3,No,Some of them,No,No,No,No,109,125
+30,Male,5,No,Yes,Sometimes,1,4,1,Don't know,No,No,No,Don't know,Don't know,No,2,No,No,No,Maybe,Don't know,No,77,135
+38,Female,4,Yes,Yes,Sometimes,5,3,3,Yes,Yes,No,Yes,Yes,Somewhat easy,No,3,Some of them,Yes,No,No,Yes,No,177,121
+28,Male,4,No,No,,3,3,1,Don't know,Not sure,No,No,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Yes,Don't know,No,119,124
+34,Male,2,No,No,,5,3,3,No,No,No,No,Don't know,Don't know,No,3,Yes,Yes,Maybe,Yes,Don't know,No,169,102
+26,m,2,No,No,Sometimes,4,5,5,No,Yes,Yes,No,Don't know,Don't know,No,3,Yes,Yes,No,No,Yes,No,145,102
+30,male,3,Yes,Yes,Rarely,4,4,2,Yes,No,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Yes,No,No,Don't know,No,156,111
+22,M,5,Yes,Yes,Often,4,2,3,No,Yes,No,No,Yes,Very difficult,Maybe,5,No,No,No,Maybe,Don't know,No,154,133
+33,Male,3,No,No,,1,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Yes,Maybe,Maybe,Don't know,No,91,116
+31,M,2,No,No,,2,5,1,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,1,Some of them,Some of them,Maybe,Maybe,Don't know,No,110,107
+32,Male,4,No,No,Never,3,5,5,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,3,Some of them,Yes,No,No,Don't know,No,121,129
+28,M,5,No,No,,3,4,2,No,No,No,No,Don't know,Don't know,No,5,No,No,No,Maybe,Don't know,No,125,133
+27,Male-ish,5,Yes,Yes,Rarely,1,2,5,Yes,Yes,No,No,Yes,Don't know,Maybe,2,No,No,No,No,Don't know,No,74,136
+32,maile,2,Yes,No,,3,4,4,Don't know,No,No,No,Don't know,Somewhat easy,No,1,Yes,Yes,No,No,Yes,No,130,105
+24,Male,4,Yes,Yes,Sometimes,1,2,1,Don't know,No,No,No,Don't know,Don't know,No,5,Some of them,Yes,Yes,Yes,No,No,87,126
+26,Male,3,No,No,,4,2,4,No,No,No,No,Yes,Somewhat easy,No,3,Some of them,Yes,Maybe,Yes,Don't know,No,152,120
+33,male,3,Yes,Yes,Often,4,3,1,Don't know,No,No,No,No,Somewhat difficult,Yes,1,No,No,No,Maybe,Don't know,No,145,112
+44,Male,2,Yes,Yes,Sometimes,5,5,3,Yes,No,No,Don't know,Don't know,Don't know,Yes,4,Some of them,No,No,Maybe,Don't know,Yes,172,110
+26,Female,1,No,Yes,Sometimes,4,3,5,Don't know,Not sure,Yes,Yes,Yes,Very easy,No,2,Yes,Yes,Maybe,Yes,Yes,No,152,95
+27,Male,2,No,No,Never,2,2,5,Yes,Not sure,No,Yes,Don't know,Somewhat easy,No,5,Yes,Yes,Maybe,Maybe,Yes,No,110,104
+26,Male,3,No,No,,5,3,5,No,No,No,No,Don't know,Very easy,Yes,2,No,No,No,No,No,Yes,177,118
+35,male,5,No,No,Sometimes,3,2,3,Don't know,No,No,No,Don't know,Somewhat easy,No,3,Some of them,Yes,No,Maybe,Don't know,No,115,135
+40,Male,5,Yes,No,Sometimes,2,4,3,Yes,Yes,Yes,Yes,Don't know,Don't know,Yes,3,Some of them,No,No,No,No,Yes,106,134
+23,Female,1,Yes,Yes,Often,5,2,2,No,Not sure,No,No,Don't know,Very easy,No,2,Some of them,Yes,No,Maybe,Yes,No,170,99
+36,M,4,No,No,Sometimes,2,3,5,Yes,No,Don't know,Yes,Don't know,Don't know,Maybe,3,Some of them,Some of them,Maybe,Yes,Yes,No,111,124
+31,Female,1,No,No,,1,2,3,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,Don't know,No,78,94
+34,Male,4,No,No,Rarely,3,2,4,No,No,No,No,Don't know,Don't know,Maybe,4,Some of them,No,No,No,Don't know,No,122,124
+28,m,2,No,No,Never,4,5,2,No,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,158,107
+34,male,3,No,No,Never,1,2,4,Don't know,Not sure,Don't know,Don't know,Don't know,Somewhat easy,No,5,Some of them,Yes,No,No,Don't know,No,91,112
+23,Trans-female,4,No,No,Rarely,3,1,2,Yes,Yes,No,No,Yes,Somewhat difficult,Maybe,2,Yes,Yes,No,No,No,No,121,126
+38,Male,3,No,No,,1,2,4,No,No,No,Don't know,Yes,Somewhat easy,No,2,Some of them,Yes,Maybe,Yes,Yes,No,84,111
+33,Male,5,No,No,Never,4,3,1,Don't know,Not sure,Yes,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,Maybe,Yes,No,146,131
+19,Male,3,No,No,,3,1,1,No,Yes,No,No,No,Somewhat difficult,Yes,4,No,No,No,Maybe,No,No,122,117
+25,Male,5,No,No,,2,2,2,Yes,Yes,Yes,Yes,Don't know,Don't know,No,5,Yes,Yes,Maybe,Yes,Yes,No,106,140
+31,Male,4,Yes,No,Sometimes,2,1,3,No,No,No,No,Yes,Somewhat difficult,No,1,Yes,Yes,Maybe,Maybe,Yes,No,95,122
+32,Male,2,Yes,Yes,Sometimes,3,3,4,No,No,No,No,Don't know,Somewhat difficult,Yes,2,Some of them,No,No,Yes,No,No,132,105
+28,m,4,No,No,Never,4,4,2,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,2,Some of them,Some of them,Maybe,Yes,Yes,No,144,129
+38,Male,3,Yes,No,Sometimes,5,5,1,Yes,Yes,No,Yes,Don't know,Don't know,No,2,Yes,Some of them,Maybe,Maybe,Yes,No,174,110
+23,Male,3,No,No,Never,3,2,2,Yes,Not sure,Yes,Don't know,Don't know,Very easy,No,3,Some of them,Yes,Maybe,Maybe,Yes,No,118,117
+30,male,1,No,No,Never,1,5,3,No,No,No,No,Don't know,Don't know,No,5,Some of them,Yes,No,No,No,No,87,96
+27,Cis Female,1,No,Yes,Often,5,2,3,Yes,Yes,Yes,Yes,Yes,Very easy,Maybe,1,Some of them,Yes,No,Maybe,Yes,No,162,96
+33,Male,3,Yes,No,Never,4,4,4,No,No,No,No,Don't know,Don't know,Yes,5,No,No,No,Maybe,No,No,139,119
+31,Male,1,No,No,,4,3,2,Don't know,Not sure,No,No,Don't know,Don't know,No,4,Some of them,Yes,Maybe,Maybe,No,No,147,99
+39,Male,5,No,Yes,Often,1,4,4,No,No,No,No,Don't know,Very difficult,Maybe,4,Some of them,No,No,Maybe,No,Yes,80,140
+34,female,5,Yes,Yes,Rarely,2,4,4,Yes,Not sure,No,Don't know,Don't know,Don't know,Yes,4,Some of them,Some of them,No,No,Don't know,No,104,133
+29,F,4,No,Yes,Sometimes,4,3,4,Yes,Yes,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,No,Yes,155,125
+32,M,4,No,No,,5,2,3,Don't know,No,No,Don't know,Don't know,Don't know,No,4,Some of them,Some of them,No,No,Don't know,No,162,127
+31,Male,3,No,No,Never,3,3,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,2,Some of them,Yes,No,No,Yes,No,118,120
+40,male,1,No,Yes,Sometimes,5,5,2,No,Yes,No,No,Yes,Very difficult,No,3,Yes,Yes,Yes,Yes,No,No,159,93
+34,Male,2,No,No,,5,5,4,Don't know,No,No,No,Don't know,Somewhat easy,Maybe,4,Some of them,No,No,Maybe,Don't know,No,163,110
+18,something kinda male?,3,No,No,,2,5,1,Yes,Yes,No,No,Yes,Somewhat easy,No,4,Yes,Yes,Yes,Yes,Don't know,No,113,115
+25,F,5,No,Yes,Sometimes,5,1,1,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Yes,No,Maybe,Don't know,No,169,136
+29,male,2,No,No,Never,2,3,5,Don't know,No,No,Don't know,Don't know,Don't know,No,2,Yes,Yes,Maybe,Maybe,No,No,102,101
+24,Male,3,Yes,No,Rarely,2,1,3,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,Maybe,3,Some of them,No,No,Maybe,Don't know,No,96,115
+31,male,2,Yes,Yes,Sometimes,4,4,4,Don't know,No,No,No,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Yes,No,No,145,107
+33,Cis Male,1,No,Yes,Sometimes,4,5,4,No,Yes,No,No,Don't know,Somewhat easy,Maybe,4,Some of them,No,No,Maybe,No,No,140,96
+30,M,1,No,Yes,Often,1,1,4,No,Yes,No,No,Yes,Somewhat easy,No,1,Yes,Yes,Maybe,Maybe,Yes,No,85,95
+26,female,2,Yes,Yes,Sometimes,5,4,2,No,Yes,No,No,No,Very difficult,Yes,3,No,No,No,Maybe,No,Yes,162,108
+44,Female,1,No,No,Never,1,5,1,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,4,No,Some of them,No,No,Don't know,No,92,94
+25,Male,1,Yes,No,,5,5,1,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,1,Some of them,Yes,No,No,Don't know,No,159,93
+33,Male,2,Yes,Yes,Sometimes,1,2,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,70,107
+29,Male,2,No,No,Never,4,1,2,Yes,Not sure,Yes,Don't know,Don't know,Somewhat easy,No,2,Some of them,Yes,No,No,Don't know,No,158,100
+35,Male,3,Yes,No,Rarely,4,5,3,Yes,Not sure,No,No,Yes,Somewhat easy,No,1,Some of them,Yes,No,No,Don't know,No,157,118
+35,M,1,Yes,Yes,Sometimes,4,5,3,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,4,Some of them,Yes,No,Maybe,No,No,156,90
+28,Male,2,Yes,Yes,Rarely,4,3,1,No,No,No,No,No,Don't know,Maybe,3,Yes,Yes,No,No,Don't know,Yes,143,105
+34,m,3,Yes,No,Never,3,5,3,Yes,No,No,No,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,No,122,113
+32,Male,5,No,Yes,Sometimes,4,1,1,Yes,No,Yes,Yes,Yes,Somewhat difficult,Maybe,4,Some of them,Yes,No,Maybe,Yes,No,148,139
+22,Male,4,No,Yes,Sometimes,2,4,1,Yes,Yes,No,Don't know,Yes,Don't know,Yes,3,No,No,No,Yes,No,No,100,122
+28,Male,5,No,Yes,Sometimes,4,1,1,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,5,Some of them,Some of them,No,Maybe,Yes,No,156,134
+45,male,2,Yes,Yes,Rarely,3,5,5,Yes,Yes,No,Yes,Yes,Very easy,No,2,Yes,Yes,Yes,Yes,Yes,No,131,107
+32,Male,3,No,No,Never,3,4,3,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,120,112
+28,male,3,No,No,,3,5,5,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,Don't know,No,126,111
+26,Male,5,No,No,Never,3,3,3,Don't know,No,No,Don't know,Don't know,Very easy,No,4,Some of them,Some of them,No,No,Don't know,Yes,133,135
+21,Male,5,No,No,Often,1,1,2,No,Yes,No,No,Yes,Very difficult,Yes,2,Some of them,Yes,No,Maybe,No,No,74,138
+27,Male,5,No,No,Rarely,1,1,4,Yes,Yes,Yes,Yes,Yes,Very easy,Maybe,4,Some of them,Yes,No,No,Don't know,No,85,139
+18,Male,4,No,Yes,Rarely,2,2,5,No,No,No,No,Yes,Very easy,No,5,Some of them,No,No,No,Don't know,No,97,128
+35,Male,3,No,No,,1,4,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,5,Some of them,Yes,Maybe,Maybe,Don't know,No,82,115
+29,Male,3,No,No,Never,3,1,1,Yes,Yes,No,Yes,Don't know,Don't know,Yes,5,No,No,No,No,Don't know,No,118,117
+25,Male,5,No,No,,4,5,2,Don't know,No,No,No,Don't know,Very easy,No,1,Some of them,Yes,No,No,Don't know,No,144,140
+33,Male,2,Yes,Yes,Sometimes,4,2,5,Don't know,No,Don't know,Don't know,Yes,Very easy,No,1,Yes,Yes,No,Maybe,Yes,No,142,104
+36,Male,2,No,No,Often,3,3,3,Yes,No,No,No,Yes,Don't know,Maybe,5,No,No,No,No,Don't know,No,122,107
+27,Male,5,No,Yes,Never,5,2,5,Yes,Not sure,No,No,Don't know,Very difficult,Maybe,2,Some of them,Yes,No,Maybe,No,Yes,164,135
+27,Male,2,Yes,No,Never,3,3,3,Yes,No,Yes,Yes,Yes,Don't know,Yes,1,Some of them,No,No,Yes,Don't know,No,132,109
+27,Male,2,No,No,,1,3,1,No,No,No,No,Don't know,Don't know,No,2,Some of them,Some of them,No,No,Don't know,No,78,101
+32,M,3,No,Yes,Rarely,4,1,5,Yes,Yes,No,Yes,Yes,Don't know,Yes,5,No,Yes,No,No,Don't know,No,154,118
+31,Male,2,Yes,No,Sometimes,3,3,4,No,No,No,No,Don't know,Somewhat easy,Maybe,2,No,No,No,No,Yes,No,133,106
+19,male,5,No,Yes,Sometimes,4,4,4,Don't know,No,No,No,Don't know,Somewhat easy,Yes,1,Some of them,No,No,No,Don't know,No,140,135
+33,Male,5,Yes,Yes,Sometimes,3,5,5,Yes,Yes,No,No,Don't know,Very easy,Maybe,4,Yes,Some of them,No,Yes,No,No,132,136
+32,male,2,No,No,Rarely,3,2,1,No,Yes,No,No,Don't know,Very difficult,Maybe,1,Yes,Some of them,No,Yes,Don't know,No,131,105
+27,Male,3,No,No,Never,1,5,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Yes,Yes,Maybe,Maybe,Don't know,No,80,117
+38,Male,5,No,No,,3,5,2,No,Yes,No,No,Yes,Somewhat easy,No,1,Yes,Yes,Maybe,Yes,No,No,132,140
+24,Male,4,No,Yes,Never,4,5,5,Don't know,No,No,No,Don't know,Don't know,No,4,Some of them,Yes,Maybe,Yes,Don't know,No,158,127
+39,M,2,No,No,Never,2,2,1,No,No,No,No,Don't know,Don't know,Yes,3,No,No,No,No,Don't know,No,103,100
+28,Male,3,No,No,Never,4,5,3,Don't know,No,No,No,Yes,Very easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,136,120
+39,Male,4,No,Yes,Often,1,3,4,Yes,Not sure,No,No,Don't know,Somewhat easy,No,2,Yes,Yes,No,No,Don't know,No,73,121
+29,Female,4,No,No,,2,1,1,Don't know,No,No,Don't know,Don't know,Somewhat easy,Maybe,2,Some of them,No,No,No,Don't know,No,108,123
+22,m,1,No,No,,3,2,1,Don't know,No,Don't know,No,Don't know,Somewhat easy,No,1,Some of them,Some of them,No,No,Don't know,No,118,91
+38,Male,2,Yes,Yes,Sometimes,5,4,5,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,Yes,No,No,Don't know,No,179,105
+37,Male,5,No,Yes,Sometimes,2,1,1,No,Yes,Yes,Yes,Yes,Very difficult,Yes,3,Some of them,No,No,Maybe,Yes,No,93,133
+35,M,2,No,No,Never,2,3,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Yes,1,Some of them,No,No,Maybe,Don't know,No,100,102
+-29,Male,2,No,No,,3,4,5,Yes,No,Don't know,Yes,Don't know,Don't know,No,3,Some of them,Yes,No,No,Don't know,No,115,105
+30,Female,2,Yes,No,,5,1,4,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,Maybe,Don't know,No,180,106
+37,Male,1,Yes,Yes,Rarely,5,3,3,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,Maybe,4,Some of them,Yes,Maybe,Maybe,Don't know,No,164,99
+24,M,1,No,No,Never,1,2,3,No,No,No,No,Yes,Don't know,Maybe,4,No,Some of them,No,No,Don't know,No,73,97
+23,Male,2,No,No,Sometimes,2,3,4,No,No,No,No,No,Somewhat easy,Yes,5,No,No,No,No,No,No,95,107
+30,male,5,No,Yes,Rarely,5,2,3,No,Yes,Yes,Yes,Don't know,Somewhat easy,Yes,4,Some of them,No,No,No,No,Yes,161,134
+29,Female,1,No,No,,1,5,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,4,No,Some of them,No,Maybe,Don't know,No,76,90
+19,Male,2,Yes,No,,5,1,1,Don't know,Not sure,No,Yes,Yes,Somewhat easy,Maybe,5,Some of them,Some of them,Maybe,Maybe,Don't know,No,164,104
+32,male,1,Yes,No,Never,2,5,4,Don't know,Not sure,No,No,Don't know,Very easy,No,1,Some of them,Some of them,No,Maybe,No,No,101,93
+28,male,3,No,No,Rarely,5,4,4,No,No,No,No,Don't know,Don't know,No,5,Yes,Yes,Maybe,Yes,Yes,No,171,118
+36,Male,2,No,No,Never,2,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Some of them,Maybe,Maybe,Don't know,No,102,102
+37,Male,4,Yes,Yes,Rarely,3,5,1,Yes,Yes,Yes,Yes,Yes,Somewhat difficult,Yes,4,Some of them,No,No,Yes,No,Yes,118,130
+25,Male,3,Yes,Yes,Sometimes,4,1,4,Don't know,No,No,Don't know,Don't know,Somewhat difficult,Maybe,5,Some of them,Some of them,No,Maybe,No,No,143,119
+27,Male,4,Yes,Yes,Sometimes,1,5,4,Don't know,No,No,Don't know,Don't know,Don't know,No,3,No,Some of them,No,Maybe,Don't know,No,84,129
+26,male,4,No,No,Often,3,3,1,Don't know,Not sure,No,No,Don't know,Don't know,Yes,1,Some of them,Yes,No,Maybe,No,No,131,122
+27,male,3,No,Yes,Rarely,3,5,5,No,Yes,No,No,Don't know,Somewhat difficult,Maybe,2,Some of them,Yes,No,No,Don't know,Yes,126,112
+25,Male,5,Yes,Yes,Sometimes,4,5,3,Don't know,Not sure,No,No,Don't know,Very easy,Maybe,3,Some of them,No,No,No,Don't know,Yes,157,133
+36,Male,3,No,Yes,Sometimes,5,3,3,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,5,Some of them,Some of them,No,Maybe,Don't know,Yes,180,114
+25,F,5,Yes,Yes,Sometimes,4,2,4,Yes,No,No,No,Don't know,Don't know,Yes,5,Some of them,Some of them,No,No,Don't know,No,143,138
+31,M,5,No,No,Never,3,1,3,Yes,No,No,Yes,Don't know,Don't know,No,3,Some of them,Some of them,No,No,Don't know,No,115,140
+26,male,3,Yes,No,Rarely,3,1,3,Don't know,No,No,No,Don't know,Don't know,Maybe,5,Some of them,Yes,No,No,Don't know,No,115,120
+33,F,4,Yes,Yes,Sometimes,3,2,2,No,Yes,Yes,Yes,Yes,Very difficult,No,3,Some of them,Yes,No,Yes,Yes,No,116,124
+27,Woman,2,Yes,No,,5,5,5,No,Yes,No,No,Yes,Somewhat easy,No,3,Yes,Yes,No,Maybe,Yes,No,160,103
+34,Male,5,No,No,Never,2,3,5,No,No,No,No,Don't know,Very easy,Maybe,5,Some of them,Some of them,No,Maybe,Don't know,No,105,131
+42,male,4,No,No,,1,3,1,No,Yes,No,No,Don't know,Very difficult,Maybe,4,Yes,Yes,No,Maybe,No,No,88,124
+23,male,5,Yes,No,Sometimes,2,2,4,No,No,No,No,Don't know,Very difficult,Yes,3,No,No,No,Maybe,No,No,107,136
+24,Male,2,No,No,Rarely,1,3,1,Don't know,Not sure,Yes,Don't know,Don't know,Very easy,Maybe,3,Some of them,Some of them,No,Maybe,Don't know,No,72,103
+26,Male,4,No,Yes,Sometimes,1,4,2,Yes,Yes,Don't know,Don't know,Yes,Somewhat easy,No,4,Yes,Yes,No,No,Don't know,No,81,130
+31,Male,3,No,Yes,Often,1,5,5,Don't know,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Yes,No,Maybe,Don't know,No,79,113
+22,M,1,No,Yes,Never,4,4,1,Don't know,Not sure,No,No,Don't know,Very difficult,Yes,3,No,No,Maybe,Maybe,No,No,155,99
+23,Female,1,No,No,,4,4,2,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,Yes,No,Maybe,Yes,No,150,98
+34,Female,3,Yes,Yes,Sometimes,4,5,2,Yes,Yes,Yes,No,Don't know,Somewhat easy,No,1,Some of them,Yes,No,No,No,No,147,118
+31,male,2,No,No,Never,3,3,4,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,1,No,Some of them,No,Maybe,Don't know,No,121,106
+28,Male,1,No,No,,4,5,3,No,Not sure,No,Yes,Yes,Somewhat easy,No,3,Some of them,Some of them,Maybe,Maybe,Yes,No,149,95
+32,Female,3,No,Yes,Often,1,2,3,Yes,Not sure,Don't know,Don't know,Yes,Very easy,No,4,Yes,Yes,No,No,Yes,Yes,87,111
+45,F,4,No,Yes,Sometimes,5,1,5,Yes,No,No,No,Yes,Somewhat difficult,No,5,Yes,Yes,No,No,Yes,No,169,123
+33,Male,2,No,No,,3,3,3,Don't know,No,No,No,Don't know,Very easy,No,2,Yes,Yes,No,Maybe,Don't know,No,125,106
+29,male,5,No,No,Never,5,1,4,No,No,No,No,No,Don't know,Maybe,4,No,Yes,Maybe,Yes,No,No,174,138
+26,f,4,No,No,Sometimes,1,1,1,No,No,No,No,Don't know,Somewhat easy,Maybe,4,Some of them,Some of them,No,No,Don't know,No,86,129
+28,Female,3,No,No,Never,3,5,2,Don't know,No,No,Don't know,Yes,Somewhat easy,No,1,Yes,Yes,Maybe,Maybe,Don't know,No,125,116
+45,M,5,No,Yes,Sometimes,4,4,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Yes,2,Some of them,Some of them,No,No,Don't know,No,147,137
+43,Male,3,Yes,Yes,Often,3,2,5,Yes,Not sure,No,Don't know,Don't know,Very difficult,Yes,2,No,No,No,No,No,No,125,112
+37,male,1,No,No,,3,5,4,Yes,No,No,No,Don't know,Don't know,Yes,5,Some of them,No,Maybe,Yes,No,No,119,97
+24,Male,1,No,No,Sometimes,1,1,2,Don't know,No,No,Don't know,Don't know,Somewhat easy,Maybe,5,Some of them,Yes,Maybe,Yes,Yes,No,88,91
+26,Male,5,No,No,,2,2,1,No,Yes,No,No,Don't know,Somewhat easy,No,5,Some of them,No,No,Maybe,Yes,No,112,137
+23,male,5,Yes,No,,2,4,5,Don't know,No,No,No,Don't know,Don't know,No,3,Some of them,Yes,Maybe,Yes,Don't know,No,96,138
+35,Female,4,Yes,Yes,Never,2,2,4,Yes,Not sure,Don't know,No,Yes,Somewhat easy,Maybe,3,No,No,No,No,Don't know,No,103,127
+38,Female,1,Yes,Yes,Often,4,4,2,No,Yes,No,No,Yes,Somewhat easy,Maybe,2,Some of them,Some of them,No,Maybe,Don't know,Yes,145,95
+28,Male,2,Yes,Yes,Sometimes,4,5,3,Yes,No,No,No,Don't know,Somewhat easy,Maybe,4,Some of them,No,No,Maybe,No,No,139,104
+28,Male,1,No,No,Sometimes,4,1,4,No,No,No,No,Don't know,Don't know,Yes,1,No,No,No,Maybe,Don't know,No,137,92
+35,Male,1,No,Yes,Rarely,2,1,3,No,No,No,No,Yes,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,110,92
+32,female,2,No,No,Sometimes,5,5,5,No,No,No,No,Don't know,Very difficult,Yes,1,Some of them,No,No,No,No,Yes,176,102
+31,Mal,3,Yes,No,Never,1,3,1,No,No,No,No,Don't know,Somewhat easy,Maybe,3,Some of them,Some of them,No,Maybe,Don't know,No,79,119
+35,Female,1,No,No,Never,2,3,2,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,2,Some of them,No,No,No,Don't know,No,108,93
+26,Male,5,No,No,Rarely,1,3,1,Yes,No,No,No,Yes,Somewhat easy,No,1,Some of them,Yes,No,Maybe,No,No,83,140
+27,Male,3,Yes,No,,2,3,4,Yes,Yes,No,No,Don't know,Somewhat easy,Maybe,2,Some of them,Some of them,No,Maybe,Yes,No,107,113
+28,Male,2,Yes,Yes,Sometimes,5,4,4,Don't know,No,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,Maybe,Don't know,No,176,103
+27,Female,3,Yes,Yes,Sometimes,2,3,5,Yes,No,No,No,Don't know,Very easy,No,3,Some of them,Some of them,No,No,Yes,No,110,116
+34,female,4,No,Yes,Sometimes,5,1,3,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,5,Some of them,Yes,No,No,Yes,No,170,130
+41,male,2,No,Yes,Often,3,4,1,No,Not sure,No,No,Don't know,Very difficult,Maybe,5,Some of them,Some of them,Maybe,Maybe,Don't know,No,124,105
+37,Male,1,No,No,Sometimes,4,4,3,No,Yes,No,No,Don't know,Very difficult,Yes,5,No,No,No,Yes,Don't know,No,147,92
+34,male,1,Yes,No,,3,1,1,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,2,Yes,Yes,No,No,Yes,No,120,92
+32,Male,5,Yes,Yes,Sometimes,2,2,4,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Yes,5,No,No,No,No,No,Yes,99,133
+21,Male,1,No,Yes,Sometimes,4,4,4,No,Yes,No,No,Don't know,Somewhat difficult,No,5,Some of them,Some of them,Maybe,Maybe,Yes,No,154,95
+30,M,4,No,Yes,Often,5,4,5,No,Yes,No,No,Yes,Somewhat easy,Maybe,5,Yes,Yes,No,Maybe,Don't know,No,177,122
+24,male,2,No,No,Never,2,1,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,99,109
+26,male,4,No,No,,4,1,2,No,No,No,No,No,Very easy,Yes,2,No,No,No,Maybe,Don't know,No,156,129
+40,Female,1,No,No,,2,3,1,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,3,Some of them,Yes,No,No,Yes,No,98,93
+37,Male,5,Yes,No,Sometimes,4,3,3,No,No,No,No,Don't know,Don't know,Yes,5,Some of them,Yes,No,Maybe,Don't know,No,149,135
+26,Male,4,No,Yes,Often,4,5,3,No,No,No,No,Don't know,Don't know,Yes,5,No,No,No,Maybe,Don't know,No,157,125
+32,F,3,Yes,Yes,Sometimes,3,3,4,Don't know,No,No,No,No,Don't know,Yes,3,Some of them,Some of them,No,Maybe,No,Yes,119,112
+32,f,2,No,Yes,Sometimes,4,5,4,Yes,Yes,Don't know,Don't know,Yes,Very easy,No,1,Yes,Yes,No,Yes,Yes,No,151,100
+27,female,5,Yes,Yes,Sometimes,2,2,1,No,No,Don't know,Don't know,Don't know,Very difficult,No,3,Some of them,No,No,No,Don't know,No,100,139
+30,Male,2,No,Yes,Often,1,3,2,Yes,Yes,No,No,Yes,Very difficult,No,4,Some of them,Yes,Maybe,Yes,Yes,No,78,105
+31,M,3,No,No,,1,1,3,Yes,Yes,No,Don't know,Yes,Very easy,No,3,Some of them,Some of them,No,No,Yes,No,80,115
+29,F,2,No,Yes,Never,3,3,2,Yes,No,No,Don't know,Don't know,Somewhat difficult,Maybe,2,Some of them,No,No,No,Don't know,No,119,110
+41,Male (CIS),2,No,No,,5,1,1,Yes,Not sure,No,No,Don't know,Very easy,Yes,2,No,Some of them,No,No,Don't know,No,170,101
+34,female,3,No,No,,1,3,5,Yes,No,No,No,Don't know,Somewhat easy,No,1,Yes,Yes,Maybe,Maybe,Yes,No,84,111
+33,Male,1,No,No,,3,2,4,Don't know,No,No,No,Don't know,Don't know,No,2,Yes,Yes,Yes,Yes,Don't know,No,120,97
+28,male,1,No,No,Rarely,4,1,3,Don't know,No,No,No,Don't know,Don't know,No,4,Some of them,Some of them,No,Maybe,Don't know,No,148,90
+28,Male,2,No,Yes,Sometimes,2,1,2,No,Yes,No,No,Yes,Very difficult,Yes,2,No,Some of them,No,No,No,No,92,104
+23,Male,1,No,No,Never,4,3,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,5,No,Yes,No,Yes,Yes,No,150,95
+24,M,3,No,No,,2,5,1,Don't know,No,Don't know,No,Yes,Very easy,No,1,Yes,Yes,Maybe,Yes,Yes,No,103,111
+32,male,5,No,No,Rarely,5,1,3,No,Yes,No,No,Don't know,Very difficult,No,3,Some of them,Yes,No,Maybe,Yes,No,159,134
+34,Male,1,No,No,Sometimes,3,3,5,Don't know,Not sure,Yes,Yes,Don't know,Somewhat difficult,Yes,3,No,No,No,Maybe,Yes,No,134,98
+24,Male,1,No,No,Never,3,2,5,Yes,Not sure,No,Don't know,Don't know,Very easy,Maybe,5,Some of them,No,Maybe,Maybe,Yes,No,130,90
+26,male,1,No,Yes,Sometimes,1,5,2,No,Yes,No,No,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,Maybe,Yes,No,89,95
+36,Male,3,No,Yes,Sometimes,3,3,4,Yes,No,No,Yes,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,Maybe,Don't know,Yes,121,115
+41,Male,2,No,Yes,Rarely,5,5,1,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,No,Maybe,Maybe,No,No,165,104
+38,Male,3,No,Yes,Sometimes,1,2,1,Don't know,Not sure,Don't know,Don't know,Don't know,Very difficult,Yes,4,No,No,No,Maybe,No,No,72,114
+38,Male,1,No,No,Sometimes,4,1,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,Yes,No,Maybe,No,No,154,91
+30,male,2,No,No,,3,3,5,Don't know,No,Don't know,Don't know,Yes,Somewhat easy,No,1,Some of them,Some of them,No,No,Yes,No,124,106
+25,Male,3,No,No,Never,4,4,4,No,No,No,No,Don't know,Somewhat difficult,Yes,3,No,No,No,Maybe,No,No,149,110
+37,Male,3,Yes,Yes,Often,4,5,3,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Yes,Don't know,No,143,111
+34,Male,3,Yes,No,,3,5,2,No,No,No,No,Yes,Somewhat difficult,No,3,Some of them,Yes,No,Yes,No,Yes,117,118
+37,F,4,Yes,Yes,Sometimes,2,5,1,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,4,Some of them,Some of them,No,Maybe,Yes,No,104,129
+28,Female,3,Yes,Yes,Sometimes,4,4,2,Yes,Yes,Yes,Yes,Yes,Don't know,No,2,Some of them,Yes,No,No,No,Yes,139,113
+22,Male,5,No,No,,1,2,1,Don't know,No,No,No,Don't know,Don't know,No,2,Some of them,Yes,Maybe,Maybe,No,No,85,132
+34,male,3,Yes,Yes,Sometimes,3,3,1,No,No,No,No,Don't know,Somewhat difficult,Maybe,5,Some of them,Some of them,No,Maybe,No,Yes,134,117
+33,M,2,Yes,Yes,Sometimes,1,1,4,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,2,Some of them,Yes,No,No,Don't know,No,80,103
+25,Male,2,No,No,,4,3,1,No,No,No,No,Yes,Somewhat difficult,Maybe,1,Some of them,Yes,No,Yes,No,No,142,101
+27,Male,2,No,No,Never,4,2,1,Yes,Yes,Don't know,Don't know,Yes,Somewhat easy,No,4,Some of them,Yes,Maybe,Maybe,Yes,No,139,106
+40,M,3,No,Yes,Sometimes,1,1,3,Yes,Yes,Yes,Yes,Yes,Don't know,Yes,4,No,No,No,Maybe,No,Yes,79,120
+21,Male,2,No,Yes,Often,4,2,2,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,5,No,No,No,Maybe,Don't know,No,154,102
+29,Male,5,No,No,,3,3,3,No,No,No,No,Yes,Very easy,No,4,Yes,Yes,Maybe,Yes,Yes,No,116,136
+32,M,3,Yes,Yes,Sometimes,4,2,1,No,No,No,No,Don't know,Don't know,Maybe,5,Yes,Yes,No,Yes,Don't know,No,157,114
+29,f,5,Yes,Yes,Rarely,1,5,2,Yes,Yes,Yes,Don't know,Yes,Don't know,Maybe,3,Some of them,No,Maybe,Yes,Don't know,No,74,134
+23,Male,4,Yes,Yes,Sometimes,1,3,3,Don't know,No,No,Don't know,Yes,Somewhat easy,Maybe,2,Some of them,Some of them,No,Yes,Yes,No,89,124
+28,Male,2,Yes,No,,3,5,4,Yes,No,No,Don't know,Yes,Somewhat easy,No,5,Some of them,Yes,No,Maybe,Yes,Yes,124,107
+31,male,2,Yes,Yes,Rarely,1,4,3,Yes,Yes,Yes,Don't know,Yes,Very easy,No,2,Some of them,Yes,No,Maybe,Yes,No,90,101
+27,Male,4,No,No,,2,1,3,Don't know,Not sure,Don't know,Don't know,No,Very easy,Maybe,2,Yes,Yes,No,No,Don't know,No,106,127
+24,Male,2,No,No,Sometimes,4,2,3,Don't know,No,Don't know,Don't know,Don't know,Don't know,No,5,Yes,Yes,Maybe,Maybe,Don't know,No,143,106
+29,Male,2,No,No,Often,1,4,2,No,No,No,No,Don't know,Somewhat difficult,Yes,5,No,No,No,Maybe,Don't know,No,86,102
+23,Female,5,No,Yes,Sometimes,4,3,2,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Maybe,Yes,No,145,137
+42,Male,3,No,No,Never,1,2,3,No,Yes,No,Yes,Don't know,Somewhat easy,No,4,Some of them,Yes,No,No,Yes,No,81,114
+24,Male,1,No,No,,1,3,1,No,No,No,No,Don't know,Don't know,Yes,5,Some of them,Some of them,No,Yes,No,No,89,92
+25,Male,3,Yes,Yes,Often,3,5,4,No,Yes,No,No,No,Very difficult,Yes,4,No,No,No,Yes,No,Yes,135,115
+27,Female,3,No,Yes,Rarely,4,2,4,Yes,No,No,No,Yes,Don't know,Maybe,1,Yes,No,No,Maybe,Don't know,No,158,113
+27,Male,5,No,No,Sometimes,1,1,2,No,Yes,No,No,No,Very difficult,Yes,4,Some of them,Some of them,No,Maybe,No,No,88,134
+30,Male,4,No,Yes,Sometimes,2,2,2,Yes,Yes,No,Yes,Yes,Don't know,No,1,Yes,Yes,Maybe,No,Yes,No,103,126
+29,male,1,Yes,Yes,Rarely,5,5,2,No,Yes,No,No,Yes,Very difficult,Maybe,5,Some of them,Some of them,No,Yes,No,No,172,99
+43,Male,1,No,No,,5,4,4,No,Not sure,No,No,Don't know,Somewhat easy,Maybe,1,Yes,Yes,Yes,Yes,Don't know,No,179,97
+32,male,4,No,No,,3,5,4,No,Yes,No,Don't know,Don't know,Very easy,No,5,Some of them,Yes,No,Maybe,Don't know,No,134,120
+41,Male,1,No,Yes,Sometimes,3,5,1,Yes,Yes,Don't know,No,Don't know,Very easy,No,1,Yes,Yes,Yes,Yes,Yes,No,119,92
+32,Male,2,Yes,Yes,Sometimes,2,1,3,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,Maybe,3,Yes,Some of them,Maybe,Maybe,Don't know,Yes,108,106
+37,Female,1,Yes,Yes,Often,4,2,1,Yes,Yes,No,No,Yes,Don't know,Maybe,2,Some of them,Some of them,No,Yes,Don't know,No,137,97
+32,Male,1,No,No,Never,3,1,3,No,No,No,No,Don't know,Very easy,No,5,Yes,Yes,No,No,Don't know,No,135,91
+30,Male,5,No,No,Sometimes,2,1,2,No,No,No,No,Don't know,Somewhat difficult,No,2,Some of them,Some of them,No,Maybe,No,No,102,136
+23,female,1,Yes,Yes,Never,1,5,2,Yes,No,Don't know,Don't know,Yes,Don't know,No,4,Some of them,Yes,Maybe,Maybe,Yes,No,72,94
+30,Male,1,No,No,,1,5,3,Yes,Yes,Yes,Yes,Yes,Very easy,No,1,Some of them,Yes,No,No,Yes,No,86,90
+34,male,5,No,No,Sometimes,5,1,2,No,Yes,No,No,Don't know,Somewhat easy,Maybe,3,Yes,Some of them,No,No,Don't know,No,176,137
+38,Male,1,No,Yes,Rarely,3,4,2,Yes,No,No,No,Don't know,Don't know,Yes,5,No,No,No,Maybe,No,No,116,99
+33,Male,5,No,No,,3,3,4,Yes,No,Yes,Yes,Yes,Don't know,No,5,Some of them,Yes,No,No,Don't know,No,123,131
+34,male,1,No,No,,3,1,5,Yes,No,No,No,Don't know,Don't know,Maybe,2,Some of them,No,No,No,Don't know,No,121,91
+28,male,1,No,No,Sometimes,4,5,1,No,Yes,No,No,Don't know,Somewhat easy,Maybe,2,No,Some of them,No,No,Don't know,No,156,97
+28,male,1,No,Yes,Rarely,1,5,2,Yes,Yes,Yes,Don't know,Don't know,Very easy,Maybe,3,Some of them,Some of them,No,No,Yes,No,77,95
+23,Male,4,Yes,No,Sometimes,1,3,5,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,No,No,Maybe,No,No,79,126
+22,Male,4,Yes,Yes,Sometimes,2,4,3,Don't know,Not sure,Yes,Yes,Don't know,Somewhat easy,Maybe,3,Some of them,Yes,No,Yes,No,Yes,100,121
+27,male,3,No,No,Never,3,2,2,No,No,No,No,Yes,Don't know,Yes,1,No,No,No,Maybe,Don't know,No,124,114
+18,male,2,No,Yes,Sometimes,4,4,3,Don't know,No,No,Don't know,Don't know,Don't know,Yes,4,No,No,No,Maybe,Don't know,No,144,102
+35,male,1,Yes,Yes,Sometimes,3,3,1,Yes,Yes,No,No,Yes,Somewhat difficult,Yes,2,No,Some of them,No,Maybe,Don't know,No,124,94
+25,Male,3,No,No,,3,5,1,Don't know,Not sure,No,No,Don't know,Don't know,No,2,Some of them,Some of them,No,Yes,No,No,118,119
+27,Male,2,Yes,Yes,Sometimes,5,1,4,No,No,No,No,Yes,Somewhat easy,Maybe,5,Yes,Yes,Yes,Yes,Yes,No,174,101
+26,Female,3,Yes,Yes,Rarely,1,1,3,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,87,120
+18,Male,4,No,No,Never,3,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,No,2,Some of them,Some of them,No,Maybe,Yes,No,133,125
+38,Female,5,No,Yes,Sometimes,3,2,2,No,Yes,No,No,Don't know,Don't know,No,5,Some of them,No,No,No,Don't know,Yes,130,133
+26,Female,3,Yes,Yes,Rarely,3,2,5,Yes,Yes,Yes,Don't know,Don't know,Somewhat easy,Maybe,2,Some of them,No,No,No,Don't know,No,122,115
+30,Male,1,No,No,Never,5,4,3,No,No,No,No,No,Somewhat easy,No,3,Yes,Yes,No,No,Yes,No,159,90
+35,male,2,No,No,Never,2,1,4,Don't know,No,No,Don't know,Don't know,Don't know,Yes,2,Some of them,Some of them,No,No,Don't know,No,99,104
+45,male,5,Yes,Yes,Sometimes,5,3,1,Yes,Yes,Don't know,Don't know,Yes,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,Don't know,No,175,133
+32,Male,3,No,No,Never,2,2,1,Yes,No,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,106,117
+56,Male,4,No,Yes,Never,3,1,4,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,Yes,Some of them,No,Maybe,Don't know,No,130,121
+24,Female,3,No,No,,3,5,5,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,5,Some of them,No,No,Maybe,No,No,127,113
+30,F,1,Yes,Yes,Sometimes,5,1,5,Yes,Yes,Yes,Don't know,Don't know,Very easy,No,2,Yes,Yes,No,Yes,Yes,No,164,98
+60,male,5,No,No,,3,1,2,Yes,No,Don't know,Yes,Don't know,Don't know,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,118,135
+33,Male,4,Yes,Yes,Sometimes,2,4,1,Yes,No,Yes,Yes,Don't know,Don't know,Yes,4,No,No,No,Maybe,Don't know,No,101,129
+37,M,5,No,No,Never,1,5,5,Yes,Yes,Yes,Yes,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Maybe,Don't know,No,72,140
+23,Female,5,No,Yes,Sometimes,2,1,4,Yes,Yes,Yes,Yes,Don't know,Don't know,No,4,Some of them,Some of them,No,No,Yes,No,110,133
+31,f,2,No,Yes,Sometimes,5,4,2,Yes,Not sure,Don't know,Don't know,Yes,Somewhat easy,No,3,Yes,Yes,No,No,Yes,No,161,104
+26,Male,2,No,No,Rarely,1,3,4,Yes,Not sure,No,Don't know,Don't know,Don't know,No,2,Some of them,Yes,No,Maybe,Don't know,No,71,102
+28,female,2,Yes,Yes,Often,5,5,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Yes,3,Some of them,Yes,No,No,Yes,No,169,102
+37,F,5,No,Yes,Rarely,3,1,2,Yes,Yes,Don't know,Yes,Don't know,Somewhat easy,No,2,Some of them,Yes,No,No,Yes,No,130,136
+26,male,3,Yes,Yes,Often,1,5,4,Yes,No,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,Maybe,Maybe,Yes,No,85,118
+30,queer/she/they,3,Yes,Yes,Rarely,2,4,4,Yes,Not sure,No,No,Don't know,Somewhat easy,Maybe,3,Some of them,Yes,No,No,Don't know,No,103,113
+26,M,5,No,No,,3,5,3,No,No,No,No,Don't know,Don't know,No,3,Some of them,Some of them,No,No,Don't know,Yes,131,139
+25,Male,4,No,No,,2,2,4,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,105,120
+27,Male,5,No,No,Sometimes,1,5,2,Yes,Not sure,Yes,Yes,Don't know,Don't know,Maybe,2,Some of them,Yes,No,Maybe,Don't know,No,82,136
+25,Male,5,No,Yes,Often,4,4,5,Don't know,No,No,Don't know,Don't know,Somewhat difficult,Yes,3,No,No,No,Maybe,Don't know,No,143,140
+35,male,1,No,Yes,Rarely,4,1,5,Yes,Not sure,Don't know,Yes,Don't know,Don't know,No,3,Some of them,Yes,No,No,Don't know,No,144,94
+36,Male,2,No,Yes,Never,1,5,5,No,Yes,No,No,Don't know,Somewhat easy,Maybe,2,Some of them,Yes,No,No,Yes,No,83,108
+26,Male,4,Yes,Yes,Sometimes,2,4,4,Yes,Not sure,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,No,No,No,101,127
+27,Male,5,Yes,No,,2,2,1,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,2,Yes,Yes,Maybe,Maybe,Yes,No,97,131
+30,male,1,No,No,,4,3,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,143,97
+29,M,2,No,No,,4,2,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,1,No,No,No,Maybe,Don't know,No,151,106
+25,Male,3,No,No,Never,4,3,5,Yes,Yes,Yes,Yes,Yes,Very easy,No,3,Some of them,Yes,Maybe,Maybe,Yes,No,150,117
+22,Female,4,Yes,Yes,Often,5,5,3,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,4,No,Some of them,No,No,Yes,Yes,174,130
+29,male,1,No,No,,4,5,3,No,Yes,No,No,Don't know,Somewhat easy,Maybe,5,Some of them,Some of them,No,No,Don't know,No,155,95
+41,Male,4,Yes,Yes,Rarely,2,2,1,Yes,Yes,Don't know,Yes,Yes,Somewhat easy,No,4,Some of them,Yes,Maybe,Maybe,Yes,No,105,120
+29,Male,2,No,Yes,Sometimes,1,5,4,Yes,No,No,Don't know,Don't know,Don't know,Yes,4,Some of them,Some of them,No,Maybe,No,No,81,105
+32,Male,2,No,No,Never,4,3,2,Yes,Not sure,Don't know,Yes,Yes,Somewhat easy,No,1,Some of them,Yes,Maybe,Maybe,Yes,No,138,101
+24,female,3,Yes,Yes,Sometimes,5,4,1,Yes,Yes,No,Yes,Yes,Don't know,Maybe,2,Some of them,No,No,Maybe,Don't know,No,171,116
+25,Male,3,No,Yes,Rarely,5,4,5,Yes,No,Don't know,No,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,No,178,111
+25,m,4,No,No,,2,3,1,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,5,No,No,No,Maybe,Don't know,No,95,122
+30,Female,2,No,No,Never,2,3,1,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,3,No,Some of them,No,No,Don't know,No,96,106
+25,Male,5,Yes,Yes,Sometimes,1,3,1,Don't know,Not sure,Don't know,Yes,Don't know,Don't know,No,5,Yes,Yes,No,No,Yes,No,74,131
+30,Male,1,No,No,Never,1,5,3,No,Yes,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Maybe,Don't know,No,85,93
+33,male,5,Yes,Yes,Rarely,3,2,1,No,No,No,No,Don't know,Somewhat difficult,Yes,1,No,No,Maybe,No,Yes,Yes,131,133
+24,Male,1,No,No,,3,2,5,Yes,Not sure,Yes,Yes,Yes,Very easy,No,1,Some of them,Some of them,No,Maybe,Yes,No,130,91
+25,Male,4,Yes,Yes,Sometimes,2,2,3,Yes,Yes,No,Don't know,Don't know,Don't know,Yes,3,Some of them,No,No,No,No,No,111,127
+31,Male,2,No,No,,2,1,2,Don't know,No,No,No,Yes,Somewhat easy,Maybe,4,No,No,No,Yes,No,No,104,107
+45,Male,2,No,Yes,Often,5,2,1,No,No,No,No,Don't know,Very difficult,No,2,No,No,No,No,Don't know,No,162,109
+29,m,1,No,No,,3,1,3,No,Yes,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,Maybe,Maybe,No,No,121,90
+46,M,4,No,No,Never,5,1,1,Yes,Not sure,Yes,Don't know,Don't know,Very easy,No,4,Some of them,Some of them,Maybe,Maybe,Don't know,No,159,125
+30,Male,1,No,Yes,Sometimes,5,4,5,Don't know,No,No,Don't know,Don't know,Don't know,Yes,2,No,No,No,Maybe,Don't know,No,176,98
+29,F,4,No,No,Sometimes,2,1,2,Yes,Not sure,Don't know,No,Don't know,Very easy,Maybe,2,Some of them,Some of them,No,No,Don't know,No,105,123
+24,Male,4,No,No,,2,3,3,Yes,Yes,Don't know,Don't know,Yes,Don't know,Yes,4,No,No,No,Maybe,Don't know,No,92,126
+29,male,5,No,No,,5,4,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,4,Some of them,Yes,No,Maybe,Yes,No,175,133
+35,Male,4,No,No,,4,4,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,1,Yes,Yes,No,No,No,No,140,126
+33,f,2,Yes,No,Sometimes,2,3,2,No,Yes,No,No,Don't know,Very difficult,Yes,2,Some of them,Some of them,No,Maybe,No,No,102,105
+27,Male,4,No,No,Sometimes,4,1,1,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,Yes,3,No,No,No,Maybe,No,No,139,127
+36,Male,5,No,No,,3,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,127,132
+33,Male,2,No,No,Rarely,5,5,5,Don't know,No,No,No,Don't know,Don't know,Yes,1,No,No,No,Maybe,No,No,170,106
+25,F,1,Yes,Yes,Sometimes,2,4,5,Yes,Yes,No,No,Yes,Don't know,No,5,Some of them,Yes,No,No,Don't know,No,98,96
+23,Male,5,Yes,Yes,Sometimes,5,1,2,Don't know,No,No,No,Don't know,Don't know,No,2,Yes,Yes,Maybe,Yes,Don't know,No,180,135
+54,M,1,Yes,Yes,Never,5,1,4,Don't know,No,Yes,Yes,Don't know,Don't know,No,2,No,Yes,No,No,Don't know,No,173,97
+22,Male,3,No,No,Sometimes,1,2,3,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,Don't know,No,90,120
+25,non-binary,2,Yes,Yes,Sometimes,1,1,1,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,No,Yes,No,88,102
+29,Male,1,No,No,Often,3,5,1,Don't know,No,No,No,Don't know,Don't know,Maybe,2,Yes,Yes,Maybe,Maybe,Don't know,No,129,96
+27,Male,4,No,Yes,Sometimes,1,2,3,Yes,Yes,Yes,Yes,Yes,Don't know,No,5,No,No,No,Yes,Yes,No,74,129
+30,Male,1,No,No,Never,2,2,3,No,No,No,Don't know,Don't know,Very easy,No,3,Some of them,Yes,No,Maybe,Yes,No,103,97
+26,male,4,Yes,Yes,Often,3,5,1,Yes,Not sure,Don't know,Yes,Don't know,Don't know,Maybe,5,Some of them,No,No,No,Don't know,No,118,124
+25,Female,4,Yes,No,Sometimes,5,5,5,Yes,Yes,Yes,No,Don't know,Somewhat easy,No,1,Some of them,Yes,No,No,No,No,177,125
+31,Male,1,No,Yes,Sometimes,5,2,4,No,Yes,No,Don't know,Yes,Don't know,No,1,Some of them,No,No,No,No,No,180,93
+33,M,1,Yes,Yes,Sometimes,1,2,3,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,No,Don't know,No,86,98
+34,M,4,Yes,Yes,Sometimes,5,3,5,Yes,Yes,Don't know,Yes,Yes,Don't know,Maybe,5,No,No,No,No,Don't know,No,168,130
+34,Male,3,No,Yes,Sometimes,1,4,5,No,No,No,No,Don't know,Somewhat easy,Yes,3,Some of them,Some of them,No,Maybe,Don't know,No,80,115
+29,M,1,No,No,,4,5,5,No,Yes,No,No,Yes,Very easy,No,1,Yes,Yes,Maybe,Maybe,Yes,No,153,96
+33,Femake,5,No,No,,5,5,2,No,No,No,No,Don't know,Somewhat difficult,Maybe,5,Some of them,Some of them,No,No,Don't know,No,163,140
+34,male,2,Yes,Yes,Rarely,5,5,5,No,No,No,Don't know,Don't know,Somewhat difficult,No,2,Yes,Yes,No,Maybe,Yes,No,168,103
+26,male,1,Yes,Yes,Rarely,2,1,3,No,No,No,Don't know,No,Don't know,Maybe,5,Some of them,Yes,No,Yes,No,No,94,90
+32,Male,5,Yes,Yes,Rarely,5,2,4,Yes,Yes,Yes,Yes,Yes,Don't know,No,5,Some of them,Yes,No,Yes,Yes,No,169,137
+329,Male,1,No,Yes,Often,1,3,5,Yes,Yes,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,No,No,No,82,90
+28,Male,3,Yes,Yes,Sometimes,3,1,1,Don't know,Not sure,No,Don't know,Don't know,Somewhat difficult,Maybe,4,No,No,No,No,No,No,127,118
+35,Male,5,Yes,No,,3,2,3,Yes,No,Yes,Yes,Yes,Very easy,No,4,Some of them,Yes,No,No,Don't know,No,122,140
+36,Male,3,Yes,Yes,Often,2,1,1,No,Yes,No,No,Yes,Very easy,No,3,Some of them,Some of them,No,No,Don't know,No,105,119
+21,Male,3,Yes,Yes,Rarely,1,5,2,Yes,No,No,Don't know,Yes,Don't know,No,1,Yes,Yes,Maybe,Maybe,Don't know,No,72,119
+21,Male,2,No,Yes,Sometimes,4,1,3,Don't know,Not sure,No,No,No,Very easy,Yes,2,Some of them,No,No,Maybe,No,No,155,109
+22,F,1,No,No,,2,1,5,Yes,No,Yes,Yes,Yes,Somewhat easy,No,4,No,Some of them,No,No,Yes,No,107,96
+41,m,3,Yes,Yes,Often,4,1,5,Yes,No,Yes,Yes,Don't know,Somewhat difficult,Maybe,5,Yes,Some of them,No,Maybe,No,Yes,143,119
+55,M,5,Yes,Yes,Rarely,3,1,2,Yes,Yes,Yes,Yes,Yes,Very easy,No,3,Yes,Yes,No,No,Yes,No,115,135
+32,F,1,No,Yes,Sometimes,2,3,2,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,4,Some of them,Yes,No,Maybe,Yes,No,111,94
+21,F,5,Yes,Yes,Rarely,5,2,3,Don't know,Not sure,Don't know,No,Don't know,Somewhat easy,Yes,1,Some of them,No,No,Yes,Don't know,No,168,134
+45,M,3,No,Yes,Never,1,5,5,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Maybe,3,No,Some of them,No,Maybe,Don't know,No,80,111
+27,female,3,No,Yes,Rarely,4,2,5,Yes,Yes,No,No,Yes,Don't know,Yes,3,No,No,No,No,No,No,151,117
+25,Female,1,Yes,Yes,Sometimes,4,3,2,Don't know,No,No,No,Don't know,Don't know,Maybe,5,Some of them,Yes,No,No,Yes,No,152,98
+34,woman,4,Yes,Yes,Rarely,2,4,1,Yes,Yes,Yes,Yes,Yes,Very difficult,Maybe,2,Some of them,Some of them,No,No,Yes,No,112,121
+26,F,1,Yes,Yes,Never,2,4,4,Yes,Yes,No,Yes,Yes,Don't know,Maybe,2,No,No,No,No,Don't know,No,99,99
+41,Male,2,No,Yes,Never,1,4,2,Yes,Not sure,No,Don't know,Don't know,Somewhat easy,No,2,Some of them,Some of them,No,No,Don't know,No,70,103
+27,Male,4,No,Yes,Rarely,5,2,1,Yes,No,Yes,Yes,Yes,Don't know,No,1,Some of them,Yes,No,Maybe,Yes,No,173,126
+31,Make,1,Yes,Yes,Sometimes,5,3,1,Yes,No,No,No,Don't know,Don't know,No,3,Yes,Yes,No,No,Don't know,No,175,92
+25,Male,3,Yes,Yes,Often,2,5,3,No,No,No,No,Yes,Somewhat easy,No,4,Yes,Yes,No,Yes,No,No,96,112
+26,M,3,No,Yes,Sometimes,1,5,2,Don't know,No,No,No,Don't know,Don't know,Yes,5,Some of them,No,No,No,No,No,73,120
+27,female,1,Yes,Yes,Rarely,1,4,3,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,5,No,Yes,No,No,Don't know,No,83,96
+42,Male,2,No,No,Never,1,4,2,Don't know,Not sure,No,No,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Maybe,Don't know,No,77,105
+29,Nah,2,Yes,Yes,Sometimes,5,5,4,Yes,Yes,No,No,Don't know,Very difficult,Yes,2,Some of them,No,No,Maybe,No,No,162,107
+25,female,4,No,Yes,Sometimes,5,4,4,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Yes,2,Some of them,No,No,Maybe,Don't know,No,169,123
+33,Female,5,Yes,Yes,Rarely,1,5,3,Yes,Yes,No,Yes,Yes,Don't know,Maybe,2,Some of them,No,No,Yes,Don't know,No,87,139
+99999999999,All,5,Yes,Yes,Often,4,1,1,No,Yes,No,No,No,Very difficult,Yes,5,No,No,Yes,No,No,Yes,152,132
+40,female,1,Yes,Yes,Rarely,1,2,3,Yes,No,Don't know,Don't know,Don't know,Somewhat easy,Maybe,1,No,No,No,No,Don't know,No,89,99
+31,Male,1,No,No,Never,2,1,4,Don't know,No,No,Don't know,Don't know,Somewhat easy,Yes,1,Some of them,No,No,No,Don't know,No,110,90
+26,Male,1,Yes,Yes,Often,3,1,2,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,5,Yes,Yes,No,No,Yes,No,136,92
+24,female,3,Yes,No,,4,3,2,No,No,No,No,No,Very difficult,Yes,5,No,No,No,Maybe,No,Yes,149,120
+29,Male,1,No,No,Never,5,2,3,Yes,Not sure,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,Don't know,No,167,97
+48,M,2,No,No,,1,3,2,Don't know,No,No,No,Don't know,Don't know,Maybe,2,No,No,No,No,No,No,74,101
+35,Male,5,No,No,Sometimes,1,3,3,No,No,No,No,Don't know,Very difficult,Maybe,3,Some of them,Yes,No,Maybe,No,Yes,91,133
+32,female,5,No,No,Never,2,4,2,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,3,No,Some of them,No,Maybe,Don't know,No,101,134
+29,Male,5,No,Yes,Sometimes,2,5,2,Don't know,Not sure,Don't know,Don't know,Yes,Somewhat easy,Maybe,5,Some of them,Some of them,No,Maybe,Yes,No,104,132
+26,Male,2,Yes,Yes,Often,5,5,4,Yes,Yes,No,No,Don't know,Somewhat difficult,Maybe,3,Some of them,Yes,No,No,No,No,180,102
+28,Male,4,Yes,Yes,Sometimes,4,2,3,Yes,Yes,No,No,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,No,No,156,121
+23,male,4,No,No,,2,2,3,Don't know,No,No,Don't know,Don't know,Don't know,No,3,Some of them,Yes,No,Maybe,No,No,105,121
+35,M,1,Yes,Yes,Sometimes,5,4,4,Yes,Yes,No,No,Don't know,Very difficult,Maybe,3,Some of them,Some of them,No,Maybe,No,Yes,177,99
+29,male,3,Yes,Yes,Sometimes,3,1,2,Don't know,No,No,No,Don't know,Very easy,Maybe,3,Some of them,Some of them,Maybe,Maybe,Don't know,No,125,118
+26,Male,3,Yes,No,,3,3,1,Yes,Yes,No,Yes,Yes,Very easy,No,3,Some of them,Yes,Maybe,Maybe,No,No,125,116
+33,Male,2,Yes,Yes,Never,3,3,5,Yes,Yes,Yes,Yes,Don't know,Don't know,Yes,5,Yes,Some of them,No,No,Yes,No,118,110
+33,Male,4,No,No,,1,1,1,Don't know,No,Don't know,Don't know,Don't know,Don't know,Yes,5,Some of them,No,No,Maybe,Yes,No,85,128
+22,Male,4,No,No,Never,5,4,3,Don't know,No,No,No,Don't know,Somewhat easy,No,2,Yes,Yes,Maybe,No,Don't know,No,173,124
+30,female,3,Yes,No,,1,2,2,No,No,No,No,Don't know,Don't know,Yes,2,No,No,No,No,Don't know,No,71,117
+33,male,4,Yes,Yes,Often,1,1,2,Yes,Yes,No,No,Don't know,Somewhat easy,Yes,4,No,No,No,No,No,No,89,127
+31,Female,4,Yes,Yes,Rarely,2,4,1,Don't know,Not sure,No,Don't know,Don't know,Very difficult,Yes,3,No,No,No,Maybe,No,No,95,128
+21,male,3,Yes,No,Never,2,1,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,Some of them,Some of them,No,Maybe,Don't know,Yes,101,118
+31,Enby,2,Yes,Yes,Sometimes,1,4,3,Don't know,No,No,No,Don't know,Don't know,Yes,1,No,No,No,Yes,Yes,No,84,103
+26,F,4,No,Yes,Sometimes,1,1,2,Don't know,Not sure,Don't know,Don't know,Don't know,Somewhat difficult,No,2,Some of them,Some of them,No,No,Yes,No,71,128
+30,Male,4,Yes,No,Often,4,3,4,Don't know,No,No,Don't know,Don't know,Somewhat easy,Maybe,4,Some of them,Yes,No,No,Don't know,No,145,126
+30,fluid,5,Yes,Yes,Sometimes,5,5,1,Don't know,Not sure,No,No,Don't know,Somewhat difficult,No,5,Yes,Yes,Maybe,Maybe,No,No,177,140
+23,Male,1,No,No,,1,2,3,No,No,No,No,Don't know,Don't know,No,4,Some of them,Yes,Maybe,Maybe,No,No,83,97
+34,Male,3,No,No,Never,2,4,3,No,No,No,No,Don't know,Somewhat easy,No,2,Yes,Yes,No,Maybe,Don't know,No,102,111
+55,M,5,Yes,Yes,Sometimes,3,4,3,No,Yes,No,Don't know,Don't know,Don't know,Yes,1,No,No,No,No,No,Yes,126,137
+28,male,3,Yes,Yes,Rarely,5,5,1,Yes,No,No,No,Yes,Very easy,No,1,Yes,Yes,No,No,Yes,No,172,116
+26,M,5,No,No,,4,1,5,Don't know,No,Don't know,No,Don't know,Don't know,No,2,Some of them,No,No,Yes,Don't know,No,147,138
+28,Male,1,Yes,Yes,Sometimes,4,4,2,Yes,Yes,Yes,No,Don't know,Very easy,No,3,Yes,Yes,Yes,Yes,Yes,No,155,90
+32,Male,1,Yes,Yes,Sometimes,3,5,4,No,No,No,Don't know,Don't know,Somewhat easy,No,5,Some of them,Yes,No,No,Don't know,No,134,91
+28,Female,4,No,Yes,Rarely,3,4,4,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,5,No,No,No,No,Don't know,No,116,130
+21,M,2,No,No,Sometimes,1,1,2,Don't know,Not sure,No,Yes,Yes,Don't know,No,1,Some of them,Some of them,Maybe,Maybe,Yes,No,92,108
+24,Male,3,Yes,Yes,Sometimes,5,5,1,No,Yes,No,No,Don't know,Somewhat difficult,Yes,4,Some of them,Some of them,No,Maybe,No,Yes,165,116
+26,Female,3,No,No,,5,1,2,Yes,Not sure,Yes,Don't know,Don't know,Don't know,Maybe,2,Some of them,No,No,No,Don't know,No,159,111
+23,Male,3,No,No,,1,3,5,Yes,No,No,No,Don't know,Don't know,No,1,Yes,No,No,Yes,Don't know,No,72,110
+24,Female,5,No,No,,4,3,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,3,Some of them,Some of them,Yes,Yes,Yes,No,149,137
+28,Male,1,No,No,Never,1,3,5,Don't know,No,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Yes,No,No,Yes,No,79,94
+24,F,4,Yes,Yes,Rarely,4,3,2,No,No,No,No,Don't know,Very easy,Yes,2,No,Some of them,No,Yes,Yes,No,152,129
+33,male,5,No,Yes,Often,5,1,4,No,No,No,No,Yes,Somewhat easy,Yes,3,Some of them,Some of them,Yes,Yes,Don't know,No,161,135
+34,male,4,No,No,Sometimes,1,3,1,Don't know,No,No,No,Don't know,Don't know,Maybe,2,Yes,Yes,No,Maybe,Don't know,No,84,123
+27,female,2,No,Yes,Sometimes,3,5,4,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Maybe,3,Some of them,Some of them,No,No,Don't know,No,118,110
+28,Male,1,No,No,Never,1,3,3,Don't know,No,No,Don't know,Don't know,Don't know,No,3,Some of them,Yes,No,No,Don't know,No,83,98
+26,Male,4,No,No,,3,2,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,4,Some of them,Yes,No,No,Don't know,Yes,132,124
+20,Male,3,No,No,,5,5,4,Don't know,Not sure,Don't know,Don't know,Yes,Very easy,No,1,Some of them,Yes,No,No,Don't know,No,172,113
+23,female,1,No,Yes,Sometimes,1,1,5,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,Don't know,No,78,97
+29,Male,2,Yes,Yes,Rarely,2,3,3,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,3,Yes,Yes,Maybe,Maybe,Yes,No,114,108
+26,Male,5,Yes,No,Sometimes,5,3,2,No,No,No,No,Don't know,Don't know,Maybe,2,No,No,No,Maybe,No,No,178,139
+36,Male,2,No,No,Rarely,2,3,3,Yes,No,Yes,Don't know,Don't know,Somewhat easy,Maybe,4,No,No,No,No,Don't know,No,103,103
+41,m,1,No,Yes,Sometimes,1,5,1,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,1,Some of them,Yes,Maybe,Yes,Yes,Yes,84,99
+33,female,4,No,No,,3,3,1,Yes,No,Don't know,No,Don't know,Don't know,No,3,Some of them,Yes,No,No,Yes,No,124,124
+23,M,1,Yes,Yes,Sometimes,3,5,3,Yes,Yes,No,No,Yes,Very easy,No,5,Yes,Yes,No,No,Yes,No,126,100
+39,Male,5,Yes,No,Often,4,1,5,Yes,No,No,Don't know,Don't know,Don't know,Yes,1,Some of them,Some of them,No,Maybe,No,Yes,143,136
+34,M,5,Yes,No,,2,4,3,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Maybe,Don't know,Yes,104,133
+26,F,5,No,Yes,Sometimes,5,3,4,Yes,Yes,No,No,Don't know,Somewhat difficult,Yes,5,Some of them,Some of them,No,No,No,Yes,176,140
+24,Male,5,No,Yes,Rarely,3,2,1,Yes,Yes,Yes,No,Don't know,Don't know,No,3,Some of them,Yes,No,No,Don't know,No,127,136
+37,Male,2,Yes,Yes,Rarely,2,2,3,Yes,Yes,Yes,Yes,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,No,Don't know,No,101,102
+43,Male,2,Yes,Yes,Often,5,4,4,Yes,Yes,No,No,Yes,Very easy,No,2,Yes,Yes,Maybe,Maybe,Yes,No,176,100
+40,Genderqueer,2,Yes,No,Never,5,4,2,Yes,Yes,Yes,Don't know,Yes,Don't know,Yes,4,No,Some of them,No,Maybe,Yes,No,172,107
+30,male,3,Yes,Yes,Often,3,4,1,Yes,Yes,Yes,No,Don't know,Very difficult,Yes,5,Some of them,No,No,No,No,Yes,125,113
+34,M,5,No,Yes,Sometimes,1,1,1,Don't know,Not sure,No,No,Don't know,Don't know,Yes,2,Some of them,No,No,No,Don't know,No,72,134
+27,Male,4,Yes,Yes,Sometimes,3,3,5,Don't know,Not sure,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,Yes,Don't know,No,136,127
+36,Male,4,No,No,Sometimes,3,5,4,Don't know,No,No,No,Yes,Somewhat easy,No,4,Yes,Yes,Maybe,Yes,Don't know,No,131,122
+27,Male,5,No,No,Rarely,1,1,2,No,Yes,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,No,Maybe,No,No,86,134
+35,Male,4,Yes,No,Never,4,3,2,Yes,No,No,No,Yes,Don't know,Yes,2,No,No,No,Maybe,Don't know,No,140,122
+32,Male,2,No,No,Never,5,3,1,No,No,No,No,Don't know,Don't know,Maybe,4,Some of them,No,No,Yes,Yes,No,163,109
+37,M,3,No,No,,1,5,5,Yes,No,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,No,Don't know,No,81,111
+29,Male,3,No,No,,4,2,1,Don't know,No,Don't know,Don't know,Don't know,Don't know,No,4,Some of them,Yes,Maybe,Maybe,Yes,No,150,116
+33,Female ,1,No,No,Never,1,3,4,Yes,Not sure,Yes,Yes,Don't know,Very easy,Maybe,3,Some of them,Yes,No,No,Yes,No,85,94
+28,Make,4,No,No,Sometimes,4,4,2,No,Yes,No,No,Don't know,Somewhat easy,Yes,5,Some of them,No,No,No,Don't know,No,153,127
+26,Female,4,Yes,No,Never,3,1,2,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Maybe,1,Some of them,No,No,Maybe,No,No,116,123
+27,M,4,Yes,Yes,Sometimes,1,5,2,Don't know,No,Yes,Don't know,Don't know,Somewhat easy,Yes,5,Some of them,Yes,No,Maybe,Yes,No,70,127
+38,Male,3,No,Yes,Sometimes,5,5,5,No,No,No,No,Yes,Somewhat easy,Maybe,2,Some of them,Yes,No,Maybe,Yes,No,177,117
+57,M,4,Yes,Yes,Rarely,1,4,1,Yes,Yes,No,No,Don't know,Don't know,Maybe,1,Some of them,Yes,No,Maybe,No,No,88,129
+28,Male,5,No,Yes,Sometimes,3,4,2,No,No,No,No,No,Very difficult,Yes,4,No,Some of them,No,Maybe,No,No,136,138
+26,male,3,No,No,Never,1,4,2,No,Yes,No,No,Don't know,Don't know,Maybe,3,Yes,Yes,Maybe,Maybe,No,No,90,119
+42,f,3,No,Yes,Rarely,5,4,2,Yes,Yes,No,No,Yes,Don't know,Yes,5,Some of them,No,No,Maybe,Don't know,No,173,112
+31,Male,1,No,Yes,Sometimes,4,5,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,1,Some of them,Yes,No,No,Yes,No,151,95
+58,Male,4,No,Yes,Rarely,5,3,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,1,Some of them,Yes,No,Yes,Yes,No,159,129
+29,Male,5,No,No,Sometimes,3,3,2,Don't know,No,No,No,Don't know,Very difficult,Yes,3,No,No,No,Maybe,No,No,117,136
+39,Female,4,No,Yes,Sometimes,3,4,3,Yes,Yes,No,Yes,Don't know,Don't know,Yes,5,Some of them,Some of them,No,Maybe,No,Yes,121,125
+34,Male,5,No,No,Sometimes,4,1,2,Don't know,No,No,No,Don't know,Very difficult,Maybe,3,Some of them,Yes,No,Maybe,Don't know,No,140,134
+57,Male,5,No,Yes,Sometimes,4,5,5,Yes,Not sure,Yes,Yes,Don't know,Don't know,Maybe,4,No,No,No,Maybe,Don't know,No,157,133
+27,Male,4,Yes,Yes,Sometimes,5,4,2,No,Not sure,No,No,Don't know,Somewhat difficult,Yes,5,Some of them,No,No,No,No,Yes,164,130
+23,male,3,Yes,Yes,Often,1,4,2,Don't know,No,Don't know,Don't know,Don't know,Don't know,No,5,Yes,Yes,Maybe,Yes,Don't know,No,71,115
+18,male,1,No,No,,4,2,2,Don't know,No,No,Don't know,Don't know,Very easy,Yes,3,No,No,No,Maybe,Don't know,No,143,95
+30,female,1,No,No,,1,2,2,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,4,Some of them,Yes,No,Maybe,Don't know,No,82,90
+23,Male,2,No,No,Never,2,3,1,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,Yes,Yes,Maybe,Yes,Yes,No,101,100
+43,M,3,No,Yes,Sometimes,5,4,4,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Yes,4,No,No,No,Yes,Don't know,No,162,111
+18,Female,4,Yes,Yes,Sometimes,2,4,1,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,Maybe,Maybe,Don't know,No,97,127
+29,male,3,No,Yes,Rarely,4,4,2,Yes,Yes,No,No,Don't know,Don't know,Maybe,3,Some of them,No,No,Maybe,Don't know,No,158,113
+48,M,1,No,No,Never,3,5,2,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,3,No,No,No,Maybe,Don't know,No,121,91
+43,male,2,No,Yes,Sometimes,2,5,2,No,Yes,Don't know,No,Don't know,Somewhat easy,Maybe,4,Some of them,Some of them,No,Yes,No,Yes,95,100
+28,Female,5,Yes,Yes,Sometimes,2,4,4,Don't know,Not sure,No,No,Don't know,Don't know,Yes,4,Some of them,No,No,Maybe,Don't know,No,107,139
+30,Male,5,Yes,Yes,Often,3,2,3,No,Yes,No,No,Yes,Very easy,No,5,Yes,Yes,No,No,Yes,No,128,140
+26,Male,2,No,No,Sometimes,4,3,5,No,No,No,No,Yes,Very easy,Maybe,4,Some of them,Yes,No,Maybe,Yes,No,154,109
+33,Male,5,No,No,Never,4,3,2,No,No,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,No,No,No,137,131
+31,Male,4,No,No,,5,4,5,Yes,Not sure,Don't know,Don't know,Yes,Don't know,No,3,No,Some of them,No,No,Yes,No,173,126
+30,M,5,No,No,Rarely,5,5,1,Don't know,Not sure,No,No,Don't know,Don't know,No,2,Some of them,Some of them,No,No,Don't know,No,166,137
+27,Male,5,No,No,,4,2,3,No,No,No,No,Don't know,Somewhat difficult,Yes,1,Some of them,No,No,Maybe,No,Yes,153,135
+24,Female,4,Yes,Yes,Sometimes,4,3,4,No,No,Don't know,Don't know,Don't know,Don't know,No,1,Some of them,Some of them,No,No,Don't know,Yes,136,122
+25,male,2,No,No,,2,1,3,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,3,Some of them,No,No,No,Don't know,No,102,110
+23,Female,4,Yes,Yes,Often,3,4,5,Yes,Not sure,Don't know,No,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,No,Yes,Yes,115,121
+36,m,2,No,Yes,Sometimes,1,3,2,Yes,Not sure,No,No,Don't know,Somewhat difficult,Yes,3,Some of them,No,No,No,No,Yes,83,106
+25,female,2,Yes,Yes,Often,2,3,1,Don't know,Not sure,No,No,Yes,Somewhat difficult,Yes,3,Some of them,No,No,Maybe,No,Yes,111,107
+54,Male,4,No,Yes,Sometimes,5,3,4,No,Yes,Yes,Yes,Yes,Very easy,No,1,Yes,Yes,Maybe,Maybe,No,No,172,121
+34,Male,3,No,No,Rarely,3,2,1,Don't know,Not sure,Don't know,Don't know,Don't know,Somewhat easy,No,4,Some of them,Some of them,No,Maybe,Yes,No,117,119
+38,female,3,No,Yes,,1,3,4,Yes,Yes,No,No,Yes,Don't know,Maybe,1,No,No,No,No,No,No,82,119
+40,Male,2,Yes,No,,4,4,4,No,No,No,No,No,Don't know,Yes,5,Some of them,No,No,Maybe,No,Yes,142,109
+32,male,3,No,No,,5,2,5,No,Not sure,No,Don't know,Don't know,Don't know,No,5,No,Some of them,No,Maybe,Don't know,No,176,110
+25,Male,1,No,No,Never,5,1,3,Don't know,Not sure,Don't know,Yes,Don't know,Don't know,No,5,Yes,Yes,No,Yes,Don't know,No,166,90
+35,Female,4,No,Yes,Sometimes,2,2,5,No,Yes,No,No,Don't know,Don't know,Yes,2,No,No,No,Maybe,No,No,100,120
+46,male,3,No,Yes,Sometimes,3,1,1,Yes,Yes,Yes,Yes,Don't know,Don't know,Maybe,1,Some of them,No,No,No,Yes,No,120,119
+42,male,5,No,No,Never,3,2,3,Yes,No,Yes,No,Don't know,Very difficult,Maybe,2,Yes,Yes,Maybe,Yes,No,No,128,137
+32,male,3,Yes,Yes,Sometimes,2,4,1,Yes,No,No,No,Don't know,Don't know,No,4,Yes,Yes,Maybe,Maybe,Yes,No,97,115
+47,M,3,Yes,Yes,Sometimes,2,1,4,Yes,Yes,Yes,Yes,Don't know,Very easy,No,2,Some of them,Yes,No,Yes,Yes,No,99,113
+22,Male,1,No,No,,2,4,4,Yes,Not sure,Yes,Don't know,Yes,Don't know,No,5,Some of them,Yes,No,Maybe,Yes,No,96,93
+33,Female,1,No,Yes,Sometimes,5,2,5,Yes,Yes,Yes,Yes,Don't know,Very easy,No,1,Some of them,Some of them,No,No,Don't know,No,180,100
+25,f,2,No,No,Sometimes,4,5,4,No,No,No,No,No,Somewhat easy,Maybe,1,Some of them,No,No,No,Yes,No,152,107
+29,M,2,No,No,,5,4,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,2,No,No,No,Maybe,Don't know,No,163,109
+39,Male,2,No,No,Never,5,2,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,4,Yes,Yes,No,No,Yes,No,160,108
+38,male,2,Yes,Yes,Sometimes,5,3,5,Yes,Not sure,Yes,Yes,Yes,Don't know,Yes,4,No,No,No,No,No,No,176,110
+43,Male,4,No,No,,1,1,3,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,No,No,No,Don't know,No,81,129
+46,Male,1,No,Yes,Rarely,5,1,1,Yes,Not sure,Yes,Yes,Yes,Don't know,No,4,Some of them,Yes,No,Maybe,Yes,No,167,96
+38,Female,2,Yes,Yes,Sometimes,1,5,5,Yes,Yes,Yes,Yes,Yes,Very easy,Maybe,4,Yes,Yes,No,No,No,Yes,77,106
+33,Male,1,No,Yes,Sometimes,3,5,5,Yes,Yes,No,No,Yes,Very easy,Yes,3,Some of them,Some of them,No,Maybe,No,No,122,98
+34,Male,2,Yes,Yes,Often,3,1,3,No,Yes,No,No,Yes,Very easy,Maybe,3,Yes,Yes,No,No,No,No,135,105
+62,M,4,No,No,Never,2,2,4,Yes,Yes,Don't know,Yes,Don't know,Don't know,Maybe,1,Some of them,Yes,Maybe,Maybe,Yes,No,109,124
+23,F,1,No,No,,1,1,1,Don't know,Not sure,Don't know,Don't know,Yes,Don't know,Maybe,2,Some of them,Some of them,No,No,Don't know,No,86,92
+35,Male,2,No,No,,1,2,1,No,No,No,No,Don't know,Don't know,Maybe,3,No,No,No,No,No,No,91,107
+25,Male,1,Yes,No,Rarely,5,2,2,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,1,No,No,No,No,Don't know,Yes,161,91
+36,M,5,Yes,Yes,Sometimes,2,2,4,Don't know,Yes,Don't know,No,Yes,Somewhat difficult,Maybe,3,Some of them,Yes,No,Yes,Yes,No,105,138
+41,Female,4,Yes,Yes,Rarely,2,3,1,Yes,Yes,Yes,Yes,Yes,Very easy,Maybe,1,Some of them,Some of them,No,No,Yes,No,104,127
+24,male,2,No,No,Sometimes,5,1,1,Yes,Yes,Don't know,Don't know,Yes,Somewhat easy,No,4,Some of them,Some of them,Maybe,Maybe,Yes,No,172,102
+51,Male,1,No,Yes,Sometimes,1,5,4,No,Yes,Yes,No,No,Somewhat difficult,Yes,1,No,No,No,No,Don't know,Yes,85,100
+29,M,1,No,Yes,Sometimes,5,4,4,Yes,Yes,No,Yes,Yes,Very easy,No,1,No,Some of them,No,No,Yes,No,171,95
+31,Female,3,Yes,Yes,Sometimes,5,4,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,4,Some of them,Yes,No,No,Yes,No,172,114
+27,Male,4,No,No,,3,1,4,No,No,No,No,Don't know,Don't know,No,2,Some of them,Yes,No,Yes,Don't know,No,136,128
+31,Male,3,No,Yes,Rarely,1,4,5,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,No,2,Yes,Yes,Yes,Yes,No,No,88,119
+27,female,5,Yes,No,Sometimes,1,5,4,No,No,No,No,No,Very difficult,Yes,2,No,No,No,Maybe,No,No,87,134
+23,Male,2,No,No,Rarely,2,1,3,Don't know,No,No,Don't know,Don't know,Very easy,No,2,Some of them,Yes,Maybe,Maybe,Yes,No,101,107
+21,Male,2,No,No,Never,3,4,5,Don't know,Not sure,Don't know,No,Don't know,Don't know,Yes,4,No,No,No,Maybe,Don't know,No,134,104
+27,Female,3,Yes,Yes,Sometimes,1,2,2,No,Yes,No,No,No,Somewhat difficult,Yes,4,Some of them,Some of them,No,No,No,No,87,114
+39,M,2,Yes,Yes,Often,3,4,1,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,Yes,2,Some of them,Yes,No,No,No,No,120,100
+26,M,5,Yes,Yes,Never,1,3,4,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,4,No,No,No,No,No,No,82,139
+27,Male,1,No,No,Never,3,5,2,Don't know,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,129,99
+22,Female,3,Yes,Yes,Sometimes,1,1,5,Yes,Yes,No,Don't know,Don't know,Don't know,No,3,Some of them,Some of them,No,No,No,Yes,72,114
+26,F,3,Yes,Yes,Often,4,2,3,Don't know,No,No,No,Don't know,Somewhat difficult,Maybe,3,No,No,No,Maybe,No,No,148,116
+31,Female,1,Yes,Yes,Rarely,1,2,5,Yes,Yes,No,No,Yes,Somewhat easy,No,5,Yes,Yes,No,No,Yes,No,76,92
+32,male,3,No,No,Never,1,2,1,Don't know,No,No,No,Don't know,Don't know,No,3,Yes,Yes,Yes,Yes,Yes,No,91,113
+28,female,3,Yes,Yes,Often,1,2,4,Yes,No,No,Don't know,Don't know,Don't know,Yes,2,Some of them,Some of them,No,No,No,Yes,89,113
+28,Androgyne,2,Yes,Yes,Rarely,5,2,3,No,Not sure,No,No,Yes,Somewhat difficult,Yes,3,Some of them,Some of them,Yes,No,No,Yes,162,103
+23,female,1,No,No,,1,1,3,Don't know,Not sure,No,No,Don't know,Very easy,Maybe,5,No,Some of them,No,Yes,Yes,No,75,96
+30,Male,1,No,No,Never,3,4,2,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,No,4,Yes,Yes,Maybe,Maybe,Yes,No,117,92
+36,Male,1,Yes,Yes,Sometimes,3,3,5,Yes,No,No,Yes,Don't know,Somewhat difficult,Yes,1,Some of them,Yes,No,Yes,No,No,135,90
+21,M,3,Yes,No,,3,5,2,Yes,Yes,Yes,Yes,Yes,Don't know,No,3,Some of them,Yes,No,Maybe,Yes,No,127,114
+30,male,1,No,No,Often,4,4,5,No,No,Don't know,No,Don't know,Somewhat easy,Maybe,4,Some of them,Some of them,Maybe,Yes,Don't know,No,145,94
+25,Woman,5,Yes,No,,5,1,3,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Maybe,Don't know,No,159,138
+32,Male,2,No,Yes,Sometimes,2,1,1,No,No,No,No,Don't know,Very easy,No,5,Some of them,Yes,Maybe,Yes,Don't know,No,113,102
+29,female,4,No,Yes,Sometimes,5,3,5,No,No,No,No,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,No,Yes,No,161,123
+21,Agender,4,No,Yes,Sometimes,2,3,1,No,Yes,Yes,No,Yes,Somewhat easy,Maybe,5,Some of them,Some of them,No,No,Yes,No,105,124
+27,Female,3,Yes,Yes,Rarely,5,2,2,No,No,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,No,Yes,Don't know,No,179,115
+32,Female,5,No,Yes,Often,3,4,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,126,135
+34,M,1,No,No,Sometimes,4,3,5,Yes,Yes,Yes,Yes,Yes,Very easy,No,3,Some of them,Yes,No,Maybe,Yes,No,151,95
+33,M,2,No,No,,5,4,5,Don't know,No,Don't know,Don't know,Don't know,Don't know,Yes,4,Some of them,No,No,Maybe,Don't know,No,167,101
+22,Male,2,Yes,Yes,Sometimes,4,1,3,No,Not sure,No,Don't know,Don't know,Somewhat easy,No,5,Some of them,Yes,Maybe,Yes,Yes,No,157,102
+24,M,1,No,No,,5,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,Yes,No,164,96
+65,Male,2,No,No,,3,2,2,No,No,No,No,Don't know,Very easy,Maybe,3,Some of them,No,No,No,Yes,No,129,105
+27,Male,2,Yes,Yes,Sometimes,1,3,4,Don't know,No,No,Don't know,Don't know,Don't know,No,4,Some of them,No,No,No,Yes,No,74,105
+33,Male,4,No,No,Never,3,3,3,Don't know,Not sure,Don't know,Don't know,Yes,Very easy,No,4,Some of them,Yes,Maybe,Yes,Yes,No,124,129
+36,Male,2,No,Yes,Rarely,1,5,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,4,Some of them,Some of them,No,No,Don't know,No,90,105
+40,Male,5,No,No,Never,5,2,3,No,No,No,No,Don't know,Somewhat difficult,No,2,Some of them,Some of them,No,No,No,No,168,134
+28,male,4,No,Yes,Sometimes,2,2,3,Yes,Yes,No,No,Yes,Somewhat difficult,Maybe,5,Some of them,No,No,Maybe,No,No,96,129
+39,Male,5,No,Yes,Sometimes,2,2,2,Yes,Not sure,Yes,Don't know,Yes,Don't know,Yes,1,Yes,Yes,No,Maybe,Don't know,No,95,135
+32,Male,1,No,Yes,Sometimes,2,2,2,Yes,No,No,Yes,Don't know,Somewhat easy,No,3,Yes,Some of them,Maybe,Yes,Don't know,No,97,95
+31,male,5,Yes,No,Sometimes,4,1,3,Yes,Not sure,Don't know,Don't know,Don't know,Somewhat easy,Maybe,4,No,Some of them,No,Yes,No,No,141,140
+38,Make,4,Yes,Yes,Sometimes,3,1,1,Don't know,No,No,No,Don't know,Don't know,Maybe,1,Some of them,No,No,No,Don't know,No,133,121
+23,Male,5,Yes,Yes,Rarely,5,2,1,No,Yes,No,No,Don't know,Don't know,Maybe,3,Some of them,Yes,No,No,Yes,No,175,140
+42,Make,2,No,Yes,Often,3,3,4,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,3,Yes,Yes,Maybe,Maybe,Don't know,No,116,108
+27,Female,5,No,No,Sometimes,2,2,2,Don't know,Not sure,Don't know,Yes,Don't know,Don't know,No,4,Some of them,Yes,No,No,Yes,No,101,138
+26,Female,3,Yes,Yes,Sometimes,1,2,4,Yes,Yes,No,No,Yes,Somewhat difficult,No,1,Yes,Yes,No,No,No,Yes,75,120
+50,Male,1,No,No,Never,1,4,3,No,Yes,No,No,Don't know,Don't know,No,2,No,No,No,Maybe,No,No,70,93
+37,Male,3,Yes,No,Never,2,2,3,Don't know,No,No,Don't know,Don't know,Somewhat easy,No,2,Yes,Yes,No,No,Yes,No,111,110
+23,Male,1,No,No,,5,5,3,Don't know,No,Don't know,No,Don't know,Don't know,No,4,Yes,Yes,No,Maybe,Don't know,No,172,97
+33,M,5,Yes,No,Sometimes,3,4,3,Don't know,Not sure,No,No,Yes,Very easy,No,2,Some of them,Yes,No,No,Yes,No,128,138
+29,male,2,No,No,Never,5,1,5,Yes,Yes,No,No,Yes,Very difficult,Yes,3,Some of them,No,No,Yes,No,No,169,105
+34,Male,2,Yes,Yes,Sometimes,1,2,5,Yes,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,Maybe,Don't know,No,81,101
+41,male,3,Yes,Yes,Often,1,1,2,Yes,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,Yes,80,118
+50,Male,3,Yes,No,,5,2,4,Don't know,No,No,Don't know,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Maybe,Don't know,No,162,111
+29,Male,1,No,Yes,Never,1,2,5,Yes,Not sure,Yes,Yes,Yes,Somewhat difficult,Maybe,5,Some of them,No,No,Maybe,Don't know,Yes,81,94
+35,Male,5,No,No,Never,1,1,1,No,Yes,No,No,Yes,Very easy,No,1,Some of them,Yes,Maybe,Maybe,Yes,No,75,131
+27,Male,5,No,No,Sometimes,3,1,4,No,No,No,No,Yes,Don't know,Yes,1,Some of them,Yes,No,No,No,No,114,133
+40,Female,4,No,No,Never,5,3,3,Don't know,Not sure,No,No,Don't know,Somewhat easy,Maybe,1,Yes,Yes,Maybe,Maybe,Don't know,No,172,127
+27,Male,4,No,Yes,Often,4,4,5,No,No,No,No,Don't know,Don't know,Maybe,2,Some of them,No,No,Maybe,No,Yes,146,121
+29,f,3,No,No,Never,1,2,3,Yes,Yes,Yes,No,Yes,Don't know,Maybe,5,Some of them,Some of them,No,Maybe,Don't know,Yes,81,110
+31,Male,3,Yes,Yes,Sometimes,5,5,5,No,No,No,No,Don't know,Somewhat easy,Maybe,2,Yes,Yes,No,Maybe,Don't know,No,162,117
+43,Male,3,No,Yes,Sometimes,5,2,1,No,Yes,No,No,Don't know,Somewhat easy,No,4,Yes,Yes,No,Maybe,Don't know,No,163,116
+34,Male,1,Yes,Yes,Sometimes,5,5,1,Yes,Yes,No,No,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,Yes,Don't know,Yes,158,98
+29,Male,1,Yes,Yes,Sometimes,5,2,5,Don't know,No,No,No,No,Somewhat difficult,Yes,1,Some of them,Some of them,No,Maybe,Don't know,No,170,94
+19,Male,2,Yes,Yes,Sometimes,2,3,3,No,No,No,No,Don't know,Don't know,Maybe,3,Some of them,No,No,Maybe,Don't know,No,96,102
+41,m,3,Yes,Yes,Sometimes,5,4,3,Yes,Not sure,Yes,Yes,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,No,No,No,178,113
+29,Male,1,Yes,No,Never,2,1,1,Yes,Yes,Yes,Yes,Don't know,Don't know,No,3,Some of them,Yes,No,Maybe,Yes,No,105,98
+23,Male,1,No,No,Rarely,5,5,2,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,Some of them,Some of them,No,No,Yes,No,159,95
+24,Female,5,Yes,Yes,Sometimes,3,2,5,Yes,Not sure,No,No,Don't know,Somewhat difficult,Yes,3,No,No,No,No,No,Yes,134,133
+31,M,2,No,No,,4,3,2,Don't know,No,No,Don't know,Don't know,Don't know,Yes,2,No,No,No,Maybe,Don't know,No,156,109
+43,Male,3,No,No,,4,4,3,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,4,Yes,Yes,No,No,Yes,No,139,119
+31,Male,3,Yes,Yes,Rarely,4,4,2,No,No,No,Don't know,Don't know,Somewhat difficult,Yes,3,Some of them,No,No,No,No,Yes,141,116
+29,Male,4,Yes,No,Often,4,1,2,Yes,Yes,Yes,Yes,Don't know,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,138,127
+35,Male,4,Yes,No,,4,5,1,No,No,Yes,Yes,Don't know,Very easy,No,3,Yes,Yes,No,Maybe,Yes,No,156,127
+33,Male,2,Yes,Yes,Sometimes,4,4,5,Yes,Not sure,No,No,Yes,Somewhat difficult,Yes,1,No,No,No,No,No,No,152,105
+30,cis-female/femme,5,Yes,Yes,Often,1,5,5,No,Yes,No,Yes,Yes,Somewhat difficult,No,5,Yes,Yes,No,No,Yes,No,84,133
+27,male,2,No,No,,5,3,1,Yes,Not sure,Don't know,Don't know,Yes,Don't know,Maybe,4,No,No,No,Maybe,No,No,161,108
+32,Male,5,No,No,Sometimes,3,4,2,No,Yes,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,No,No,129,132
+50,Male,3,No,No,Sometimes,2,3,3,Don't know,No,No,Don't know,Don't know,Don't know,Yes,4,Some of them,Some of them,No,Maybe,Don't know,No,105,110
+24,male,1,No,No,Never,3,5,2,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,4,Some of them,No,No,Maybe,No,No,127,95
+27,Male,4,No,No,,5,5,4,Don't know,No,No,No,Don't know,Don't know,No,4,Yes,Yes,No,Maybe,Yes,No,177,128
+27,Male,1,No,No,Never,5,5,2,No,No,No,No,Don't know,Don't know,Yes,1,No,No,No,Maybe,Don't know,No,165,91
+32,Male,4,No,Yes,Sometimes,5,3,1,No,Yes,No,No,Yes,Somewhat easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,162,129
+42,Male,1,No,No,Rarely,3,4,2,No,Yes,No,No,Don't know,Very easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,121,92
+37,Male,2,No,No,Often,4,2,3,Don't know,No,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,No,No,No,157,100
+30,Male,4,No,No,Sometimes,2,3,1,Don't know,Not sure,No,No,Don't know,Somewhat easy,Maybe,5,Some of them,No,No,Yes,No,Yes,112,120
+29,Male,5,No,No,Rarely,4,4,5,Yes,No,No,No,Don't know,Very easy,Yes,5,Some of them,No,No,No,Don't know,No,146,138
+30,Male,3,No,Yes,Often,4,1,1,No,Not sure,No,Yes,Don't know,Somewhat difficult,No,4,Yes,Yes,No,Maybe,Yes,No,140,110
+35,Male,1,No,No,Never,2,4,1,Yes,No,Yes,Don't know,Don't know,Don't know,No,1,Some of them,Some of them,Maybe,Maybe,Yes,No,97,96
+35,Male,2,Yes,Yes,Rarely,2,1,3,Yes,Yes,No,No,Yes,Very difficult,Yes,3,Some of them,No,No,Maybe,No,No,99,101
+38,male,5,Yes,No,Often,1,3,3,No,Not sure,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,Maybe,Maybe,Don't know,No,76,135
+22,Male,4,Yes,Yes,Sometimes,1,3,2,Yes,Yes,No,No,Yes,Very easy,No,2,Some of them,Yes,Maybe,Yes,Yes,No,85,127
+24,m,1,Yes,No,Sometimes,3,3,2,Don't know,No,No,No,Don't know,Somewhat easy,No,5,Some of them,Some of them,No,Maybe,Don't know,No,118,95
+22,M,2,No,No,Never,3,3,1,Don't know,Not sure,No,No,Don't know,Don't know,No,5,Some of them,Yes,Maybe,Yes,No,Yes,123,109
+31,Female,2,No,Yes,Often,1,3,4,Yes,Yes,No,No,Don't know,Very easy,Maybe,3,Some of them,Some of them,No,Yes,Don't know,No,88,103
+23,female,1,Yes,Yes,Sometimes,3,3,2,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Yes,4,No,No,No,No,Don't know,No,116,99
+31,Female,5,Yes,Yes,Sometimes,4,3,1,Don't know,No,No,No,Don't know,Don't know,No,1,Some of them,Some of them,No,No,Don't know,No,137,133
+28,Female,4,Yes,Yes,Rarely,2,3,2,Yes,Yes,Yes,Yes,Don't know,Somewhat difficult,Maybe,2,No,Some of them,No,No,No,No,95,121
+37,Guy (-ish) ^_^,1,Yes,Yes,Sometimes,2,4,5,Yes,Yes,No,No,Don't know,Somewhat difficult,Yes,5,Some of them,Some of them,No,Maybe,No,No,107,99
+34,male,4,Yes,Yes,Sometimes,2,3,2,No,Yes,No,No,Yes,Somewhat easy,No,3,Some of them,Some of them,No,No,No,No,110,123
+32,male leaning androgynous,3,No,No,Sometimes,3,4,5,No,Yes,No,No,Yes,Very difficult,Yes,3,Some of them,No,No,Maybe,No,Yes,126,111
+28,Male,1,Yes,Yes,Sometimes,2,5,2,Yes,Not sure,No,Don't know,Don't know,Don't know,Yes,3,Some of them,Some of them,No,No,Don't know,Yes,110,93
+24,Female,3,No,Yes,Sometimes,4,5,1,No,No,No,No,Don't know,Don't know,Maybe,2,No,Some of them,No,Maybe,Don't know,No,151,112
+56,Male ,1,Yes,Yes,Rarely,2,1,2,Yes,Yes,No,No,Don't know,Don't know,Yes,5,Some of them,Some of them,No,No,Don't know,No,106,99
+31,Male,2,No,No,Sometimes,3,4,2,No,No,No,No,No,Very easy,No,4,Yes,Yes,Maybe,Maybe,Yes,No,118,102
+34,female,5,No,Yes,Sometimes,2,2,1,Yes,Yes,No,Don't know,Don't know,Somewhat easy,Maybe,4,Some of them,Yes,No,No,Yes,No,112,134
+35,m,4,No,Yes,Rarely,1,1,3,Don't know,No,Yes,Don't know,Don't know,Very easy,No,2,Some of them,Yes,No,No,Yes,No,90,126
+28,male,1,No,No,Never,4,4,2,No,No,No,No,Don't know,Somewhat easy,No,4,Some of them,Some of them,Yes,Yes,Don't know,No,146,96
+36,male,5,Yes,Yes,Often,2,1,4,No,No,No,No,Don't know,Somewhat easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,Yes,96,133
+30,Male,3,No,Yes,Often,2,5,3,No,No,No,No,Yes,Somewhat easy,No,4,Some of them,Yes,No,Maybe,Yes,No,102,119
+35,Male,5,No,No,,4,4,3,Yes,Not sure,No,No,Yes,Very easy,No,3,Some of them,Yes,No,No,Yes,No,157,134
+49,male,4,Yes,Yes,Sometimes,5,5,3,No,Yes,Yes,No,Don't know,Somewhat difficult,Yes,2,No,No,No,No,No,Yes,175,128
+36,Male,2,No,No,,4,4,1,Yes,Yes,No,No,Yes,Very easy,No,3,Some of them,Yes,Maybe,Maybe,Yes,No,144,107
+35,male,3,No,No,,5,5,4,No,No,No,No,Don't know,Very easy,Maybe,2,Some of them,Some of them,No,No,Don't know,No,171,117
+29,Female,3,Yes,Yes,Sometimes,5,1,1,Yes,Yes,Yes,Yes,No,Somewhat difficult,Yes,4,Some of them,Some of them,No,No,No,Yes,164,117
+57,Male,4,No,No,Never,3,5,4,Yes,Yes,No,Yes,Yes,Somewhat difficult,Yes,1,No,No,No,Maybe,Don't know,Yes,123,126
+31,female,2,Yes,Yes,Rarely,4,1,5,Yes,No,No,No,No,Don't know,Maybe,1,Some of them,No,No,No,Don't know,Yes,155,102
+37,Male,2,No,No,Never,2,2,4,No,No,No,No,Don't know,Don't know,Yes,4,No,No,No,Maybe,Don't know,No,106,106
+25,Male,2,Yes,Yes,Sometimes,3,1,3,No,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Maybe,No,No,121,102
+30,Male,2,No,No,Sometimes,3,3,2,No,No,No,No,Don't know,Very easy,No,3,Some of them,Some of them,No,No,Don't know,No,129,105
+26,F,1,Yes,No,Sometimes,5,4,5,No,Yes,Yes,Yes,Don't know,Somewhat easy,No,3,Yes,Yes,No,No,Don't know,No,176,98
+22,Female,1,No,No,Often,5,2,2,No,No,No,No,Don't know,Don't know,No,3,No,Some of them,No,Yes,Don't know,No,164,91
+39,M,5,No,No,Rarely,3,5,3,Don't know,No,Yes,Yes,Don't know,Don't know,No,4,Some of them,Some of them,No,Maybe,Don't know,No,124,137
+29,Male,1,Yes,Yes,Never,4,4,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,2,No,No,No,No,No,No,142,93
+54,male,5,Yes,Yes,Sometimes,2,4,5,Don't know,Not sure,No,No,Don't know,Very easy,No,4,Some of them,Yes,Yes,Yes,Don't know,Yes,92,135
+34,Female,1,Yes,No,Never,5,5,5,Don't know,No,Yes,Yes,Don't know,Don't know,Yes,2,No,No,No,No,Don't know,Yes,159,90
+32,M,4,No,Yes,Never,3,3,1,Yes,Not sure,Yes,Yes,Don't know,Very easy,Maybe,2,No,No,No,No,Yes,No,131,129
+25,Male,2,No,No,,3,2,5,No,No,No,No,Don't know,Don't know,Maybe,3,Yes,Yes,No,Yes,Don't know,No,129,106
+29,male,3,No,No,Rarely,4,5,1,No,No,No,No,No,Somewhat difficult,No,5,Some of them,No,No,No,Yes,No,155,116
+32,male,2,No,No,Never,4,3,3,No,No,No,No,Don't know,Don't know,No,2,Some of them,Yes,No,Maybe,Don't know,No,140,104
+30,M,3,Yes,Yes,Sometimes,1,4,5,Yes,Yes,No,Don't know,Yes,Don't know,Maybe,3,Some of them,Yes,No,Yes,Yes,No,78,115
+31,male,3,No,No,,2,2,4,Don't know,No,No,Don't know,Don't know,Somewhat easy,No,1,Some of them,Yes,Maybe,Maybe,Don't know,No,101,113
+20,F,3,No,No,Rarely,1,2,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,1,Some of them,Some of them,No,Maybe,Yes,No,89,117
+27,Male,2,No,No,Never,4,1,2,Don't know,No,No,Don't know,Don't know,Don't know,No,4,Some of them,Yes,Maybe,Maybe,Don't know,No,151,110
+32,Male,3,No,No,Never,1,2,2,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,73,117
+26,Male,5,No,No,Never,2,1,2,No,No,No,No,Don't know,Somewhat difficult,Maybe,2,Some of them,Yes,Maybe,Maybe,Yes,No,92,132
+30,Male,3,No,No,Sometimes,3,4,2,Don't know,No,No,No,Yes,Very easy,No,4,Some of them,Some of them,No,No,Don't know,No,136,112
+30,Male,2,No,Yes,Sometimes,4,1,4,No,No,Don't know,No,Don't know,Very difficult,Maybe,2,Some of them,No,No,No,No,No,147,108
+22,male,1,No,No,,3,4,3,Don't know,No,Don't know,Don't know,Don't know,Very easy,Maybe,2,Some of them,Some of them,Maybe,Maybe,Yes,Yes,125,96
+24,male,2,No,No,,5,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,No,No,No,No,Don't know,No,165,108
+26,m,1,No,No,Never,5,4,3,No,No,No,No,Don't know,Don't know,Maybe,2,No,No,No,No,Don't know,No,172,96
+43,male,1,No,No,,1,3,2,Don't know,No,No,No,Don't know,Don't know,No,5,Some of them,Yes,Maybe,Maybe,Don't know,No,84,99
+26,Male,5,No,No,Never,5,1,1,No,Not sure,No,Don't know,Don't know,Somewhat difficult,No,3,Some of them,No,No,Maybe,Don't know,No,175,138
+23,Male,1,Yes,No,Sometimes,4,5,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,2,No,No,No,Maybe,Don't know,No,138,94
+26,Man,3,No,No,,4,1,5,Yes,Not sure,Don't know,Yes,Don't know,Somewhat easy,No,3,Some of them,Some of them,No,No,Yes,No,140,114
+26,female,5,Yes,No,Never,1,4,5,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,4,Some of them,No,No,No,Yes,No,80,132
+35,Male,5,Yes,No,Sometimes,4,4,2,Don't know,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,No,No,139,138
+28,Male,1,No,Yes,Sometimes,4,1,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,5,Some of them,Yes,No,Maybe,Don't know,No,150,97
+22,Male,1,No,No,,3,4,4,No,No,No,No,Don't know,Don't know,Maybe,3,Some of them,Yes,Maybe,Maybe,Don't know,No,134,98
+29,Female,2,Yes,Yes,Rarely,1,1,4,Don't know,No,No,No,Don't know,Don't know,Yes,4,No,No,No,No,Don't know,No,79,109
+29,Male,3,No,No,,3,2,1,No,Yes,No,No,Yes,Very easy,No,5,Yes,Yes,Yes,Yes,Yes,No,128,118
+45,Male,5,No,Yes,Often,5,5,3,Yes,Not sure,No,Yes,Don't know,Very easy,No,3,Yes,Yes,No,Maybe,Yes,No,173,138
+33,male,2,No,Yes,Rarely,4,5,1,No,No,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,No,Maybe,Don't know,Yes,150,100
+38,Male,1,No,Yes,Sometimes,1,2,1,Yes,Yes,Yes,Yes,Don't know,Don't know,No,4,Some of them,Yes,No,No,Don't know,No,85,98
+19,Trans woman,2,Yes,Yes,Often,5,5,4,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Maybe,1,No,No,No,Maybe,No,No,176,102
+29,female,5,No,Yes,Rarely,5,5,1,Yes,Yes,Yes,Don't know,Yes,Somewhat easy,No,3,No,Yes,No,Maybe,Don't know,No,176,134
+21,Female,1,No,No,,1,4,2,No,No,No,No,Don't know,Don't know,Yes,5,Some of them,No,No,No,Don't know,No,88,91
+23,Female,2,Yes,Yes,Sometimes,5,1,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,No,Don't know,No,158,109
+33,female,1,Yes,Yes,Rarely,3,2,4,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,4,Some of them,Yes,No,No,Yes,No,115,96
+49,Male,1,Yes,Yes,Sometimes,3,4,3,Yes,Not sure,Yes,Yes,Yes,Somewhat easy,Maybe,3,Some of them,Yes,No,No,Yes,No,135,98
+28,Male,5,No,No,,3,5,1,Don't know,No,No,No,Don't know,Don't know,Maybe,2,Some of them,No,No,No,Don't know,No,119,136
+27,f,1,No,Yes,Sometimes,4,5,4,Don't know,Not sure,Yes,Don't know,Yes,Very easy,No,2,Yes,Yes,Maybe,Maybe,Yes,No,156,90
+23,male,2,No,Yes,Sometimes,5,3,5,Yes,No,No,No,Don't know,Somewhat easy,Maybe,3,Some of them,Some of them,No,No,Don't know,No,180,106
+29,M,5,No,No,Never,4,2,5,No,No,No,No,Yes,Somewhat easy,No,1,Yes,Yes,No,Maybe,Yes,No,158,136
+30,m,4,No,No,,5,5,4,Don't know,No,No,Don't know,Yes,Somewhat easy,No,3,Some of them,No,Maybe,Maybe,Don't know,No,173,121
+28,Female,1,No,No,,5,2,3,Yes,Not sure,Don't know,Don't know,Don't know,Somewhat easy,No,3,Some of them,Yes,No,No,Don't know,No,175,93
+32,Male,3,No,No,,1,2,5,No,No,No,No,Don't know,Don't know,Yes,5,No,No,No,Yes,No,No,80,113
+32,Male,5,No,Yes,Sometimes,2,5,3,Yes,Yes,No,No,Yes,Very easy,No,1,No,Yes,No,No,Yes,No,98,139
+37,Male,3,No,No,,4,3,1,No,No,No,No,Don't know,Somewhat easy,Maybe,5,Some of them,Some of them,No,Maybe,No,No,150,110
+39,F,3,No,No,,3,2,5,No,Yes,No,No,Don't know,Very difficult,Yes,3,No,No,No,Maybe,No,No,135,116
+31,male,3,No,No,,1,1,2,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,No,No,No,Yes,No,75,117
+29,Male,4,No,No,,1,3,5,No,No,No,Don't know,Don't know,Somewhat difficult,Maybe,3,Some of them,No,No,No,Don't know,No,80,123
+30,M,1,No,No,,3,5,2,Yes,No,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Yes,No,No,Don't know,No,127,99
+33,M,5,Yes,Yes,Rarely,4,3,5,No,Yes,Yes,Yes,No,Very difficult,No,5,Yes,Yes,No,No,Yes,Yes,138,132
+37,male,5,Yes,Yes,Sometimes,1,4,3,Yes,Yes,Don't know,Don't know,Yes,Don't know,Maybe,2,Yes,Yes,No,No,Don't know,No,88,140
+23,Male,1,No,Yes,Often,1,2,3,Yes,Yes,Yes,No,Yes,Somewhat easy,No,1,Some of them,Yes,No,Maybe,Yes,No,89,97
+43,M,5,Yes,Yes,Sometimes,1,4,2,Yes,Not sure,No,Yes,Don't know,Somewhat easy,Yes,4,No,No,No,No,No,No,84,131
+32,Male,5,No,Yes,Rarely,3,4,5,Don't know,No,No,No,Don't know,Don't know,Maybe,4,Yes,Yes,No,Maybe,No,Yes,132,131
+26,Male,4,No,No,Never,1,4,1,Don't know,Not sure,No,No,Don't know,Don't know,Yes,5,Some of them,No,No,No,No,No,70,127
+32,Male,2,No,Yes,Sometimes,3,4,3,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,No,3,Yes,Yes,Yes,Yes,Don't know,No,133,108
+37,F,3,No,No,,3,3,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,Yes,1,Some of them,No,No,No,Don't know,No,122,113
+29,Male,5,No,Yes,Often,3,2,3,Yes,Yes,No,No,Yes,Very easy,No,1,Yes,Yes,Maybe,Maybe,Yes,No,121,132
+34,Male,1,No,No,,4,4,2,No,No,No,No,Don't know,Somewhat easy,Maybe,3,Some of them,Yes,No,Maybe,Don't know,No,145,97
+27,male,5,No,No,,3,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Yes,Yes,No,No,Yes,No,128,132
+30,male,5,Yes,No,Never,4,5,2,Don't know,No,No,Don't know,Don't know,Very easy,No,5,Some of them,Yes,No,Maybe,Don't know,No,150,136
+29,Male,4,No,No,Never,4,2,1,Yes,Yes,No,Yes,Yes,Don't know,Maybe,1,Some of them,Some of them,No,No,No,No,154,124
+32,Male,2,Yes,Yes,Sometimes,5,4,1,Yes,Yes,Don't know,Don't know,Don't know,Very difficult,Yes,5,Some of them,No,No,No,No,No,172,107
+-1726,male,3,No,Yes,Sometimes,4,1,4,No,No,No,No,Don't know,Somewhat difficult,Yes,2,No,No,No,Maybe,Don't know,No,158,118
+25,Male,1,No,No,,3,3,2,Yes,Yes,Don't know,Yes,Yes,Somewhat easy,Maybe,1,Some of them,Yes,Yes,Yes,Yes,No,127,92
+37,male,5,No,No,,3,3,2,Yes,Yes,Yes,No,Yes,Somewhat easy,No,2,Yes,Yes,Maybe,Maybe,Yes,No,124,137
+29,Male,2,Yes,No,,2,2,4,No,No,No,No,Don't know,Very easy,No,1,Some of them,Yes,No,Maybe,Yes,No,96,107
+27,Man,1,No,No,,3,5,2,Yes,Not sure,No,Don't know,Don't know,Don't know,No,3,Yes,Yes,No,No,Don't know,No,136,92
+33,Male,4,No,No,,1,5,2,Don't know,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,Maybe,Don't know,No,85,130
+30,male,4,Yes,Yes,Sometimes,5,1,2,Don't know,No,No,No,No,Very difficult,Yes,3,Some of them,No,No,Yes,No,Yes,173,123
+29,male,4,No,No,,5,2,2,No,Yes,No,No,Don't know,Somewhat difficult,Maybe,3,Yes,Yes,No,Maybe,Don't know,No,163,121
+25,Male,1,Yes,Yes,Never,1,2,4,Don't know,No,Yes,Don't know,Don't know,Don't know,Yes,1,Some of them,Yes,No,No,No,No,83,92
+33,Male,4,Yes,Yes,Sometimes,4,5,3,No,Yes,No,No,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Maybe,Don't know,No,157,128
+31,Male,4,No,No,Never,1,3,5,No,No,No,No,No,Don't know,No,1,Some of them,Some of them,No,Maybe,No,No,82,122
+21,male,4,No,No,Rarely,4,4,4,Don't know,No,No,No,Don't know,Very easy,Maybe,1,Some of them,Some of them,No,Maybe,No,No,150,130
+30,Male,5,Yes,Yes,Sometimes,1,5,1,Don't know,No,No,No,No,Very difficult,Yes,1,No,No,No,No,No,No,79,132
+29,Male,2,No,No,,3,4,2,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Yes,Yes,No,No,No,No,124,100
+43,Male,2,No,Yes,Sometimes,4,1,2,No,No,No,No,Yes,Very difficult,Yes,3,Yes,No,No,Maybe,No,Yes,143,100
+37,m,5,No,Yes,Often,4,1,3,No,No,No,No,Don't know,Don't know,Yes,2,Yes,Yes,Maybe,Yes,No,No,150,137
+24,Male,3,No,No,,3,2,2,No,No,Yes,No,Don't know,Don't know,Maybe,2,Yes,Some of them,No,No,Don't know,No,116,117
+29,Male,3,No,No,,5,2,5,Don't know,Not sure,No,No,Don't know,Very easy,No,3,Yes,Yes,No,No,Don't know,No,172,112
+31,Male,2,No,No,,4,4,2,Yes,Yes,Yes,Yes,Yes,Don't know,No,3,Yes,Yes,No,No,Don't know,No,155,104
+5,Male,4,No,No,,2,1,3,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,2,Yes,Yes,No,No,Yes,No,93,122
+33,Male,4,No,No,Never,4,2,1,No,Not sure,No,No,Don't know,Very easy,No,2,Yes,Some of them,No,Yes,No,No,144,128
+43,male,1,No,No,,4,2,5,Yes,Yes,Don't know,Yes,Yes,Don't know,No,3,Some of them,Yes,No,Maybe,Don't know,No,151,90
+33,Male,3,No,Yes,Sometimes,2,1,5,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,Don't know,No,107,118
+27,Male,5,No,No,,4,1,4,No,No,No,Yes,Yes,Don't know,Maybe,3,Yes,Some of them,No,Yes,Yes,No,151,140
+36,Male,2,Yes,Yes,Sometimes,5,1,2,Don't know,No,Don't know,Don't know,Don't know,Don't know,Yes,5,No,No,No,Maybe,Don't know,No,169,104
+37,male,2,Yes,Yes,Sometimes,5,3,1,No,Yes,No,No,Yes,Very easy,No,2,Some of them,Yes,No,Maybe,Yes,Yes,160,104
+32,male,5,No,No,,4,3,4,No,Yes,No,No,Don't know,Very difficult,Yes,1,No,No,No,No,No,No,154,134
+39,Male,1,No,Yes,Sometimes,4,3,3,No,No,No,No,Don't know,Very easy,No,4,No,Some of them,No,Yes,Yes,No,140,93
+31,Male,2,Yes,Yes,Sometimes,2,3,5,Yes,Yes,No,Don't know,Don't know,Somewhat easy,Maybe,1,Some of them,Yes,Maybe,Yes,Don't know,No,100,110
+36,Male,3,No,Yes,Sometimes,4,4,4,Yes,Yes,No,No,Don't know,Very difficult,Maybe,1,Some of them,Some of them,Maybe,Maybe,Don't know,No,158,113
+30,Male,4,No,Yes,Sometimes,2,5,3,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,1,Some of them,Some of them,No,Yes,Don't know,No,110,130
+28,male,1,No,No,,3,3,5,Yes,Not sure,No,Don't know,Yes,Very easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,129,96
+32,Male,3,No,No,,2,4,5,No,No,No,No,No,Somewhat difficult,Maybe,5,Some of them,No,Maybe,Maybe,No,No,104,112
+35,Male,1,Yes,Yes,Rarely,2,4,3,Yes,Yes,Yes,Yes,Yes,Very easy,No,3,Some of them,Yes,No,No,Yes,No,104,97
+19,Male,4,No,Yes,Sometimes,1,4,1,Don't know,Not sure,No,No,Don't know,Somewhat difficult,No,4,Some of them,Yes,No,Yes,Don't know,No,87,130
+33,m,4,Yes,No,,5,1,1,Yes,Yes,No,No,Don't know,Very easy,No,4,Some of them,Yes,No,No,Don't know,No,176,122
+42,male,3,No,No,,1,5,3,Don't know,Not sure,Yes,Yes,Yes,Very easy,No,4,Some of them,No,No,Maybe,Yes,No,86,115
+37,Male,2,Yes,Yes,Sometimes,1,1,3,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,79,110
+40,Male,1,No,No,Never,5,3,1,No,No,No,No,Yes,Very easy,No,5,Some of them,Yes,Maybe,Maybe,Yes,No,173,97
+36,M,5,No,No,Never,3,4,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,4,Some of them,Yes,No,No,Yes,No,131,137
+29,Female,4,Yes,Yes,Sometimes,3,3,4,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,Yes,No,Maybe,Don't know,No,118,123
+38,f,2,Yes,Yes,Sometimes,4,2,4,Yes,Not sure,No,Don't know,Don't know,Don't know,Maybe,2,No,No,No,No,Don't know,No,151,106
+26,M,3,Yes,Yes,Sometimes,2,5,1,Yes,No,Yes,Don't know,Don't know,Somewhat difficult,Yes,5,No,No,No,Maybe,No,No,112,111
+34,male,4,No,No,Rarely,1,1,3,No,No,No,No,Yes,Somewhat easy,Maybe,3,No,Some of them,Maybe,Maybe,Yes,No,84,127
+21,Male,4,No,Yes,Often,4,2,1,No,Yes,No,No,No,Don't know,Yes,2,Some of them,Some of them,No,Yes,No,Yes,150,126
+31,Male,3,Yes,No,Sometimes,1,5,4,No,Yes,No,No,Yes,Somewhat easy,No,5,No,No,No,No,Yes,No,89,113
+37,Female,2,Yes,Yes,Rarely,3,4,5,Yes,Yes,Yes,Yes,Don't know,Don't know,Maybe,4,Yes,Some of them,No,Maybe,Yes,No,131,105
+37,Male,4,Yes,Yes,Sometimes,5,1,5,No,No,No,No,Don't know,Very easy,No,3,Yes,Yes,Maybe,Maybe,Yes,No,175,123
+38,Male,4,Yes,Yes,Sometimes,5,4,3,No,No,No,No,No,Very difficult,Yes,3,No,No,No,No,No,No,173,123
+27,Female,3,No,Yes,Sometimes,2,5,4,Don't know,Not sure,Yes,Don't know,Don't know,Somewhat easy,Yes,1,Some of them,No,No,Maybe,No,No,110,120
+39,Male,1,No,No,,4,1,5,No,No,Yes,No,Yes,Somewhat easy,No,2,Some of them,Yes,Maybe,Maybe,Yes,No,156,93
+33,Female,3,Yes,Yes,Sometimes,4,3,4,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,3,Some of them,No,No,No,No,No,138,114
+27,Male,4,No,No,Never,3,3,3,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,No,5,Some of them,No,Yes,Yes,Don't know,No,123,121
+36,F,5,No,Yes,Never,1,1,4,Yes,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,No,No,85,138
+28,Male,3,No,No,Never,2,2,3,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,1,Some of them,Yes,Maybe,Yes,Don't know,No,111,116
+39,male,2,No,Yes,Sometimes,4,1,5,Don't know,No,No,No,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,142,107
+33,Male,3,Yes,Yes,Sometimes,5,1,3,No,Yes,No,No,Yes,Very easy,Maybe,5,Yes,Yes,No,No,Yes,No,179,118
+32,Male,1,No,No,,1,3,5,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,Yes,Don't know,No,70,99
+28,Male,1,No,No,,4,3,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,2,Some of them,Some of them,Yes,Yes,No,No,149,94
+37,Male,4,Yes,Yes,Rarely,5,2,1,No,No,No,No,Yes,Somewhat easy,Yes,4,Some of them,Yes,No,Maybe,No,Yes,163,124
+39,Male,5,No,Yes,Sometimes,5,2,1,Yes,Yes,Yes,Yes,Yes,Very easy,Yes,4,Some of them,Yes,No,Maybe,No,Yes,175,140
+43,msle,5,No,No,Sometimes,3,1,3,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,2,No,No,No,Maybe,No,No,117,133
+32,Neuter,3,No,Yes,Sometimes,1,4,4,Don't know,No,Yes,Yes,Don't know,Don't know,No,5,Yes,Some of them,Yes,Yes,Yes,Yes,83,119
+27,Female,1,No,No,,2,2,2,Don't know,Not sure,No,Yes,Don't know,Don't know,Maybe,3,Some of them,Yes,No,No,Don't know,No,100,92
+31,Female,5,No,No,,5,5,1,Don't know,No,No,No,Don't know,Don't know,No,1,Yes,Yes,Maybe,Maybe,Don't know,No,164,140
+43,Male,3,No,Yes,Never,5,3,5,Don't know,No,No,Don't know,Don't know,Don't know,No,3,Yes,Yes,Yes,Yes,Don't know,No,167,112
+33,Male,2,No,Yes,Sometimes,4,5,4,No,Yes,No,No,Yes,Somewhat difficult,No,5,Yes,Yes,Yes,Yes,Don't know,No,140,104
+34,male,5,Yes,Yes,Sometimes,1,4,4,Don't know,Not sure,Don't know,Don't know,Yes,Very easy,No,2,Some of them,Yes,No,Maybe,Yes,No,83,135
+33,M,4,No,No,,1,2,3,Don't know,No,No,No,Don't know,Don't know,No,3,Yes,Yes,No,Maybe,Don't know,No,83,128
+25,Male,4,No,No,,3,4,3,Don't know,No,No,No,Don't know,Don't know,No,4,Some of them,Yes,No,No,Don't know,No,123,128
+25,Male,2,Yes,Yes,Sometimes,3,2,1,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,4,Some of them,Some of them,No,No,No,Yes,135,104
+32,Male,5,Yes,No,,1,1,1,No,Yes,No,No,Yes,Somewhat easy,No,5,No,Yes,No,Maybe,No,No,73,140
+25,Male,3,Yes,Yes,Sometimes,4,2,5,Yes,Yes,Don't know,Don't know,Yes,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,Don't know,No,146,113
+37,Male,3,No,No,,3,2,2,Don't know,No,Don't know,Don't know,Don't know,Somewhat easy,Maybe,3,Yes,Yes,No,No,Don't know,No,130,117
+39,m,4,No,Yes,Never,1,1,4,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,3,Some of them,Some of them,No,Maybe,Yes,No,71,128
+29,M,4,No,No,Rarely,1,1,4,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,1,Some of them,Yes,No,Maybe,Don't know,Yes,80,123
+33,Male,1,No,Yes,Sometimes,3,5,2,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,120,98
+37,female,2,No,Yes,Often,4,3,2,Don't know,Not sure,No,No,Yes,Somewhat difficult,Yes,1,Some of them,Some of them,No,Yes,No,Yes,150,105
+35,Female,2,No,Yes,Sometimes,5,3,4,Yes,No,No,No,Yes,Very difficult,Yes,3,No,Some of them,No,Yes,No,Yes,161,108
+22,Female,5,Yes,Yes,Sometimes,3,5,1,Don't know,Not sure,Don't know,Don't know,Don't know,Very difficult,Yes,2,Some of them,Some of them,No,Maybe,No,Yes,117,138
+38,Male,4,No,No,Never,2,2,3,Yes,Yes,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Yes,No,Maybe,No,Yes,102,126
+32,Female,2,Yes,Yes,Often,5,3,5,Yes,No,No,Don't know,Don't know,Don't know,Yes,5,Some of them,Yes,No,No,Don't know,No,177,108
+28,Male,4,No,No,,3,5,4,Don't know,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Yes,Maybe,Yes,No,Yes,120,127
+27,Male,4,Yes,No,,2,4,4,No,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Yes,No,Yes,No,No,105,127
+35,female,2,No,Yes,Sometimes,3,2,1,Don't know,No,Don't know,Don't know,Don't know,Very easy,Maybe,5,Some of them,No,No,Maybe,Yes,No,119,110
+29,Male,3,No,No,Never,1,2,1,Yes,Yes,Yes,No,Yes,Very easy,Yes,5,Yes,Yes,No,Maybe,Don't know,No,71,110
+23,Male,5,Yes,Yes,Sometimes,2,1,2,No,Yes,No,No,Don't know,Very easy,No,1,Some of them,Yes,Maybe,Maybe,Yes,No,103,135
+39,M,3,No,No,,3,1,2,Yes,No,No,No,Don't know,Don't know,Yes,2,No,No,No,No,Don't know,No,127,118
+30,Female,1,No,No,,5,1,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,4,Some of them,No,No,No,Yes,No,171,97
+32,M,4,No,No,,4,4,5,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,Maybe,4,Some of them,Some of them,Maybe,Maybe,Don't know,No,151,126
+28,Female (trans),3,No,Yes,Sometimes,4,4,1,No,Yes,No,No,Don't know,Somewhat difficult,Yes,5,Some of them,Some of them,No,No,No,Yes,156,120
+40,female,3,Yes,Yes,Sometimes,3,3,4,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,3,Some of them,Yes,No,No,Don't know,Yes,130,115
+36,f,4,Yes,No,,1,4,3,Don't know,No,No,Don't know,Don't know,Don't know,No,1,No,Some of them,No,Maybe,Yes,No,82,126
+27,Male,5,No,No,,2,1,4,Don't know,Not sure,No,Don't know,Don't know,Very easy,No,5,Yes,Yes,Maybe,Maybe,Yes,No,113,136
+41,Male,2,Yes,No,Sometimes,5,2,2,Yes,Yes,No,Yes,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,No,No,180,106
+29,Male,3,No,No,Never,1,2,2,Don't know,No,No,No,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,Don't know,No,74,111
+29,m,1,No,Yes,Sometimes,5,5,4,No,No,No,No,Don't know,Somewhat difficult,No,4,Some of them,Some of them,No,Maybe,No,No,167,99
+35,Male,4,No,Yes,Often,4,4,2,No,No,No,No,Yes,Very difficult,Yes,4,Some of them,Some of them,No,Yes,No,Yes,145,123
+28,Male,3,No,Yes,Never,2,5,4,No,Yes,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,No,Don't know,No,101,110
+36,F,2,No,No,Sometimes,4,2,1,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,No,Don't know,No,156,107
+39,Female,4,No,No,Sometimes,5,5,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,Yes,Don't know,No,162,125
+39,Male,3,Yes,Yes,Sometimes,1,1,4,Yes,Yes,Yes,Yes,Yes,Very difficult,Maybe,2,Some of them,Yes,No,No,Don't know,No,74,110
+44,male,3,Yes,Yes,Sometimes,1,2,4,No,Yes,No,No,No,Very easy,Yes,4,Some of them,No,No,No,Yes,No,81,113
+26,queer,3,No,Yes,Sometimes,4,3,1,No,Not sure,Yes,Yes,Yes,Very easy,No,3,Some of them,Some of them,Maybe,Maybe,Yes,No,143,112
+35,Male,2,Yes,Yes,Often,5,1,5,No,Yes,Yes,No,Don't know,Somewhat easy,No,3,Some of them,Some of them,Maybe,Yes,Yes,No,180,103
+40,Female,1,Yes,Yes,Sometimes,1,5,1,Yes,Not sure,Yes,Don't know,Don't know,Don't know,Yes,3,Some of them,No,No,No,Don't know,No,72,96
+35,Male,5,Yes,Yes,Often,4,5,5,No,Yes,Yes,No,Don't know,Somewhat easy,No,2,Some of them,Some of them,Maybe,Yes,Yes,No,143,132
+38,M,1,No,No,Never,1,3,4,No,Yes,No,No,No,Very difficult,Yes,2,No,No,No,No,Don't know,No,85,94
+34,Male,2,No,No,,4,2,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,4,Some of them,Yes,No,Maybe,Yes,No,142,106
+43,M,4,No,No,,4,1,5,Yes,No,Yes,Yes,Don't know,Don't know,No,3,Some of them,Yes,No,Maybe,Don't know,No,139,124
+48,Female (cis),1,Yes,No,Often,1,4,2,Don't know,No,No,No,No,Very difficult,Yes,3,No,Some of them,No,No,No,Yes,80,96
+20,Male,4,No,No,Never,4,3,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,Some of them,Yes,Maybe,Maybe,Yes,No,145,123
+40,M,4,No,No,Sometimes,5,4,2,Don't know,Not sure,No,No,Don't know,Somewhat easy,Yes,2,Some of them,No,No,No,Don't know,No,169,127
+29,female,4,No,Yes,Rarely,5,4,3,Don't know,No,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,Maybe,Don't know,No,165,123
+35,Male,2,Yes,Yes,Sometimes,1,1,2,No,Yes,No,No,Yes,Don't know,No,3,Some of them,Yes,No,No,Yes,No,73,105
+29,Male,1,Yes,No,Sometimes,2,1,3,Yes,Yes,No,Yes,Yes,Very easy,Maybe,4,Some of them,No,No,No,Yes,No,97,91
+40,M,5,No,No,Never,2,4,5,Yes,Not sure,No,Don't know,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,Maybe,Don't know,No,96,135
+29,Male,2,No,Yes,Rarely,3,1,3,No,Yes,No,No,Yes,Very easy,No,5,Some of them,Yes,No,No,Yes,No,120,106
+29,F,5,Yes,Yes,Rarely,1,5,1,Yes,Not sure,Don't know,No,Don't know,Don't know,No,4,Yes,Yes,No,Maybe,Don't know,No,85,131
+34,male,1,No,Yes,Sometimes,5,1,2,No,No,No,No,Don't know,Don't know,Yes,4,No,No,No,Yes,Don't know,No,164,100
+44,Male,1,Yes,Yes,Sometimes,4,4,4,Don't know,No,No,No,Don't know,Somewhat difficult,Maybe,3,Some of them,Yes,No,Maybe,No,Yes,156,98
+24,female,4,Yes,Yes,Often,5,5,3,Yes,Yes,No,No,Yes,Very easy,No,4,Some of them,Yes,No,Yes,No,Yes,159,129
+47,F,5,No,No,,1,3,3,Don't know,No,No,Don't know,Don't know,Very difficult,Yes,2,No,No,No,No,No,No,92,137
+43,m,5,Yes,No,,1,1,3,Don't know,No,No,No,Don't know,Very easy,Maybe,4,Some of them,Yes,No,Maybe,Don't know,No,71,133
+36,M,4,No,No,Rarely,5,5,2,Yes,Yes,Yes,Yes,Yes,Somewhat difficult,No,1,Some of them,Yes,No,No,No,No,171,128
+43,male,2,No,Yes,Sometimes,2,1,3,Don't know,No,No,Don't know,Don't know,Very difficult,Maybe,5,Some of them,Yes,No,No,Don't know,No,102,102
+36,male,5,No,No,Sometimes,4,3,4,No,No,No,No,Don't know,Somewhat difficult,No,2,Yes,Yes,No,Maybe,Don't know,Yes,142,136
+31,Female,4,Yes,Yes,Sometimes,5,5,5,Yes,Yes,No,No,Don't know,Somewhat difficult,No,4,Yes,Yes,Maybe,Maybe,Don't know,No,170,124
+35,Male,1,No,No,Sometimes,1,4,4,Don't know,Not sure,Yes,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,No,Don't know,No,74,98
+33,male,1,Yes,No,,1,1,5,Yes,No,No,No,Yes,Somewhat difficult,No,1,Some of them,Some of them,No,No,Don't know,No,70,96
+37,Male,5,No,No,Sometimes,1,5,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Yes,5,Some of them,No,No,No,No,No,70,134
+34,M,2,No,Yes,Sometimes,1,1,1,Don't know,No,Yes,Don't know,Yes,Don't know,Maybe,5,Some of them,No,No,No,Don't know,No,87,104
+36,Male,4,No,Yes,Sometimes,1,4,2,No,No,No,No,Don't know,Very easy,No,2,Yes,No,No,No,Yes,No,75,129
+40,m,1,Yes,Yes,Sometimes,5,4,2,No,Yes,No,No,Yes,Very easy,No,1,Yes,Yes,No,No,Yes,No,161,97
+40,M,2,No,No,Rarely,4,2,1,Yes,Yes,Yes,Yes,Yes,Don't know,No,5,Some of them,Some of them,No,Maybe,Don't know,No,137,104
+42,Male,2,No,Yes,Sometimes,5,3,1,No,Yes,No,No,Don't know,Somewhat easy,Maybe,5,No,No,No,Maybe,Don't know,No,178,104
+23,M,2,Yes,No,,5,1,4,Yes,Yes,No,Don't know,Yes,Don't know,Maybe,1,No,Some of them,No,No,Don't know,No,158,104
+21,Male,4,Yes,No,Never,5,5,2,No,No,No,No,Yes,Somewhat easy,Maybe,4,Some of them,Some of them,No,Maybe,Don't know,No,176,124
+26,Male,5,No,No,Sometimes,2,2,1,No,No,No,No,Don't know,Very difficult,Yes,2,Some of them,Some of them,No,Maybe,Don't know,No,96,136
+31,Male,5,Yes,No,,2,2,2,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,101,136
+25,M,4,Yes,No,,5,3,2,Yes,Yes,Yes,Yes,Yes,Very easy,No,3,Some of them,Yes,Maybe,Yes,Yes,No,164,127
+51,Male,2,No,No,Never,2,4,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,1,Yes,Yes,No,No,Yes,No,97,100
+24,Male,5,No,No,,1,3,1,Don't know,Not sure,Don't know,No,Yes,Somewhat easy,No,2,Some of them,Yes,No,Maybe,Don't know,No,76,138
+33,Male,3,No,No,,4,3,4,No,No,No,No,Don't know,Don't know,Maybe,3,Some of them,Yes,No,No,No,No,144,117
+32,male,3,Yes,Yes,Rarely,5,3,5,No,No,No,No,No,Don't know,Yes,4,Some of them,No,No,No,No,No,158,117
+32,male,4,Yes,Yes,Rarely,5,5,3,No,No,No,No,No,Don't know,Yes,1,Some of them,No,No,No,No,No,177,125
+26,Male,4,No,Yes,Rarely,5,2,4,No,Not sure,Don't know,Don't know,Don't know,Somewhat difficult,No,5,Yes,Yes,Maybe,Maybe,Yes,No,172,129
+23,M,5,No,No,Never,1,5,5,Don't know,No,Don't know,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,Maybe,Maybe,Don't know,No,83,138
+33,Male,3,Yes,Yes,Often,4,4,5,No,Yes,No,No,Don't know,Very difficult,Yes,5,Some of them,Yes,No,Maybe,No,No,155,119
+46,Male,4,No,Yes,Rarely,5,5,1,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Yes,5,No,No,No,Maybe,Yes,No,163,121
+34,male,4,No,No,,4,5,5,No,No,No,No,No,Somewhat difficult,Yes,1,No,No,No,Yes,No,Yes,147,128
+35,M,2,Yes,Yes,Sometimes,5,4,1,Yes,Yes,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,No,No,Don't know,No,160,103
+39,M,2,No,No,,5,2,1,No,Yes,No,No,Don't know,Very difficult,Maybe,4,Some of them,Yes,Maybe,Maybe,No,No,163,105
+32,male,4,No,No,Sometimes,3,4,3,No,Yes,No,No,Yes,Somewhat easy,No,1,Some of them,Some of them,Maybe,Maybe,No,No,119,121
+43,Male,1,No,No,,1,4,4,Don't know,No,No,Don't know,Don't know,Don't know,No,1,Some of them,Yes,No,Maybe,Don't know,No,74,93
+56,m,2,No,Yes,Rarely,3,2,1,Yes,Yes,Don't know,Yes,Yes,Somewhat easy,No,3,Yes,Yes,Yes,Yes,Yes,No,120,106
+32,Female,4,Yes,Yes,Sometimes,2,4,2,Don't know,No,No,No,Don't know,Somewhat difficult,Maybe,5,Some of them,Some of them,No,Yes,Don't know,Yes,92,126
+41,male,5,No,No,,1,2,2,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,4,Some of them,Some of them,No,Yes,No,Yes,82,139
+39,Male,3,No,No,,1,3,2,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,3,Some of them,Yes,No,No,Don't know,No,83,116
+37,Male,2,Yes,No,,4,4,5,Yes,Yes,No,No,Yes,Very easy,Maybe,1,No,No,No,No,No,No,147,110
+30,m,3,Yes,Yes,Sometimes,3,1,2,Don't know,Not sure,No,Don't know,Don't know,Very difficult,Yes,2,No,No,No,Maybe,Don't know,No,126,112
+31,Male,4,No,No,,3,2,2,Yes,No,Yes,No,Yes,Somewhat easy,Maybe,4,Some of them,Some of them,No,Maybe,No,No,129,124
+29,M,3,No,No,,4,4,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,1,No,Some of them,No,Maybe,Don't know,No,152,117
+23,Female,1,Yes,No,Never,3,3,1,No,No,No,Yes,Don't know,Somewhat easy,Yes,3,No,No,No,Maybe,Don't know,No,130,91
+31,male,3,No,Yes,Never,4,5,1,Yes,Yes,No,Don't know,Yes,Very easy,Maybe,1,No,No,No,No,Don't know,No,139,117
+29,Male,3,Yes,Yes,Sometimes,1,1,3,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,Yes,No,79,110
+30,Mail,4,No,No,Never,5,4,3,Yes,Yes,Don't know,Don't know,Yes,Very easy,No,2,Some of them,Yes,Maybe,Maybe,Yes,No,164,125
+37,Male,5,No,No,Never,3,5,3,Yes,No,Yes,Don't know,Don't know,Don't know,Maybe,4,Some of them,Yes,No,No,Yes,Yes,119,134
+36,male,5,No,No,Never,1,5,5,Yes,No,No,Don't know,Don't know,Somewhat difficult,No,5,Some of them,Yes,Yes,Yes,Yes,No,87,139
+35,Male,4,Yes,Yes,Sometimes,5,1,3,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,No,No,Maybe,No,No,160,121
+41,M,2,Yes,No,Never,4,5,1,Don't know,No,No,No,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,No,151,108
+31,Male,3,No,Yes,Rarely,1,2,2,Don't know,Not sure,No,No,Don't know,Don't know,No,4,Some of them,Yes,No,No,Don't know,No,75,112
+38,m,1,Yes,No,,1,2,2,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,No,5,Some of them,Yes,No,Maybe,No,No,91,98
+26,Male,5,No,No,,1,2,5,No,No,No,No,Yes,Very easy,No,5,Some of them,Yes,No,No,Yes,No,71,137
+39,Male,5,Yes,No,Sometimes,2,4,2,Yes,No,Yes,Yes,Don't know,Don't know,Maybe,1,Some of them,Yes,Maybe,Maybe,Don't know,Yes,100,133
+42,male,5,Yes,No,Sometimes,1,4,1,Yes,Not sure,Don't know,Yes,Don't know,Don't know,Maybe,4,Some of them,No,No,Maybe,Don't know,No,81,133
+32,Male,2,Yes,Yes,Rarely,4,3,4,No,Yes,No,No,Don't know,Very difficult,Yes,3,Some of them,No,No,Maybe,Don't know,No,148,106
+29,m,2,Yes,No,,3,1,3,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,1,Some of them,Yes,No,No,Don't know,No,128,106
+30,Male,5,Yes,No,Never,5,5,1,Yes,No,Don't know,Yes,Don't know,Very difficult,Yes,2,Some of them,No,Maybe,Maybe,No,No,178,133
+40,M,3,Yes,Yes,Often,4,2,4,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,5,Some of them,Some of them,No,Yes,Don't know,No,153,117
+51,m,4,No,No,,4,1,2,Don't know,Not sure,No,Don't know,Don't know,Somewhat difficult,No,3,Some of them,Yes,No,No,Don't know,No,137,125
+33,Male,3,No,No,Never,3,3,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,No,2,Some of them,Yes,No,No,Yes,No,126,114
+34,male,3,No,Yes,Sometimes,1,3,5,No,Not sure,No,No,Yes,Somewhat difficult,Maybe,2,Some of them,Some of them,No,No,Don't know,No,76,112
+50,Male,4,No,No,Never,1,4,2,No,Yes,No,No,Yes,Somewhat easy,No,5,Some of them,Yes,No,Maybe,Yes,No,77,122
+24,Male,5,No,No,Sometimes,4,5,3,Don't know,No,No,Don't know,Don't know,Somewhat easy,No,2,Some of them,Yes,No,Maybe,No,No,138,131
+25,Male,2,Yes,Yes,Rarely,1,1,3,No,No,No,No,Don't know,Don't know,Yes,1,No,No,No,Maybe,No,No,70,107
+43,Male,5,Yes,Yes,Rarely,1,2,4,No,No,No,No,Don't know,Very difficult,Yes,3,Some of them,No,No,No,No,Yes,74,131
+25,f,2,No,Yes,Often,2,3,1,Yes,Yes,Yes,Yes,Yes,Very easy,Maybe,5,Some of them,Some of them,No,No,Yes,Yes,94,102
+24,Male,3,No,No,,5,4,2,No,Yes,No,No,Yes,Very easy,No,1,No,No,No,Maybe,Yes,No,168,110
+51,m,5,No,No,Never,3,4,1,No,Yes,No,No,Yes,Somewhat difficult,No,2,Some of them,Some of them,Maybe,Maybe,Don't know,No,120,136
+49,Male,5,Yes,Yes,Sometimes,4,2,4,Yes,Yes,No,Yes,Yes,Somewhat difficult,Yes,3,No,No,No,Maybe,No,Yes,148,138
+30,Male,5,No,No,,3,4,1,Yes,No,Yes,Yes,Don't know,Don't know,Yes,1,No,No,No,No,Don't know,No,115,137
+25,female,2,Yes,Yes,Sometimes,1,5,3,Yes,Yes,Yes,No,Don't know,Don't know,Yes,4,No,No,No,No,No,No,89,106
+36,Male,5,No,Yes,Rarely,2,3,4,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Maybe,2,No,No,No,Maybe,Don't know,No,111,133
+48,Male,5,No,Yes,Never,1,5,5,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,1,Yes,Yes,No,Maybe,Yes,Yes,80,137
+48,male,5,No,Yes,Sometimes,4,4,2,No,No,No,No,Don't know,Somewhat easy,Yes,2,Some of them,No,No,Maybe,No,Yes,155,139
+53,Male,1,No,Yes,Rarely,1,2,1,Yes,Yes,No,Yes,Don't know,Don't know,Maybe,5,Some of them,No,No,No,Don't know,No,90,91
+24,Female,4,Yes,Yes,Often,2,2,4,No,No,No,No,Don't know,Very easy,No,5,Yes,Yes,No,No,Don't know,No,111,127
+33,Male,5,Yes,Yes,Sometimes,5,4,1,Don't know,Yes,No,Yes,Don't know,Somewhat easy,No,3,Yes,Yes,No,No,Don't know,No,178,140
+25,Female,4,Yes,Yes,Sometimes,3,2,1,Yes,Yes,No,No,Yes,Somewhat easy,No,3,Some of them,Yes,No,No,Don't know,No,135,128
+30,Male,2,No,Yes,Sometimes,3,2,5,No,No,No,No,Don't know,Somewhat difficult,Yes,5,Some of them,No,No,Maybe,No,No,120,101
+30,Male,4,No,No,Never,3,2,5,No,Yes,No,No,Yes,Somewhat easy,Maybe,1,Some of them,Some of them,Maybe,Maybe,Don't know,No,130,128
+34,male,1,No,Yes,Sometimes,4,4,4,No,No,No,No,Yes,Somewhat difficult,No,4,Some of them,Some of them,No,No,Yes,No,157,95
+31,Male,3,No,No,,2,2,5,Yes,Yes,Yes,Yes,Yes,Very easy,No,4,Some of them,Yes,Maybe,Yes,Yes,No,98,114
+22,F,4,Yes,Yes,Often,4,4,1,Don't know,Not sure,No,Don't know,Don't know,Don't know,Yes,4,No,No,No,No,Don't know,No,140,121
+28,Male,3,Yes,No,Sometimes,5,5,1,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,No,2,Some of them,Yes,No,Yes,Don't know,No,166,113
+35,Male,4,Yes,Yes,Rarely,3,5,2,Yes,Yes,No,Yes,Yes,Somewhat difficult,Maybe,4,Some of them,Some of them,No,No,No,No,133,125
+28,Male,2,Yes,Yes,Sometimes,3,5,1,Yes,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Yes,No,119,102
+42,male,4,No,Yes,Sometimes,1,1,5,No,Yes,Don't know,No,Yes,Somewhat difficult,Yes,5,Some of them,Some of them,No,Yes,No,Yes,86,120
+33,Male,4,Yes,No,,2,3,1,Yes,No,Don't know,Don't know,Don't know,Very easy,No,1,Yes,Yes,Yes,Yes,Yes,No,97,122
+29,male,4,No,No,Sometimes,5,2,3,Yes,No,Yes,No,Don't know,Don't know,Yes,4,No,No,No,No,Don't know,No,175,122
+43,M,2,Yes,No,Sometimes,3,5,5,Yes,Not sure,No,Don't know,Don't know,Don't know,Maybe,5,No,Some of them,No,Maybe,No,No,130,104
+29,Male,2,No,No,,2,4,4,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,No,2,Some of them,Some of them,Maybe,Maybe,Yes,No,103,105
+25,Male,2,No,No,,3,2,2,Yes,No,No,No,Yes,Don't know,No,4,Yes,Yes,Maybe,Maybe,Don't know,No,116,103
+31,Male,3,Yes,No,Never,3,3,3,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,1,Some of them,Yes,No,No,Don't know,No,134,113
+35,Female,3,Yes,Yes,Sometimes,3,4,3,Yes,Not sure,Yes,Yes,Yes,Somewhat difficult,Maybe,4,Some of them,Yes,No,Maybe,Yes,No,129,119
+34,male,2,No,No,Often,4,3,4,Don't know,No,No,Yes,Don't know,Very easy,No,4,Some of them,Yes,No,Maybe,Yes,No,147,108
+43,Cis Male,3,No,Yes,Sometimes,2,3,3,Yes,Yes,No,Yes,Yes,Very difficult,Yes,1,Some of them,No,No,Maybe,No,Yes,98,110
+38,Male,2,Yes,Yes,Sometimes,4,1,2,No,Not sure,No,No,Don't know,Very difficult,Yes,1,No,Some of them,No,Maybe,No,No,142,104
+26,Male,2,Yes,Yes,Sometimes,3,3,4,Don't know,Not sure,No,Yes,Yes,Very difficult,Maybe,4,Some of them,Some of them,Yes,Yes,No,Yes,119,101
+38,Male,4,Yes,Yes,Rarely,5,2,5,No,No,No,No,Yes,Very difficult,Maybe,2,No,No,No,No,No,No,174,123
+42,Male,5,No,Yes,Often,1,5,3,Don't know,No,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,Maybe,Don't know,No,87,131
+33,Male,2,Yes,Yes,,1,5,1,Don't know,No,No,Don't know,Don't know,Don't know,No,1,Yes,Yes,Maybe,Maybe,Yes,Yes,86,104
+32,Male,5,No,Yes,Rarely,3,4,3,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,5,Some of them,Some of them,No,No,Don't know,No,121,133
+44,male,3,Yes,Yes,Sometimes,3,1,5,Yes,Yes,Yes,Yes,Yes,Somewhat difficult,Maybe,3,Some of them,Yes,No,Maybe,No,No,126,119
+28,Male,1,Yes,Yes,Rarely,4,5,5,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Maybe,5,Some of them,No,No,No,No,No,146,98
+40,Male,2,Yes,Yes,Sometimes,3,2,3,Yes,Yes,Yes,Yes,Yes,Very difficult,Yes,1,Some of them,Some of them,No,Maybe,Don't know,Yes,114,108
+31,F,1,Yes,Yes,Sometimes,5,3,1,Yes,Yes,No,Don't know,Yes,Somewhat easy,Maybe,2,Some of them,Yes,No,No,Yes,No,171,90
+32,male,1,Yes,No,Sometimes,3,5,3,Yes,Yes,Yes,Yes,Don't know,Don't know,Yes,4,Some of them,No,No,No,Don't know,No,122,91
+28,Male,2,Yes,Yes,Sometimes,1,5,5,Don't know,No,Don't know,Don't know,Don't know,Somewhat easy,Maybe,4,Some of them,No,No,Maybe,No,No,84,107
+39,Male,3,Yes,Yes,Often,1,1,5,Yes,Yes,No,No,Yes,Don't know,Yes,4,Some of them,No,No,No,No,No,83,113
+45,Male,4,No,No,,5,2,1,Yes,Yes,Yes,Yes,Don't know,Don't know,No,5,Some of them,Some of them,No,No,Yes,No,178,130
+43,Male,1,No,Yes,Rarely,1,4,2,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,No,5,Yes,Yes,Maybe,Yes,Yes,No,84,96
+35,Male,5,No,Yes,Sometimes,5,3,3,Yes,Yes,Don't know,Yes,Don't know,Very difficult,Maybe,1,Some of them,Some of them,No,No,Don't know,No,175,132
+40,Male,2,Yes,Yes,Sometimes,2,2,1,Yes,Yes,Don't know,Don't know,Yes,Very easy,Maybe,2,Some of them,Some of them,No,No,Don't know,No,100,101
+34,Male,1,No,Yes,Rarely,1,3,5,No,Yes,No,No,Yes,Very easy,No,5,Yes,Yes,Maybe,Maybe,Yes,No,80,97
+24,Male,4,Yes,Yes,Often,2,5,1,Don't know,Yes,No,No,No,Somewhat easy,Yes,3,Some of them,Yes,No,Maybe,No,Yes,103,125
+61,male,4,No,Yes,Sometimes,4,2,4,No,No,No,No,Don't know,Very difficult,Yes,5,Some of them,Yes,No,Maybe,No,Yes,138,129
+36,Female ,4,Yes,Yes,Rarely,3,4,5,Don't know,No,No,Don't know,Don't know,Don't know,Yes,3,Some of them,No,No,No,Don't know,No,117,120
+38,Male,1,No,No,,4,4,4,No,No,No,No,Yes,Don't know,Maybe,1,Some of them,Yes,Maybe,Maybe,Don't know,No,157,95
+33,male,1,Yes,Yes,Often,4,5,4,Don't know,Not sure,Yes,No,Yes,Somewhat easy,No,3,Some of them,Yes,Yes,Yes,Yes,No,137,95
+30,male,2,Yes,No,Never,3,2,2,Don't know,No,No,Don't know,Don't know,Don't know,Yes,5,No,No,No,No,No,No,114,109
+34,male,3,Yes,Yes,Rarely,4,2,5,Yes,Yes,Yes,Yes,Yes,Very easy,No,4,Yes,Some of them,No,Maybe,Yes,No,140,112
+26,Male,5,No,Yes,Rarely,5,3,3,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,No,1,Some of them,Some of them,No,Maybe,No,No,177,140
+33,M,2,No,No,,3,3,1,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Yes,Maybe,Maybe,Don't know,No,115,104
+32,Male,1,No,No,,1,3,2,Don't know,No,No,No,Don't know,Very easy,No,5,No,Yes,No,Maybe,No,No,87,99
+25,male,5,No,No,Sometimes,3,4,2,No,Yes,No,No,Yes,Somewhat easy,No,5,Some of them,Yes,Yes,Yes,Yes,No,115,138
+35,male,1,No,Yes,Sometimes,5,4,3,Don't know,No,No,No,Don't know,Somewhat difficult,Yes,4,Yes,No,No,Maybe,Don't know,No,163,97
+24,M,1,Yes,No,Often,2,2,2,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,Don't know,No,94,91
+55,male,3,No,Yes,Often,5,4,3,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,Yes,4,No,Some of them,No,Maybe,No,Yes,175,111
+33,Male,3,Yes,Yes,Sometimes,3,2,3,No,Yes,No,No,No,Very difficult,Yes,5,Some of them,Some of them,No,Maybe,No,Yes,135,110
+26,Female,4,Yes,Yes,Sometimes,4,3,2,No,No,No,No,Don't know,Very easy,Maybe,4,Some of them,Yes,No,Maybe,Yes,No,136,121
+25,Male,5,No,No,Never,2,1,4,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,No,3,Yes,Yes,No,No,Don't know,No,105,134
+45,Male,5,Yes,No,Rarely,5,2,2,Don't know,No,No,No,Don't know,Don't know,Maybe,3,Some of them,No,No,Maybe,Don't know,No,172,137
+33,female,2,No,Yes,Sometimes,1,5,4,No,Yes,Yes,Yes,Yes,Very easy,No,2,Some of them,Yes,No,No,Don't know,No,74,104
+43,Male,5,No,No,Sometimes,2,3,2,No,Not sure,No,No,Don't know,Very difficult,Yes,2,No,No,No,Maybe,No,Yes,103,140
+30,Male,4,No,Yes,Sometimes,3,4,5,No,Yes,No,No,No,Very difficult,Yes,4,No,No,No,No,Yes,Yes,116,122
+40,Male,1,Yes,Yes,Rarely,3,1,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,1,Yes,Yes,No,Maybe,Don't know,No,122,93
+49,Male,5,Yes,No,Never,3,4,1,Yes,Yes,Yes,Yes,Yes,Don't know,No,1,Yes,Yes,No,No,Yes,No,122,137
+29,Male,1,No,No,,1,2,1,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,2,Some of them,Yes,Maybe,Yes,Don't know,No,86,97
+26,male,3,No,No,,2,4,5,Don't know,No,Don't know,Don't know,Don't know,Don't know,No,4,Some of them,Some of them,Maybe,Maybe,Don't know,No,95,120
+38,cis male,4,No,No,Never,1,5,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,4,Some of them,Some of them,No,Maybe,No,Yes,80,130
+27,Male,2,Yes,No,,3,3,2,Yes,Yes,Don't know,No,Yes,Somewhat easy,Maybe,3,No,Some of them,No,Maybe,Don't know,Yes,133,102
+26,male,2,No,No,Never,2,1,4,Yes,No,No,No,No,Somewhat easy,Maybe,3,No,No,No,No,Don't know,No,108,103
+28,Male,3,Yes,Yes,Often,3,3,3,No,No,No,No,Don't know,Somewhat easy,Maybe,1,Yes,Yes,No,No,No,No,132,114
+40,Male,5,Yes,Yes,Sometimes,3,1,1,No,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Yes,No,Maybe,No,No,135,135
+37,Female,2,Yes,Yes,Rarely,4,3,3,No,Yes,No,No,Yes,Somewhat easy,Yes,1,Some of them,Some of them,Maybe,Maybe,Don't know,Yes,147,101
+34,female,4,Yes,Yes,Often,3,1,4,Yes,Yes,No,Yes,No,Somewhat easy,Yes,4,Some of them,No,No,No,Don't know,No,130,123
+28,male,3,Yes,Yes,Often,4,4,5,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,Yes,Don't know,No,141,113
+27,Male,1,No,No,Never,3,2,5,Yes,Not sure,Yes,No,Yes,Very easy,No,2,Yes,Yes,Maybe,Maybe,Yes,No,135,95
+29,Male,4,No,Yes,Sometimes,4,2,1,No,No,No,No,Don't know,Very easy,No,2,Yes,Yes,No,Yes,Yes,No,142,126
+39,Female,5,Yes,No,Rarely,4,1,2,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Yes,2,No,No,No,No,No,Yes,138,132
+28,male,3,No,No,Often,2,5,3,No,No,No,No,No,Somewhat difficult,Yes,5,No,No,No,Yes,Yes,No,105,119
+23,Male,1,Yes,No,Sometimes,2,5,1,Yes,Not sure,Yes,Yes,Yes,Somewhat easy,No,3,No,No,No,Maybe,Don't know,No,97,98
+8,A little about you,1,Yes,Yes,Often,4,5,3,Yes,Yes,Yes,Yes,Yes,Very easy,Yes,4,Yes,Yes,Yes,Yes,Yes,Yes,157,97
+38,Male,3,No,No,,2,1,1,No,No,No,No,Yes,Somewhat easy,No,3,Some of them,Yes,No,No,Don't know,No,108,111
+19,Male,3,No,No,,3,2,1,Yes,No,No,Yes,Don't know,Very easy,No,4,Yes,Yes,No,No,Yes,No,130,115
+30,Female,3,Yes,Yes,Sometimes,1,5,1,Yes,Yes,Yes,Don't know,Yes,Very easy,No,3,Some of them,No,No,No,Yes,No,91,118
+28,male,2,No,No,,3,3,2,No,Yes,No,No,Yes,Very easy,Maybe,2,No,No,No,No,Yes,No,117,102
+20,Male,3,No,Yes,Sometimes,3,1,4,Don't know,No,No,No,Don't know,Don't know,Yes,5,No,No,No,Maybe,Yes,No,128,115
+35,Male,2,No,No,Sometimes,4,1,1,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,No,4,Some of them,Yes,No,No,Don't know,No,139,105
+39,male,4,No,Yes,Rarely,3,2,5,Yes,Yes,No,No,Yes,Very easy,Maybe,4,Some of them,Yes,No,No,Don't know,No,128,124
+31,Female,4,Yes,No,Never,2,5,2,Yes,Not sure,No,Don't know,Don't know,Don't know,Yes,5,No,No,No,No,Don't know,No,110,130
+32,Male,4,No,No,Rarely,5,1,1,No,No,No,No,Don't know,Don't know,Yes,2,No,No,No,No,Don't know,No,176,123
+27,Male,1,No,No,,3,5,2,No,No,No,No,Don't know,Don't know,No,1,No,No,No,No,Don't know,No,126,90
+25,Male,5,Yes,Yes,Often,5,4,4,Yes,Yes,No,Don't know,Yes,Somewhat easy,No,3,Yes,Yes,Maybe,Maybe,Don't know,No,159,140
+42,male,1,Yes,Yes,Sometimes,4,5,1,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,Yes,No,Maybe,Don't know,No,151,91
+34,male,5,Yes,Yes,Often,3,5,1,Yes,Yes,No,No,Yes,Very easy,No,3,Yes,Yes,Maybe,Maybe,Don't know,No,131,140
+26,female,1,No,Yes,Sometimes,5,2,5,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,No,Maybe,Maybe,Don't know,Yes,168,91
+35,Male,3,Yes,Yes,Sometimes,1,5,3,No,Yes,No,No,Yes,Very easy,Yes,2,Some of them,Some of them,No,Maybe,Yes,Yes,84,116
+34,Male,1,No,No,Never,5,1,2,Don't know,No,No,Don't know,Don't know,Very easy,Maybe,2,Yes,Yes,No,No,Yes,No,172,95
+38,m,1,Yes,Yes,Sometimes,5,2,4,Yes,Yes,No,Yes,Yes,Very easy,No,2,Yes,Yes,Yes,Yes,Don't know,No,164,94
+34,M,4,No,No,Sometimes,3,2,5,Don't know,No,No,No,Don't know,Don't know,Yes,4,Some of them,No,No,Maybe,Don't know,No,125,124
+39,M,4,Yes,Yes,Sometimes,4,1,2,No,Yes,No,No,Yes,Somewhat easy,No,3,Some of them,Yes,Maybe,Yes,Yes,No,151,127
+44,F,1,No,No,,3,1,3,Don't know,Not sure,No,No,Don't know,Don't know,Yes,3,No,No,No,No,Don't know,No,127,96
+40,male,5,No,No,,2,1,1,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,1,No,Yes,No,No,Don't know,No,99,139
+33,female,2,No,No,Never,4,1,2,No,Yes,Don't know,Don't know,Yes,Somewhat easy,Maybe,3,No,Some of them,No,No,Yes,No,158,106
+24,Female,2,Yes,No,Sometimes,2,2,3,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,Yes,1,Some of them,Some of them,No,No,No,Yes,97,106
+38,Female,2,Yes,No,Sometimes,2,1,1,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,104,105
+31,male,3,No,No,Sometimes,3,1,5,Yes,Not sure,Yes,Yes,Yes,Don't know,Yes,3,Some of them,Some of them,No,Maybe,Yes,No,127,113
+23,Male,1,No,No,,5,5,5,Don't know,Not sure,No,No,Yes,Very easy,Maybe,1,Some of them,Yes,Maybe,Yes,Don't know,No,162,99
+26,F,3,No,No,,2,1,2,Don't know,Not sure,No,No,Don't know,Somewhat easy,No,2,Yes,Yes,No,Maybe,Yes,No,112,111
+46,Female (trans),2,No,Yes,Often,3,1,2,Yes,Yes,Yes,Yes,Don't know,Don't know,Yes,2,Some of them,Some of them,No,No,No,Yes,124,100
+30,Male,1,Yes,Yes,Sometimes,1,1,1,Yes,No,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,Maybe,Don't know,No,74,92
+25,Male,2,No,No,Rarely,1,1,3,Don't know,No,No,No,Don't know,Somewhat easy,Yes,5,Some of them,Some of them,No,Yes,Don't know,Yes,82,108
+19,M,4,No,No,Never,1,3,1,Don't know,No,No,No,Don't know,Somewhat easy,No,1,Some of them,Some of them,No,Maybe,No,No,76,124
+30,Female,4,Yes,Yes,Sometimes,1,5,2,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,4,Some of them,Some of them,No,No,No,Yes,77,128
+32,m,2,No,No,Never,5,4,3,Yes,Yes,Yes,Yes,Don't know,Somewhat easy,No,4,Yes,Yes,No,Maybe,Yes,No,166,108
+32,Male,2,No,No,,5,3,4,No,No,No,No,Don't know,Don't know,Maybe,2,No,No,No,Maybe,Don't know,No,163,106
+37,Male,4,Yes,No,Sometimes,5,1,3,Don't know,No,No,No,Don't know,Somewhat easy,Maybe,3,Some of them,Some of them,No,Maybe,No,No,161,130
+42,M,4,Yes,Yes,Sometimes,1,4,2,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,Don't know,No,76,124
+25,female,5,No,No,Never,1,1,4,Yes,Yes,Yes,Yes,Don't know,Don't know,Maybe,2,Some of them,Yes,Maybe,No,Yes,No,78,132
+19,Male,5,No,No,Sometimes,2,4,4,Don't know,Not sure,No,No,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Maybe,Don't know,No,101,136
+40,female,5,Yes,No,Never,3,3,4,Yes,Yes,Yes,No,Don't know,Don't know,Yes,2,No,No,No,No,Don't know,No,132,131
+34,Male,5,No,No,,2,5,3,Yes,Not sure,Yes,Don't know,Don't know,Don't know,Maybe,2,Some of them,Yes,No,No,Don't know,No,107,137
+26,Male,3,Yes,No,,3,2,5,Don't know,Not sure,No,No,Don't know,Don't know,No,2,Some of them,Yes,No,No,Yes,No,124,111
+31,Male,2,Yes,Yes,Rarely,1,4,2,Don't know,Not sure,Don't know,Don't know,Yes,Don't know,No,2,Yes,Yes,Maybe,Maybe,Yes,No,89,110
+40,Male,2,Yes,No,Sometimes,4,3,5,Yes,Not sure,Yes,Don't know,Don't know,Don't know,Yes,1,Some of them,Some of them,No,Maybe,No,No,151,106
+31,Female,2,Yes,Yes,Often,2,3,2,No,No,No,No,No,Very difficult,Yes,5,No,No,No,Yes,No,Yes,104,101
+36,M,4,No,No,Never,1,5,2,Don't know,No,No,Don't know,Don't know,Don't know,Yes,1,No,No,No,Maybe,Don't know,Yes,77,128
+35,Male,4,Yes,No,Sometimes,4,4,3,No,Yes,No,No,Don't know,Don't know,Maybe,4,No,Some of them,No,No,Don't know,No,152,126
+26,male,5,Yes,Yes,Sometimes,5,3,3,No,No,No,No,Yes,Don't know,No,4,Yes,Yes,No,Maybe,Yes,No,170,130
+44,m,1,No,No,,1,3,4,Don't know,No,Don't know,Don't know,Yes,Don't know,Yes,4,Some of them,No,No,No,No,No,71,98
+34,Female,3,No,No,Sometimes,3,4,2,No,Not sure,No,No,Don't know,Very easy,No,5,Some of them,Yes,No,Maybe,Yes,No,118,115
+35,Male,2,No,No,,5,2,5,No,No,No,No,Don't know,Don't know,No,1,No,No,No,No,Don't know,No,161,101
+28,female,5,Yes,Yes,Sometimes,4,1,2,Don't know,No,No,No,Don't know,Somewhat easy,Yes,2,Some of them,Some of them,No,Maybe,No,No,148,135
+33,Male,2,No,No,,5,3,3,Yes,No,Don't know,Yes,Yes,Don't know,No,1,Some of them,Yes,No,No,Yes,No,165,103
+40,M,1,Yes,Yes,Sometimes,3,1,5,Yes,Yes,No,Yes,Don't know,Don't know,Yes,3,No,No,No,Maybe,Don't know,No,116,97
+26,Male,3,No,Yes,Sometimes,2,1,3,Yes,Yes,No,No,Yes,Don't know,Maybe,4,Some of them,No,No,Maybe,Don't know,No,111,119
+29,f,5,No,Yes,Often,4,3,4,Yes,Yes,No,No,Don't know,Don't know,Maybe,5,Some of them,No,No,Yes,No,Yes,148,134
+26,Female,5,Yes,Yes,Sometimes,1,4,5,Yes,Not sure,No,No,Yes,Don't know,Maybe,2,Some of them,No,No,Maybe,Don't know,No,87,136
+33,Malr,1,Yes,Yes,Sometimes,2,4,5,No,Not sure,No,No,Don't know,Somewhat easy,No,2,Some of them,Yes,No,No,Don't know,No,96,94
+28,Male,2,Yes,No,Sometimes,4,2,3,No,No,No,No,Don't know,Somewhat easy,No,5,Some of them,Some of them,No,No,Don't know,Yes,136,106
+41,Male,1,No,Yes,Often,4,3,3,No,Yes,Yes,Yes,Yes,Very difficult,No,4,Some of them,Some of them,No,No,Yes,Yes,144,97
+39,Male,2,Yes,Yes,Sometimes,1,1,1,No,Yes,Yes,Yes,Yes,Somewhat difficult,No,4,Yes,Yes,No,Maybe,Yes,Yes,83,105
+26,female,3,Yes,Yes,Sometimes,3,4,3,Yes,Yes,No,No,Don't know,Don't know,No,3,Some of them,Yes,No,Maybe,No,Yes,126,117
+23,Female,2,Yes,No,Sometimes,2,2,5,No,No,No,No,Don't know,Somewhat difficult,Yes,3,No,Some of them,No,Maybe,No,No,110,104
+35,Male,1,Yes,Yes,Often,3,4,3,Don't know,Not sure,No,No,Yes,Very easy,No,2,Some of them,Some of them,No,Maybe,No,No,125,93
+36,Male,3,No,No,Never,5,5,2,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,No,4,Some of them,Some of them,No,No,Don't know,No,176,116
+42,M,1,No,No,Rarely,1,4,1,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,2,Some of them,No,No,Maybe,No,No,78,92
+39,Male,2,Yes,Yes,Sometimes,5,2,2,Yes,Yes,No,Don't know,Yes,Very easy,No,5,Some of them,Yes,No,No,Yes,No,180,101
+27,Male,1,No,No,Never,3,5,2,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,Yes,Maybe,Maybe,Don't know,No,119,90
+33,male,1,No,No,Never,4,4,5,Don't know,No,No,No,No,Very easy,Maybe,3,Some of them,Yes,No,Maybe,Yes,No,155,94
+31,Male ,3,Yes,Yes,Often,3,4,3,Yes,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,No,No,Maybe,Don't know,No,117,112
+28,Female,5,No,Yes,Rarely,2,5,1,Yes,Yes,Don't know,Yes,Yes,Very easy,No,4,Some of them,Some of them,No,Yes,Don't know,No,104,133
+29,Female,4,No,Yes,Often,4,5,1,Yes,No,No,No,Don't know,Somewhat easy,No,4,Some of them,Yes,Maybe,Maybe,Don't know,No,155,129
+27,Male,1,No,Yes,Sometimes,4,1,5,Don't know,Not sure,No,No,Yes,Very difficult,Maybe,5,Some of them,No,No,Maybe,No,No,146,95
+44,M,1,No,No,Never,1,5,5,Don't know,No,No,No,Yes,Somewhat difficult,No,4,No,No,No,No,Don't know,No,85,91
+25,Male,2,No,Yes,Often,4,4,4,Don't know,No,No,No,Don't know,Somewhat easy,Maybe,2,Some of them,No,No,Maybe,Don't know,No,148,107
+24,male,4,Yes,Yes,Sometimes,4,2,1,No,No,No,No,Don't know,Somewhat easy,Maybe,2,Yes,Yes,No,No,Don't know,No,153,123
+25,Male,4,Yes,Yes,Often,2,2,1,Don't know,No,No,No,Yes,Don't know,No,5,Some of them,Yes,No,Maybe,No,Yes,113,128
+34,M,5,No,No,Never,5,4,1,Yes,Not sure,Don't know,Don't know,Don't know,Somewhat easy,Maybe,3,No,Some of them,No,Maybe,Don't know,No,172,131
+26,Male,2,No,No,Never,4,2,4,Yes,Yes,No,Don't know,Don't know,Somewhat difficult,Maybe,1,No,Yes,No,No,Don't know,No,141,107
+48,Male,1,No,No,Never,2,3,4,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,5,Some of them,Yes,No,Maybe,Don't know,No,107,98
+34,Male,1,No,No,,1,4,5,No,No,No,No,Don't know,Very difficult,Yes,4,Some of them,No,No,Maybe,No,No,71,91
+39,Female,1,No,Yes,Sometimes,4,4,1,No,No,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,No,No,144,97
+43,Male,1,No,No,Sometimes,2,5,1,Yes,Not sure,No,Yes,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,No,93,93
+41,M,5,No,No,Rarely,4,1,5,Yes,Yes,Yes,Yes,Don't know,Don't know,Maybe,4,Some of them,No,No,No,Yes,Yes,153,133
+25,Male,2,No,No,Never,3,2,5,Don't know,No,No,No,Don't know,Don't know,No,4,Some of them,Yes,No,No,Don't know,No,128,103
+31,m,5,No,Yes,Sometimes,3,5,4,Yes,Yes,No,No,Don't know,Somewhat easy,Maybe,5,Some of them,No,No,Maybe,No,No,121,131
+40,Male,3,Yes,Yes,Sometimes,1,3,1,Yes,Yes,Yes,Yes,Yes,Don't know,Yes,3,No,No,No,Maybe,No,Yes,88,118
+43,Male,3,Yes,Yes,Sometimes,4,2,1,Yes,Not sure,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,Some of them,No,Maybe,Don't know,No,148,117
+27,Female,3,Yes,Yes,Often,1,2,1,Yes,Yes,Yes,Yes,Yes,Very difficult,Maybe,4,Yes,Some of them,No,Maybe,No,Yes,88,113
+37,female,5,Yes,Yes,Sometimes,3,2,4,Yes,Yes,No,Don't know,Don't know,Don't know,Yes,1,No,No,No,Maybe,Don't know,No,116,131
+32,male,1,No,Yes,Sometimes,5,3,5,No,No,No,No,Yes,Very difficult,Maybe,1,Some of them,Yes,No,Maybe,No,No,162,92
+25,Male,1,Yes,Yes,Often,5,2,4,No,Yes,No,No,Yes,Very easy,Maybe,5,Yes,Yes,No,Maybe,No,No,172,94
+29,Male,3,Yes,Yes,Often,5,4,2,Don't know,Not sure,Don't know,Yes,Don't know,Very difficult,No,2,Yes,Yes,Maybe,No,Yes,No,179,111
+30,Female,2,Yes,Yes,Often,5,3,4,Yes,No,No,No,Don't know,Somewhat difficult,Yes,3,No,No,No,Maybe,No,No,176,110
+34,female,3,Yes,Yes,Often,3,4,1,Don't know,No,Yes,Don't know,Don't know,Somewhat easy,No,2,Some of them,Some of them,No,No,Yes,No,131,117
+32,male,4,Yes,Yes,Sometimes,2,1,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Maybe,2,Some of them,Some of them,No,Maybe,No,No,92,127
+37,male,3,No,No,,5,4,5,Don't know,No,No,No,Yes,Very easy,No,3,Yes,Yes,Maybe,Maybe,Yes,No,163,119
+41,male,2,No,Yes,Sometimes,5,5,4,Don't know,No,No,No,Don't know,Somewhat difficult,No,5,Yes,Yes,No,No,Yes,No,158,103
+38,male,2,Yes,No,Never,5,1,5,Yes,Not sure,Yes,Yes,Don't know,Don't know,Yes,3,Some of them,No,No,No,No,No,179,106
+32,Male,4,No,Yes,Sometimes,4,2,3,Yes,Yes,Yes,Don't know,Yes,Don't know,No,1,Some of them,Yes,No,Maybe,Don't know,No,142,128
+28,Female,2,Yes,Yes,Sometimes,1,4,3,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,Yes,No,85,100
+11,male,3,No,No,Never,3,4,2,No,Yes,No,No,Yes,Very easy,No,1,Some of them,Some of them,No,Maybe,Yes,No,125,115
+43,male,3,Yes,No,Never,3,4,5,Yes,Yes,No,Don't know,Don't know,Somewhat easy,Maybe,5,Some of them,Some of them,No,Maybe,No,No,119,117
+32,Male,4,Yes,Yes,Often,5,3,4,No,Yes,No,No,Don't know,Very difficult,Yes,2,Yes,Yes,No,Yes,No,No,163,128
+25,M,4,No,Yes,Sometimes,2,4,1,Yes,Yes,Yes,Don't know,Yes,Don't know,Yes,2,No,No,No,No,Yes,No,113,126
+37,Male,3,No,Yes,Sometimes,2,4,5,Yes,No,No,Yes,Yes,Very easy,No,1,No,Yes,No,No,Yes,No,106,113
+36,male,2,No,Yes,Sometimes,1,1,1,No,Yes,No,No,No,Very difficult,No,3,No,No,No,No,No,Yes,78,105
+24,Male,2,Yes,Yes,Rarely,5,4,3,Don't know,No,No,No,Don't know,Very easy,No,5,Yes,Yes,Maybe,Yes,Yes,No,162,108
+40,male,3,Yes,Yes,Sometimes,4,3,1,Yes,Not sure,Yes,Don't know,Don't know,Somewhat difficult,Maybe,3,Some of them,Some of them,No,Maybe,Don't know,Yes,153,110
+29,Male,2,No,No,,1,1,4,Don't know,Not sure,Yes,Don't know,Yes,Somewhat easy,No,4,Some of them,Yes,No,Maybe,Yes,No,74,101
+43,Male,4,No,No,Never,3,3,3,Don't know,No,No,Don't know,Don't know,Don't know,No,1,Yes,Some of them,No,No,Yes,No,118,121
+29,Male,2,No,No,,3,3,3,Yes,Not sure,No,Yes,Don't know,Don't know,Maybe,1,Some of them,Yes,Maybe,Yes,Don't know,No,123,100
+26,Male,4,Yes,No,Sometimes,3,1,4,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,4,Some of them,No,No,Maybe,Don't know,No,122,123
+33,Female,4,Yes,Yes,Often,5,5,4,No,Yes,No,No,No,Very difficult,Yes,1,No,No,No,Maybe,No,Yes,172,128
+35,Female,5,Yes,No,Sometimes,1,2,2,Don't know,No,No,No,Don't know,Somewhat easy,No,3,Yes,Some of them,No,No,Yes,No,86,139
+45,M,1,No,No,Never,2,2,5,Yes,No,No,No,Don't know,Don't know,Yes,2,Some of them,No,No,Maybe,Don't know,No,104,96
+25,Male,4,No,Yes,Rarely,1,3,3,No,Yes,No,Don't know,Don't know,Somewhat easy,Maybe,1,No,Some of them,No,Maybe,Don't know,No,90,128
+50,male,1,No,Yes,Sometimes,2,5,1,No,No,No,No,Don't know,Don't know,Maybe,3,Some of them,Yes,No,No,Don't know,No,97,94
+26,male,2,Yes,Yes,Rarely,5,4,1,No,No,Don't know,Don't know,Don't know,Very easy,No,5,Yes,Yes,Maybe,Yes,Yes,No,170,107
+33,female,1,No,Yes,Often,5,4,2,Yes,Yes,Don't know,Don't know,Don't know,Don't know,Yes,1,No,No,No,Maybe,Don't know,No,174,98
+30,Male,1,No,No,Often,1,2,4,No,No,No,No,No,Very easy,Maybe,5,Some of them,Some of them,Maybe,Maybe,Don't know,No,74,98
+33,male,1,Yes,Yes,Sometimes,4,5,3,Yes,Yes,No,Don't know,Yes,Very easy,No,3,Some of them,Yes,Maybe,Maybe,Yes,No,140,98
+29,M,1,No,Yes,Often,2,5,2,Yes,No,No,No,Yes,Somewhat easy,Maybe,4,Yes,Some of them,No,Yes,No,No,95,92
+37,male,5,No,No,,1,3,3,No,Not sure,No,No,Don't know,Don't know,Maybe,1,Some of them,No,Maybe,Yes,Don't know,No,91,131
+25,Male,1,Yes,Yes,Sometimes,2,3,5,Don't know,No,Don't know,Don't know,Don't know,Very easy,No,5,Yes,Yes,Maybe,Yes,Don't know,No,102,93
+40,m,2,No,No,,1,1,3,Yes,Not sure,Don't know,Don't know,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,No,Maybe,Don't know,No,91,110
+24,Male,4,No,No,Sometimes,3,4,1,Yes,Yes,No,No,Yes,Don't know,Maybe,5,No,No,No,Maybe,Don't know,Yes,124,125
+40,Male,5,No,Yes,Never,5,5,1,Don't know,Not sure,No,Don't know,Don't know,Very easy,Maybe,4,Yes,Some of them,No,Maybe,Don't know,No,180,140
+46,Male,5,Yes,Yes,Sometimes,3,3,3,Don't know,Yes,No,Don't know,Don't know,Don't know,Yes,2,No,Some of them,No,Maybe,Don't know,No,135,133
+38,Male,1,Yes,Yes,Rarely,4,3,3,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Yes,1,No,Yes,No,Yes,Don't know,No,150,96
+34,Male,5,No,No,Never,3,3,5,No,Yes,No,No,Don't know,Don't know,Yes,4,No,No,No,No,Don't know,No,124,140
+32,Male,4,No,Yes,Rarely,1,1,3,No,Yes,Yes,Yes,Yes,Very easy,No,1,Some of them,Yes,No,Yes,No,Yes,71,123
+44,Male,1,No,Yes,Sometimes,1,4,4,No,No,No,Yes,Don't know,Don't know,Maybe,4,Some of them,Some of them,No,No,No,No,79,99
+33,Female,3,No,Yes,Never,2,4,3,Don't know,Not sure,No,Don't know,Don't know,Very easy,Maybe,4,Some of them,Some of them,No,Maybe,No,No,99,112
+45,female,5,No,Yes,Rarely,2,5,2,Don't know,No,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Some of them,No,Maybe,Don't know,No,97,136
+35,Male,2,No,No,,5,5,4,Don't know,Not sure,Don't know,Don't know,Yes,Don't know,No,2,No,No,No,No,Yes,No,163,110
+26,Male,1,Yes,Yes,Often,5,3,4,No,No,No,No,Don't know,Don't know,Maybe,2,Yes,Yes,Maybe,Yes,No,Yes,163,99
+20,female,5,No,Yes,Sometimes,5,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Some of them,Maybe,Maybe,Don't know,No,164,134
+-1,p,5,Yes,Yes,Often,4,3,1,Yes,Yes,Yes,Yes,Yes,Very easy,Yes,1,Yes,Yes,Yes,Yes,Yes,Yes,140,138
+37,Male,5,Yes,No,Sometimes,3,4,4,No,No,No,No,Yes,Somewhat easy,Maybe,2,Some of them,Yes,No,Maybe,Yes,No,131,139
+28,male,5,No,No,,4,4,2,Yes,No,No,No,Yes,Somewhat easy,Maybe,4,No,No,No,Yes,No,No,142,138
+42,F,5,Yes,Yes,Sometimes,3,5,4,Yes,Yes,No,No,Don't know,Don't know,Yes,2,Some of them,Some of them,No,Yes,No,No,115,134
+32,male,3,No,No,,4,4,4,No,No,No,No,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,Yes,144,113
+36,F,1,Yes,Yes,Rarely,4,1,4,Yes,Yes,No,No,Yes,Somewhat easy,Maybe,5,Some of them,No,No,No,Don't know,No,158,99
+27,M,4,No,No,Rarely,4,1,5,No,Yes,No,Yes,No,Somewhat difficult,Yes,4,No,No,No,Maybe,No,Yes,154,121
+27,M,2,No,No,Rarely,4,3,3,No,Yes,No,Yes,No,Somewhat difficult,Yes,3,No,No,No,Maybe,No,Yes,138,101
+27,Male,3,No,Yes,Sometimes,1,3,1,No,No,No,No,Yes,Somewhat easy,Maybe,2,Yes,Yes,Maybe,Maybe,No,No,76,114
+25,Male,4,Yes,Yes,Sometimes,4,4,4,No,No,No,No,Yes,Very easy,No,5,Some of them,Yes,No,Maybe,Yes,No,150,123
+41,M,5,Yes,No,,2,3,4,No,No,No,No,Don't know,Somewhat difficult,Maybe,2,Some of them,Some of them,Maybe,Maybe,Don't know,No,110,138
+23,Male,2,Yes,Yes,Sometimes,4,3,1,Don't know,Not sure,No,No,Don't know,Somewhat easy,Maybe,3,No,No,No,No,Don't know,No,152,104
+21,Male,2,No,Yes,Sometimes,3,5,1,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,3,Some of them,No,No,No,Don't know,No,129,102
+26,Male,4,No,Yes,Often,5,2,2,No,Yes,No,No,Yes,Very difficult,No,4,Yes,Yes,Yes,Yes,Don't know,No,167,127
+29,Male,1,No,No,Rarely,2,3,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,3,No,No,No,Yes,Don't know,Yes,107,90
+28,male,3,No,No,Sometimes,5,3,3,No,No,No,No,Don't know,Somewhat easy,Yes,4,No,No,No,No,Don't know,Yes,173,118
+27,female,4,Yes,No,,5,3,5,No,Yes,No,No,Yes,Don't know,Maybe,5,No,No,No,Yes,Yes,No,163,128
+23,Male,3,No,No,Never,2,5,5,No,Yes,Yes,Yes,Yes,Somewhat difficult,No,2,Yes,Yes,No,Yes,Yes,No,106,118
+26,F,2,Yes,No,Sometimes,3,5,3,Don't know,No,No,No,Don't know,Don't know,Maybe,5,No,No,No,No,Don't know,No,123,109
+38,Male,5,Yes,Yes,Sometimes,3,3,4,No,Not sure,Don't know,Don't know,Don't know,Very easy,No,1,Some of them,Yes,Maybe,Yes,Don't know,No,128,132
+39,M,2,Yes,Yes,Sometimes,4,3,2,No,No,No,No,Yes,Very easy,Maybe,5,Some of them,Yes,Maybe,Maybe,Yes,No,155,108
+35,M,4,Yes,Yes,Often,4,3,1,Yes,Yes,No,Yes,Don't know,Somewhat easy,Yes,1,No,Some of them,No,Yes,Don't know,No,146,126
+32,male,3,No,No,Rarely,5,1,2,Yes,Not sure,No,Don't know,Don't know,Don't know,Maybe,5,No,Some of them,No,Maybe,Don't know,No,164,113
+32,Male,1,No,Yes,Sometimes,2,3,3,Yes,Yes,Yes,Yes,Yes,Somewhat difficult,Maybe,2,Some of them,Some of them,No,No,Don't know,Yes,111,91
+26,Male,3,No,No,Never,3,2,1,No,No,No,No,Don't know,Don't know,Yes,5,Some of them,No,No,Maybe,Don't know,No,126,117
+38,Male,1,Yes,Yes,Rarely,3,1,2,Don't know,Not sure,No,Don't know,Don't know,Don't know,No,1,Yes,Yes,No,Maybe,No,No,117,92
+34,Female,5,Yes,No,Rarely,5,1,1,Yes,Yes,Yes,Yes,Yes,Very easy,No,3,Some of them,Yes,Maybe,Maybe,Yes,No,170,137
+39,Male,4,Yes,Yes,Often,2,3,4,Don't know,Not sure,No,No,Don't know,Somewhat easy,Yes,5,Some of them,Some of them,No,Maybe,Don't know,No,103,120
+32,male,2,No,No,Never,3,1,5,Don't know,Not sure,No,No,Don't know,Very easy,No,1,Yes,Yes,Maybe,Maybe,Yes,No,135,108
+37,Male,3,No,No,Never,1,4,5,Don't know,Not sure,Don't know,Don't know,Don't know,Very easy,Yes,2,Some of them,Some of them,No,No,Don't know,No,83,114
+31,male,4,Yes,Yes,Never,5,3,2,Don't know,Not sure,No,Don't know,Don't know,Somewhat easy,No,1,Some of them,Some of them,No,No,Don't know,No,164,121
+30,m,2,Yes,Yes,Rarely,2,2,3,No,Yes,No,No,Don't know,Don't know,No,2,No,No,No,No,Don't know,No,112,103
+51,M,2,No,No,Never,2,4,5,Don't know,No,No,Don't know,Don't know,Don't know,Yes,2,No,No,No,No,No,No,107,104
+29,M,3,No,Yes,Sometimes,3,3,3,Yes,Yes,No,No,Don't know,Don't know,Yes,4,Some of them,Some of them,No,Maybe,Don't know,No,134,111
+31,Male,2,No,No,Never,3,4,2,Yes,No,No,Yes,Don't know,Don't know,Maybe,2,Some of them,No,No,No,Yes,No,125,103
+31,Male,4,No,No,,5,4,2,Don't know,Not sure,No,No,Don't know,Don't know,Yes,1,No,No,No,No,Don't know,No,164,128
+26,Male,1,Yes,Yes,Sometimes,3,1,4,Don't know,No,No,Don't know,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,Maybe,Maybe,Don't know,No,128,95
+46,Female,5,No,Yes,Often,3,2,3,Yes,Yes,No,No,Yes,Don't know,Maybe,5,Some of them,Some of them,No,Maybe,No,No,127,132
+32,Male,2,Yes,No,Sometimes,1,3,5,Yes,No,Yes,Don't know,Don't know,Don't know,Maybe,5,Yes,Yes,No,No,Don't know,No,81,107
+29,Male,3,Yes,Yes,Sometimes,1,5,5,Yes,Yes,Yes,Yes,Don't know,Don't know,Maybe,2,Some of them,No,No,Maybe,Don't know,No,72,118
+34,male,1,No,No,Never,2,1,1,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,Yes,Don't know,No,114,98
+26,Male,2,No,No,Often,5,1,4,No,No,No,No,No,Very difficult,Yes,1,No,No,No,Maybe,Yes,No,180,109
+32,Female,4,No,Yes,Sometimes,5,5,2,Yes,Yes,No,Don't know,Don't know,Don't know,Maybe,5,Some of them,No,No,No,No,No,171,128
+29,Male,2,No,No,,4,5,3,Don't know,Not sure,No,No,Don't know,Don't know,Maybe,4,Some of them,Yes,Maybe,Yes,No,No,139,103
+30,Male,1,No,No,,4,1,2,Yes,No,Yes,Yes,Don't know,Don't know,Yes,4,No,No,No,No,Don't know,No,140,96
+40,F,3,Yes,Yes,Sometimes,2,3,2,Yes,Yes,No,Yes,Yes,Somewhat easy,No,2,Yes,Yes,No,Maybe,Yes,Yes,113,116
+23,Male,1,No,Yes,Sometimes,1,4,2,No,No,No,No,Don't know,Very difficult,Maybe,4,Yes,Yes,Yes,Yes,No,Yes,89,98
+20,Male,2,No,No,Rarely,1,1,1,No,No,No,No,Don't know,Very difficult,Yes,1,Some of them,No,No,Maybe,No,No,70,106
+38,male,3,Yes,No,,2,2,4,Don't know,No,No,No,Don't know,Somewhat difficult,No,4,Some of them,Yes,No,No,Don't know,Yes,107,112
+26,Female,3,Yes,Yes,Rarely,2,2,1,Yes,No,No,No,Don't know,Don't know,Maybe,3,No,No,No,Maybe,No,No,105,118
+29,Male,4,No,No,Never,1,4,2,No,No,No,Don't know,Don't know,Don't know,No,2,Some of them,Yes,No,Yes,No,Yes,91,122
+40,m,4,No,No,Sometimes,2,2,1,No,Yes,No,No,Don't know,Somewhat easy,No,4,Some of them,Some of them,Maybe,Maybe,Don't know,No,98,124
+25,female,5,No,Yes,Sometimes,1,3,1,No,No,No,No,Don't know,Don't know,Maybe,4,Yes,Some of them,Maybe,No,No,No,72,133
+32,Woman,1,No,Yes,Sometimes,4,2,2,Yes,Yes,No,No,Yes,Don't know,Maybe,3,Some of them,No,No,No,No,No,137,93
+38,male,2,Yes,Yes,Sometimes,5,4,5,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,1,Some of them,No,No,Maybe,No,Yes,172,108
+72,Female,1,Yes,Yes,Never,4,1,5,Yes,Not sure,Don't know,Yes,Don't know,Somewhat easy,Maybe,1,Some of them,Yes,No,No,Don't know,Yes,146,90
+35,female,1,Yes,Yes,Sometimes,3,2,2,No,No,No,No,Yes,Don't know,Maybe,5,Some of them,Some of them,No,No,Yes,No,119,90
+28,F,2,No,Yes,Often,3,2,3,No,Yes,No,No,Don't know,Very difficult,Yes,2,Some of them,Some of them,No,No,Don't know,No,116,100
+27,femail,3,No,No,Never,2,5,5,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,2,Some of them,Yes,No,No,Yes,No,104,120
+56,female,5,No,No,Rarely,1,5,2,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,No,85,135
+38,Male,4,Yes,Yes,Sometimes,3,3,5,Yes,No,No,No,Don't know,Don't know,Maybe,2,Some of them,Some of them,No,No,Don't know,No,136,129
+31,Female,4,No,No,,3,1,1,Don't know,Not sure,No,No,Yes,Very easy,Maybe,2,Some of them,Some of them,No,No,Don't know,No,132,122
+40,Male,4,Yes,Yes,Sometimes,1,4,2,Yes,Yes,No,No,Yes,Don't know,Maybe,4,Some of them,No,No,No,Yes,No,70,129
+44,M,1,Yes,Yes,Sometimes,3,3,2,Yes,Yes,No,Yes,Yes,Don't know,Maybe,3,Some of them,Some of them,No,No,Don't know,No,116,98
+34,Male,5,Yes,No,Sometimes,2,5,1,Yes,Not sure,Yes,Yes,Yes,Don't know,Maybe,4,No,No,No,Maybe,Don't know,No,100,132
+37,Male,5,No,No,Never,1,2,5,Don't know,No,No,No,Don't know,Somewhat easy,No,1,Some of them,Yes,No,Yes,Don't know,No,88,135
+38,male,1,No,No,Never,4,5,5,Don't know,Not sure,Don't know,Don't know,Yes,Don't know,No,3,Some of them,Yes,Yes,Maybe,No,No,148,94
+27,male,3,No,No,,3,5,2,Don't know,Not sure,No,No,Don't know,Don't know,No,3,Some of them,Yes,Yes,Yes,Don't know,No,128,113
+34,female,5,No,Yes,Sometimes,4,2,5,Yes,Yes,Yes,No,Yes,Don't know,Yes,4,Some of them,Some of them,No,No,Yes,No,140,132
+35,Female,3,No,No,Rarely,4,4,4,Don't know,No,No,No,No,Don't know,Maybe,1,Some of them,No,No,Maybe,No,No,149,114
+34,male,5,No,Yes,Often,5,2,5,No,No,No,No,Don't know,Somewhat difficult,Yes,1,Some of them,Yes,No,Maybe,No,No,178,132
+32,Male,5,No,Yes,Often,5,2,5,Yes,Not sure,No,Don't know,Don't know,Very difficult,Yes,4,Some of them,No,No,No,Don't know,No,159,137
+25,male,3,No,No,,4,2,3,Don't know,Not sure,No,Don't know,Don't know,Don't know,Maybe,4,Some of them,Yes,No,No,Don't know,No,138,114
+28,Male,1,No,Yes,Often,5,4,1,No,Yes,No,No,Don't know,Don't know,Yes,5,No,No,No,Maybe,No,No,167,93
+28,Female,2,No,Yes,Rarely,3,2,5,Yes,No,No,No,Don't know,Somewhat easy,Yes,2,Some of them,No,No,No,No,Yes,123,107
+31,Male,2,No,Yes,,5,4,4,No,Yes,No,No,No,Don't know,No,5,Yes,Yes,No,Maybe,Don't know,No,179,100
+24,Male,3,No,No,,4,3,5,Don't know,Not sure,No,No,Don't know,Somewhat easy,Maybe,2,Some of them,Yes,No,Maybe,Don't know,No,154,114
+34,Male,3,Yes,Yes,Never,4,4,5,No,No,No,No,Don't know,Don't know,Maybe,4,Some of them,Yes,No,No,Don't know,No,142,119
+32,male,3,No,Yes,Sometimes,5,5,1,No,No,No,No,Don't know,Somewhat easy,No,1,Some of them,Yes,No,Maybe,Don't know,No,170,113
+34,Male,1,Yes,No,Often,3,1,3,Don't know,Not sure,No,No,Don't know,Somewhat easy,Maybe,5,Some of them,Yes,Maybe,Yes,Yes,No,127,99
+23,Male,2,No,Yes,Sometimes,4,5,1,No,Yes,No,No,No,Very easy,Maybe,2,Some of them,Yes,No,No,No,No,149,105
+33,Male,4,Yes,No,Often,2,1,1,No,Yes,No,No,Don't know,Somewhat easy,No,5,Some of them,Yes,Maybe,Maybe,Don't know,Yes,101,124
+29,male,1,Yes,Yes,Sometimes,5,3,5,Don't know,Not sure,No,No,Don't know,Somewhat difficult,Maybe,2,No,No,No,Maybe,No,No,176,91
+24,male,2,Yes,No,,4,2,5,No,No,No,No,Don't know,Don't know,Maybe,4,No,No,No,No,Don't know,No,139,100
+45,male,5,No,No,Never,4,4,5,Don't know,Not sure,No,No,Don't know,Don't know,Yes,3,Yes,Some of them,No,No,No,Yes,156,135
+34,Female,1,No,Yes,Sometimes,3,4,5,No,Yes,No,Yes,Yes,Somewhat difficult,Maybe,1,Some of them,Yes,No,Maybe,No,Yes,121,95
+31,Male,3,No,No,Sometimes,5,5,4,Don't know,No,No,No,Don't know,Very difficult,Yes,1,Some of them,No,No,Maybe,No,Yes,166,111
+33,Male,2,No,Yes,Often,1,3,3,Yes,Yes,No,No,Yes,Don't know,Maybe,4,Some of them,No,No,Maybe,Don't know,No,78,100
+28,male,1,No,No,,1,5,5,No,Not sure,No,No,Don't know,Somewhat easy,Maybe,1,Some of them,Some of them,No,No,Don't know,No,82,95
+27,Male,3,No,No,Rarely,3,2,3,Don't know,Not sure,No,Yes,Don't know,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,126,111
+42,male,3,No,No,Never,4,2,4,No,Yes,No,No,No,Somewhat difficult,Yes,3,Some of them,Some of them,No,No,No,No,151,116
+28,male,1,No,No,,5,2,2,No,Not sure,No,No,Don't know,Somewhat easy,Maybe,2,Some of them,Some of them,No,No,Don't know,No,159,98
+38,Male,1,No,Yes,Sometimes,3,3,4,Yes,No,Yes,Yes,Yes,Very easy,No,1,Yes,Yes,No,No,Don't know,No,118,93
+46,Male,1,Yes,Yes,Often,4,4,5,Don't know,No,No,No,Don't know,Don't know,Maybe,4,Some of them,No,No,No,No,No,142,96
+46,male,4,Yes,Yes,Sometimes,3,5,4,Don't know,Not sure,Don't know,Don't know,Don't know,Don't know,No,4,Some of them,Yes,Yes,Yes,Don't know,No,131,123
+41,female,5,No,Yes,Rarely,5,2,3,Don't know,Yes,Don't know,Yes,No,Somewhat easy,No,4,Yes,Yes,Yes,Yes,Yes,No,176,133
+23,Male ,1,No,No,Never,4,2,1,Don't know,No,No,No,Don't know,Somewhat easy,Maybe,5,Some of them,Some of them,No,Maybe,Yes,Yes,142,99
+24,male,2,Yes,Yes,Sometimes,3,5,1,Yes,Yes,No,Yes,Don't know,Somewhat easy,Maybe,1,Some of them,No,No,Maybe,Yes,Yes,116,106
+23,female,2,No,Yes,Rarely,5,3,4,No,Yes,Yes,No,Don't know,Don't know,No,3,Yes,Some of them,No,Maybe,Don't know,No,177,107
+39,Male,2,No,No,,1,2,4,Yes,Not sure,Yes,Don't know,Don't know,Somewhat easy,Maybe,2,No,Some of them,No,No,Yes,No,81,108
+32,Female,2,Yes,No,Never,5,5,4,Yes,Yes,Don't know,Yes,Yes,Don't know,Maybe,5,Some of them,Some of them,No,No,Don't know,No,179,102
+25,Male,1,Yes,Yes,Sometimes,1,3,5,Don't know,Yes,No,No,Don't know,Somewhat easy,Yes,3,Some of them,Some of them,No,Maybe,Don't know,No,87,92
+39,Male,3,No,No,,2,5,3,No,No,No,No,Yes,Don't know,Yes,1,No,No,No,No,Don't know,No,101,116
+23,Female,2,Yes,Yes,Sometimes,5,5,5,No,Yes,No,Yes,Yes,Very easy,No,4,Yes,Yes,Maybe,Maybe,Yes,No,161,108
+24,Cis Man,2,No,Yes,Sometimes,4,5,4,No,No,No,No,Don't know,Don't know,Maybe,1,Some of them,Some of them,No,Maybe,Don't know,Yes,151,107
+25,Male,2,Yes,Yes,Sometimes,5,3,2,Yes,Yes,Yes,Yes,Yes,Very easy,No,2,Yes,Yes,Yes,Yes,Yes,No,177,103
+23,Male,5,No,Yes,Rarely,4,4,5,No,Yes,No,No,Don't know,Don't know,No,4,Yes,Yes,No,Maybe,Don't know,No,153,137
+24,"ostensibly male, unsure what that really means",4,No,Yes,Sometimes,4,5,1,Don't know,No,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,Maybe,Don't know,No,140,121
+23,Male,3,No,Yes,Often,2,2,3,Yes,Yes,Yes,Don't know,Don't know,Don't know,Maybe,4,Yes,Some of them,No,No,Don't know,No,108,111
+60,Male,2,No,Yes,Often,1,1,5,Don't know,No,Yes,Don't know,Don't know,Somewhat easy,Maybe,3,Some of them,No,No,Maybe,Don't know,No,70,100
+28,male,5,No,No,Sometimes,1,2,4,No,Yes,No,No,Yes,Don't know,Yes,5,No,No,No,No,No,Yes,83,130
+28,Male,5,Yes,Yes,Often,2,4,5,Yes,Yes,Yes,Yes,Yes,Somewhat easy,Yes,3,Some of them,Yes,No,No,No,Yes,103,135
+30,male,1,No,No,Sometimes,1,3,1,Don't know,No,No,No,Don't know,Don't know,Maybe,1,Yes,Yes,Maybe,Yes,Don't know,No,74,91
+31,male,5,Yes,Yes,Sometimes,3,1,3,Don't know,No,No,No,Yes,Somewhat easy,No,1,Some of them,No,No,No,Don't know,No,126,137
+31,Male,4,No,Yes,Often,4,3,4,No,No,No,No,Don't know,Somewhat easy,Maybe,4,Some of them,No,No,No,Don't know,No,156,125
+28,Male,1,No,Yes,Rarely,5,1,4,Don't know,No,No,Don't know,Don't know,Don't know,Maybe,1,No,No,No,Maybe,Don't know,No,176,95
+43,f,4,Yes,Yes,Rarely,3,3,5,Yes,Yes,No,Yes,Don't know,Don't know,No,2,Some of them,Yes,No,No,Don't know,No,124,128
+32,female,1,No,No,,5,3,3,No,No,No,Don't know,Don't know,Don't know,Maybe,1,Some of them,Yes,No,Yes,No,No,167,95
+22,Male,1,Yes,Yes,Often,5,4,4,Yes,Yes,Yes,Yes,Yes,Don't know,Maybe,2,No,Yes,No,Maybe,Don't know,Yes,179,92
+32,Male,1,No,No,Never,5,3,3,Yes,Not sure,Don't know,Yes,Don't know,Somewhat easy,No,3,No,Some of them,Maybe,Yes,Don't know,No,165,95
+36,male,3,No,Yes,Often,3,3,5,No,No,No,No,No,Very difficult,Yes,1,Some of them,No,No,Maybe,Don't know,Yes,121,113
+41,Female,4,Yes,Yes,Sometimes,2,4,1,Yes,No,No,Don't know,Don't know,Don't know,Yes,3,No,No,No,No,Don't know,No,106,121
+30,M,3,Yes,Yes,Sometimes,5,4,2,Yes,Yes,Don't know,No,Yes,Very easy,No,5,Yes,Yes,Maybe,Maybe,Yes,No,178,110
+30,Male,1,Yes,Yes,Often,2,5,1,Yes,Not sure,Yes,Yes,Don't know,Don't know,No,1,Some of them,Yes,Maybe,Maybe,Yes,No,96,96
+36,Male,1,Yes,Yes,Often,3,2,4,No,Yes,No,No,Don't know,Somewhat easy,No,1,Some of them,Yes,No,Yes,Yes,No,115,100
+29,male,5,Yes,Yes,Sometimes,1,3,2,Yes,Yes,Yes,No,Yes,Don't know,Yes,2,Some of them,No,No,Maybe,No,No,78,133
+36,Male,5,Yes,No,Rarely,4,2,2,Don't know,No,Yes,Yes,Don't know,Somewhat easy,Maybe,5,Some of them,Some of them,No,No,Don't know,No,158,139
+26,male,4,No,Yes,,4,3,5,No,No,No,No,Don't know,Somewhat easy,No,3,Some of them,Some of them,No,No,Don't know,No,142,128
+32,Male,1,Yes,Yes,Often,1,1,2,Yes,Yes,No,No,Yes,Somewhat difficult,No,4,Some of them,Yes,No,No,Yes,No,79,95
+34,male,5,Yes,Yes,Sometimes,2,3,1,Yes,Yes,No,No,Don't know,Somewhat difficult,Yes,1,No,No,No,No,No,No,94,131
+46,f,4,No,No,,3,1,1,No,Yes,No,No,Don't know,Don't know,Yes,4,No,No,No,No,No,No,131,125
+25,Male,3,Yes,Yes,Sometimes,3,3,2,Yes,Yes,No,No,Yes,Don't know,Maybe,1,Some of them,No,No,No,Don't know,No,129,116

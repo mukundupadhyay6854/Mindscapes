@@ -1,0 +1,428 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Model Accuracy - Mindscapes</title>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-lavender: #E6E6FA;
+            --bg-sky: #DFF6FF;
+            --bg-mint: #D5F5E3;
+            --text-primary: #2E4053;
+            --text-secondary: #5D6D7E;
+            --accent: #A084DC;
+            --accent-hover: #8B6FC8;
+            --accent-light: #C9B8E8;
+            --glass-bg: rgba(255, 255, 255, 0.25);
+            --glass-border: rgba(255, 255, 255, 0.4);
+            --glass-shadow: 0 8px 32px 0 rgba(160, 132, 220, 0.15);
+            --success-soft: #A8E6CF;
+            --success-dark: #27AE60;
+            --warning-soft: #FFE8A3;
+            --warning-dark: #B67F00;
+            --danger-soft: #FFB8B8;
+            --danger-dark: #E74C3C;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            min-height: 100vh;
+            background: linear-gradient(135deg, var(--bg-lavender) 0%, var(--bg-sky) 50%, var(--bg-mint) 100%);
+            background-attachment: fixed;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 2rem;
+            position: relative;
+            overflow-x: hidden;
+        }
+
+        /* Floating Blobs */
+        .floating-blobs {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            overflow: hidden;
+        }
+
+        .blob {
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(80px);
+            opacity: 0.25;
+            animation: floatBlob 20s ease-in-out infinite;
+        }
+
+        .blob-1 {
+            width: 350px;
+            height: 350px;
+            background: linear-gradient(135deg, #E8D5F5 0%, #C9B8E8 100%);
+            top: -100px;
+            left: -100px;
+            animation-delay: 0s;
+        }
+
+        .blob-2 {
+            width: 300px;
+            height: 300px;
+            background: linear-gradient(135deg, #B8E8D5 0%, #D5F5E3 100%);
+            bottom: -100px;
+            right: -100px;
+            animation-delay: -7s;
+        }
+
+        .blob-3 {
+            width: 200px;
+            height: 200px;
+            background: linear-gradient(135deg, #D5E8F5 0%, #DFF6FF 100%);
+            top: 60%;
+            left: 60%;
+            animation-delay: -14s;
+        }
+
+        @keyframes floatBlob {
+            0%, 100% { transform: translate(0, 0) scale(1); }
+            25% { transform: translate(30px, -30px) scale(1.05); }
+            50% { transform: translate(-20px, 20px) scale(0.95); }
+            75% { transform: translate(-30px, -20px) scale(1.02); }
+        }
+
+        .accuracy-wrapper {
+            position: relative;
+            z-index: 1;
+            width: 100%;
+            max-width: 600px;
+            animation: fadeInUp 0.8s ease-out;
+        }
+
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .container {
+            background: var(--glass-bg);
+            backdrop-filter: blur(15px);
+            -webkit-backdrop-filter: blur(15px);
+            border: 1px solid var(--glass-border);
+            border-radius: 30px;
+            box-shadow: var(--glass-shadow);
+            padding: 3rem;
+            text-align: center;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+
+        .container:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 12px 40px 0 rgba(160, 132, 220, 0.2);
+        }
+
+        .accuracy-icon {
+            width: 100px;
+            height: 100px;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            box-shadow: 0 4px 25px rgba(160, 132, 220, 0.4);
+            animation: pulse 2s ease-in-out infinite;
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+        }
+
+        .accuracy-icon svg {
+            width: 50px;
+            height: 50px;
+            fill: white;
+        }
+
+        h1 {
+            font-size: 2rem;
+            font-weight: 700;
+            color: var(--text-primary);
+            margin-bottom: 1.5rem;
+            background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent) 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        p {
+            color: var(--text-secondary);
+            line-height: 1.8;
+            font-size: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .accuracy-stats {
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 16px;
+            padding: 1.5rem;
+            margin: 2rem 0;
+        }
+
+        .metric-hero {
+            margin-top: 1.5rem;
+            padding: 1.25rem 1.5rem;
+            background: rgba(255, 255, 255, 0.4);
+            border-radius: 16px;
+            text-align: left;
+        }
+
+        .metric-hero-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 0.75rem;
+        }
+
+        .badge {
+            display: inline-block;
+            padding: 0.35rem 0.75rem;
+            border-radius: 999px;
+            font-size: 0.85rem;
+            font-weight: 700;
+            border: 1px solid rgba(160, 132, 220, 0.25);
+            background: rgba(160, 132, 220, 0.12);
+            color: var(--text-primary);
+            white-space: nowrap;
+        }
+
+        .badge.good {
+            background: rgba(39, 174, 96, 0.15);
+            border-color: rgba(39, 174, 96, 0.25);
+            color: var(--success-dark);
+        }
+
+        .badge.ok {
+            background: rgba(241, 196, 15, 0.15);
+            border-color: rgba(241, 196, 15, 0.25);
+            color: var(--warning-dark);
+        }
+
+        .badge.poor {
+            background: rgba(231, 76, 60, 0.12);
+            border-color: rgba(231, 76, 60, 0.25);
+            color: var(--danger-dark);
+        }
+
+        .bar {
+            height: 16px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, 0.65);
+            overflow: hidden;
+            position: relative;
+        }
+
+        .bar > span {
+            display: block;
+            height: 100%;
+            width: 0%;
+            border-radius: 999px;
+            background: linear-gradient(90deg, var(--accent-light) 0%, var(--accent) 100%);
+            animation: fill 1.2s ease-out forwards;
+        }
+
+        .bar.good > span {
+            background: linear-gradient(90deg, rgba(39, 174, 96, 0.35) 0%, var(--success-dark) 100%);
+        }
+        .bar.ok > span {
+            background: linear-gradient(90deg, rgba(241, 196, 15, 0.35) 0%, #F1C40F 100%);
+        }
+        .bar.poor > span {
+            background: linear-gradient(90deg, rgba(231, 76, 60, 0.25) 0%, var(--danger-dark) 100%);
+        }
+
+        @keyframes fill {
+            from { width: 0%; }
+            to { width: var(--w, 0%); }
+        }
+
+        .stat-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 0.75rem 0;
+            border-bottom: 1px solid rgba(160, 132, 220, 0.15);
+        }
+
+        .stat-item:last-child {
+            border-bottom: none;
+        }
+
+        .stat-label {
+            font-weight: 500;
+            color: var(--text-primary);
+        }
+
+        .stat-value {
+            font-weight: 700;
+            color: var(--accent);
+            background: rgba(160, 132, 220, 0.15);
+            padding: 0.25rem 0.75rem;
+            border-radius: 50px;
+        }
+
+        .btn-primary {
+            display: inline-block;
+            margin-top: 1.5rem;
+            padding: 1rem 2.5rem;
+            background: linear-gradient(135deg, var(--accent) 0%, var(--accent-light) 100%);
+            color: white;
+            text-decoration: none;
+            border-radius: 50px;
+            font-size: 1rem;
+            font-weight: 600;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 20px rgba(160, 132, 220, 0.4);
+        }
+
+        .btn-primary:hover {
+            background: linear-gradient(135deg, var(--accent-hover) 0%, var(--accent) 100%);
+            transform: translateY(-2px);
+            box-shadow: 0 6px 25px rgba(160, 132, 220, 0.5);
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 1rem;
+            }
+
+            .container {
+                padding: 2rem 1.5rem;
+                border-radius: 20px;
+            }
+
+            h1 {
+                font-size: 1.5rem;
+            }
+
+            .accuracy-icon {
+                width: 80px;
+                height: 80px;
+            }
+
+            .accuracy-icon svg {
+                width: 40px;
+                height: 40px;
+            }
+
+            .blob {
+                opacity: 0.15;
+            }
+
+            .blob-1 { width: 200px; height: 200px; }
+            .blob-2 { width: 180px; height: 180px; }
+            .blob-3 { width: 120px; height: 120px; }
+        }
+    </style>
+</head>
+<body>
+    <!-- Floating Blobs Background -->
+    <div class="floating-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="accuracy-wrapper">
+        <div class="container">
+            <div class="accuracy-icon">
+                <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                    <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zM9 17H7v-7h2v7zm4 0h-2V7h2v10zm4 0h-2v-4h2v4z"/>
+                </svg>
+            </div>
+            <h1>Model Performance</h1>
+            <p>Our Random Forest Classifier has been carefully trained and validated on comprehensive mental health survey data to provide reliable assessments.</p>
+
+            {% if accuracy_pct is not none %}
+            {% set badge_class = 'good' if accuracy_pct >= 75 else ('ok' if accuracy_pct >= 60 else 'poor') %}
+            <div class="metric-hero">
+                <div class="metric-hero-header">
+                    <div>
+                        <div class="stat-label" style="font-weight: 700;">Hold-out Test Accuracy</div>
+                        <div style="color: var(--text-secondary); font-size: 0.95rem; margin-top: 0.25rem;">
+                            Evaluated on unseen test data (20% split).
+                        </div>
+                    </div>
+                    <span class="badge {{ badge_class }}">{{ accuracy_pct|round(2) }}%</span>
+                </div>
+                <div class="bar {{ badge_class }}" style="--w: {{ accuracy_pct|round(2) }}%;">
+                    <span></span>
+                </div>
+            </div>
+            {% endif %}
+            
+            <div class="accuracy-stats">
+                <div class="stat-item">
+                    <span class="stat-label">Algorithm</span>
+                    <span class="stat-value">Random Forest</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Data Source</span>
+                    <span class="stat-value">Mental Health Survey</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Validation</span>
+                    <span class="stat-value">Cross-Validated</span>
+                </div>
+                {% if holdout and cv %}
+                <div class="stat-item">
+                    <span class="stat-label">Precision (weighted)</span>
+                    <span class="stat-value">{{ (holdout.precision * 100)|round(2) }}%</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">Recall (weighted)</span>
+                    <span class="stat-value">{{ (holdout.recall * 100)|round(2) }}%</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">F1 Score (weighted)</span>
+                    <span class="stat-value">{{ (holdout.f1_score * 100)|round(2) }}%</span>
+                </div>
+                <div class="stat-item">
+                    <span class="stat-label">5-Fold CV Mean Accuracy</span>
+                    <span class="stat-value">{{ (cv.mean_accuracy * 100)|round(2) }}%</span>
+                </div>
+                {% endif %}
+            </div>
+
+            {% if metrics and metrics.generated_at_utc %}
+            <p style="font-size: 0.9rem; opacity: 0.85;">
+                Metrics last updated: {{ metrics.generated_at_utc }}
+            </p>
+            {% else %}
+            <p style="font-size: 0.9rem; opacity: 0.85;">
+                Metrics file not found yet. Run `model.py` (or the retrain script) to generate `metrics.json`.
+            </p>
+            {% endif %}
+            
+            <a href="{{ url_for('index') }}" class="btn-primary">Back to Assessment</a>
+        </div>
+    </div>
+</body>
+</html>

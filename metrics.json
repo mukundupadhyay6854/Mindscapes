@@ -1,0 +1,13 @@
+{
+  "generated_at_utc": "2026-04-07T19:29:18.240772+00:00",
+  "holdout": {
+    "accuracy": 0.8095238095238095,
+    "precision": 0.80978817620039,
+    "recall": 0.8095238095238095,
+    "f1_score": 0.8094517822254634
+  },
+  "cross_validation": {
+    "n_splits": 5,
+    "mean_accuracy": 0.8265983684310377
+  }
+}

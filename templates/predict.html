@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='styles/predict.css')}}">
+    <title>Results - Mindscapes</title>
+</head>
+
+<body>
+    <!-- Floating Blobs Background -->
+    <div class="floating-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+    </div>
+
+    <div class="result-container">
+        <h1 class="title">Your Assessment Results</h1>
+
+        <div class="results">
+            {% if stress_score is not none and risk_level %}
+            <div class="stress-card risk-{{ risk_level|lower }}">
+                <div class="stress-header">
+                    <h4>Stress Score</h4>
+                    <span class="risk-pill">{{ risk_level }}</span>
+                </div>
+                <div class="stress-score">
+                    Stress Score: <strong>{{ stress_score }}</strong> / 100
+                </div>
+                <div class="stress-bar-container" role="img"
+                     aria-label="Stress score {{ stress_score }} out of 100, risk level {{ risk_level }}">
+                    <div class="stress-bar" style="--stress-width: {{ stress_score }}%;"></div>
+                </div>
+            </div>
+            {% endif %}
+
+            {% if prediction==0 %}
+            <div class="healthy">
+                <div class="healthy-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                    </svg>
+                </div>
+                <h3>You're Doing Well!</h3>
+                <p>Your mental health indicators show positive signs. Keep maintaining your well-being practices.</p>
+                
+                <div class="confidence-section">
+                    <h4>Assessment Confidence</h4>
+                    <div class="confidence-bar-container">
+                        <div class="confidence-bar" style="--confidence-width: 85%;"></div>
+                        <span class="confidence-value">85%</span>
+                    </div>
+                </div>
+            </div>
+
+            {% elif prediction==1 %}
+            <div class="nothealthy">
+                <div class="alert-icon">
+                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm1 15h-2v-2h2v2zm0-4h-2V7h2v6z"/>
+                    </svg>
+                </div>
+                <h3>Consider Seeking Support</h3>
+                <p>Based on your responses, it may be beneficial to speak with a mental health professional.</p>
+
+                <div class="confidence-section">
+                    <h4>Assessment Confidence</h4>
+                    <div class="confidence-bar-container">
+                        <div class="confidence-bar" style="--confidence-width: 78%;"></div>
+                        <span class="confidence-value">78%</span>
+                    </div>
+                </div>
+
+                {% if top_features %}
+                <div class="explainability">
+                    <h4>Key Contributing Factors</h4>
+                    <ul>
+                        {% for f in top_features %}
+                        <li>
+                            <span class="factor-name">{{ f.label }}</span>
+                            <span class="factor-percent">{{ f.importance_pct }}%</span>
+                        </li>
+                        {% endfor %}
+                    </ul>
+                </div>
+                {% endif %}
+                
+                <div class="doctor-info">
+                    <h4>Recommended Specialists</h4>
+                    <p style="color: var(--text-secondary); font-size: 0.9rem; margin-bottom: 1rem;">
+                        Our partner specialists at SRM Global Hospital are here to help:
+                    </p>
+                    
+                    <div class="doctor-card">
+                        <h5>Dr. Arul Saravanan</h5>
+                        <p class="qualification">MBBS, MD, DPM - Psychiatry Specialist</p>
+                        <p class="phone">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <a href="tel:+919644496444">+91 96444 96444</a>
+                        </p>
+                    </div>
+                    
+                    <div class="doctor-card">
+                        <h5>Dr. Ramya Rachel Jetty</h5>
+                        <p class="qualification">Mental Health & Wellness Specialist</p>
+                        <p class="phone">
+                            <svg width="16" height="16" fill="currentColor" viewBox="0 0 24 24">
+                                <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                            </svg>
+                            <a href="tel:+919644496444">+91 96444 96444</a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            {% endif %}
+
+            <div class="logout-container">
+                <a href="{{ url_for('index') }}" class="home-btn">Take Another Assessment</a>
+                <a href="{{ url_for('logout') }}" class="logout-btn">Sign Out</a>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const confidenceBars = document.querySelectorAll('.confidence-bar');
+            confidenceBars.forEach(bar => {
+                const width = getComputedStyle(bar).getPropertyValue('--confidence-width');
+                bar.style.setProperty('--confidence-width', width);
+            });
+        });
+    </script>
+</body>
+
+</html>

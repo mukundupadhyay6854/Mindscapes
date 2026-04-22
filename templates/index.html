@@ -1,0 +1,485 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="{{url_for('static', filename='styles/home.css')}}">
+    <title>Mindscapes - Mental Health Assessment</title>
+</head>
+
+<body>
+    <!-- Floating Blobs Background -->
+    <div class="floating-blobs">
+        <div class="blob blob-1"></div>
+        <div class="blob blob-2"></div>
+        <div class="blob blob-3"></div>
+        <div class="blob blob-4"></div>
+    </div>
+
+    <!-- Hero Section -->
+    <div class="main-content">
+        <div class="overlay">
+            <div class="overlay__inner">
+                <h1 class="overlay__title">
+                    Your Safe Space for Mental Wellness
+                </h1>
+                <p class="overlay__description">
+                    Mental health is a vital part of your overall well-being. Understanding your psychological 
+                    and emotional state helps you navigate life with greater awareness and resilience. 
+                    Take this confidential assessment to gain insights into your mental wellness journey.
+                </p>
+                <div class="overlay__btns">
+                    <button class="overlay__btn overlay__btn--colors">
+                        <a href="#form">
+                            Begin Assessment
+                        </a>
+                    </button>
+                </div>
+            </div>
+        </div>
+
+        <!-- Form Section -->
+        <div class="form" id="form">
+            <section class="impform">
+                <!-- Progress Indicator -->
+                <div class="progress-container" id="progressContainer">
+                    <div class="progress-ring">
+                        <svg width="80" height="80">
+                            <circle class="progress-bg" cx="40" cy="40" r="34"></circle>
+                            <circle class="progress-bar" cx="40" cy="40" r="34" 
+                                    stroke-dasharray="213.628" stroke-dashoffset="213.628" id="progressCircle"></circle>
+                        </svg>
+                        <span class="progress-text" id="progressText">0/18</span>
+                    </div>
+                    <span class="progress-label">Questions Answered</span>
+                </div>
+
+                <h2 class="titles">Mental Health Assessment</h2>
+                
+                <div class="slider-info">
+                    <h3>Response Guide</h3>
+                    <div class="mapping-info">
+                        <div class="frequency-mapping">
+                            <strong>Frequency Scale (1-4)</strong>
+                            <ul>
+                                <li>1 - Never</li>
+                                <li>2 - Rarely</li>
+                                <li>3 - Sometimes</li>
+                                <li>4 - Often</li>
+                            </ul>
+                        </div>
+                        <div class="difficulty-mapping">
+                            <strong>Difficulty Scale (1-5)</strong>
+                            <ul>
+                                <li>1 - Very easy</li>
+                                <li>2 - Somewhat easy</li>
+                                <li>3 - Neutral</li>
+                                <li>4 - Somewhat difficult</li>
+                                <li>5 - Very difficult</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+                
+                <form action="{{ url_for('predict') }}" method="POST" id="assessmentForm">
+
+                    <div class="input-container question-item" data-question="1">
+                        <label for="Gender">What is your gender?</label>
+                        <select name="Gender" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="1">Male</option>
+                            <option value="0">Female</option>
+                            <option value="2">Other</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="2">
+                        <label for="family_history">Do you have a family history of mental illness?</label>
+                        <select name="family_history" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="1">Yes</option>
+                            <option value="0">No</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="3">
+                        <label for="work_interfere">If you have a mental health condition, do you feel that it interferes with your work?</label>
+                        <div class="slider-container">
+                            <input type="range" id="work_interfere" name="work_interfere" min="1" max="4" value="1" step="1" required 
+                                   oninput="updateSliderLabel('work_interfere', 'work_interfere_label', 
+                                   {1: 'Never', 2: 'Rarely', 3: 'Sometimes', 4: 'Often'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="work_interfere_label" class="slider-label">Never</span>
+                                <input type="hidden" name="work_interfere_label" id="work_interfere_hidden" value="Never">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="4">
+                        <label for="anonymity">Is your anonymity protected if you seek mental health treatment?</label>
+                        <select name="anonymity" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Don't Know</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="5">
+                        <label for="leave">How easy is it for you to take medical leave for a mental health condition?</label>
+                        <div class="slider-container">
+                            <input type="range" id="leave" name="leave" min="1" max="5" value="1" step="1" required 
+                                   oninput="updateSliderLabel('leave', 'leave_label', 
+                                   {1: 'Very easy', 2: 'Somewhat easy', 3: 'Neutral', 4: 'Somewhat difficult', 5: 'Very difficult'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="leave_label" class="slider-label">Very easy</span>
+                                <input type="hidden" name="leave_label" id="leave_hidden" value="Very easy">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="6">
+                        <label for="mental_health_consequence">Would discussing mental health with your employer have negative consequences?</label>
+                        <select name="mental_health_consequence" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Maybe</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="6b">
+                        <label for="persistent_sadness">How often do you experience persistent sadness or low mood?</label>
+                        <div class="slider-container">
+                            <input type="range" id="persistent_sadness" name="persistent_sadness" min="1" max="5" value="3" step="1" required 
+                                   oninput="updateSliderLabel('persistent_sadness', 'persistent_sadness_label', 
+                                   {1: 'Never', 2: 'Rarely', 3: 'Sometimes', 4: 'Often', 5: 'Always'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="persistent_sadness_label" class="slider-label">Sometimes</span>
+                                <input type="hidden" name="persistent_sadness_label" id="persistent_sadness_hidden" value="Sometimes">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="6c">
+                        <label for="interest_loss">How often do you lose interest in activities you normally enjoy?</label>
+                        <div class="slider-container">
+                            <input type="range" id="interest_loss" name="interest_loss" min="1" max="5" value="3" step="1" required 
+                                   oninput="updateSliderLabel('interest_loss', 'interest_loss_label', 
+                                   {1: 'Never', 2: 'Rarely', 3: 'Sometimes', 4: 'Often', 5: 'Always'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="interest_loss_label" class="slider-label">Sometimes</span>
+                                <input type="hidden" name="interest_loss_label" id="interest_loss_hidden" value="Sometimes">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="6d">
+                        <label for="panic_attacks">How often do you experience panic attacks or sudden anxiety?</label>
+                        <div class="slider-container">
+                            <input type="range" id="panic_attacks" name="panic_attacks" min="1" max="5" value="3" step="1" required 
+                                   oninput="updateSliderLabel('panic_attacks', 'panic_attacks_label', 
+                                   {1: 'Never', 2: 'Rarely', 3: 'Sometimes', 4: 'Often', 5: 'Always'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="panic_attacks_label" class="slider-label">Sometimes</span>
+                                <input type="hidden" name="panic_attacks_label" id="panic_attacks_hidden" value="Sometimes">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="6e">
+                        <label for="self_harm_thoughts">How often do you have thoughts of self-harm or hopelessness?</label>
+                        <div class="slider-container">
+                            <input type="range" id="self_harm_thoughts" name="self_harm_thoughts" min="1" max="5" value="3" step="1" required 
+                                   oninput="updateSliderLabel('self_harm_thoughts', 'self_harm_thoughts_label', 
+                                   {1: 'Never', 2: 'Rarely', 3: 'Sometimes', 4: 'Often', 5: 'Always'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="self_harm_thoughts_label" class="slider-label">Sometimes</span>
+                                <input type="hidden" name="self_harm_thoughts_label" id="self_harm_thoughts_hidden" value="Sometimes">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="6f">
+                        <label for="appetite_change">How often do you experience significant changes in appetite?</label>
+                        <div class="slider-container">
+                            <input type="range" id="appetite_change" name="appetite_change" min="1" max="5" value="3" step="1" required 
+                                   oninput="updateSliderLabel('appetite_change', 'appetite_change_label', 
+                                   {1: 'Never', 2: 'Rarely', 3: 'Sometimes', 4: 'Often', 5: 'Always'}); updateProgress()">
+                            <div class="slider-wrapper">
+                                <span id="appetite_change_label" class="slider-label">Sometimes</span>
+                                <input type="hidden" name="appetite_change_label" id="appetite_change_hidden" value="Sometimes">
+                            </div>
+                            <div class="slider-ticks">
+                                <span>1</span><span>2</span><span>3</span><span>4</span><span>5</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="input-container question-item" data-question="13">
+                        <label for="coworkers">Would you discuss mental health issues with your coworkers?</label>
+                        <select name="coworkers" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="0">No</option>
+                            <option value="1">Some of them</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="14">
+                        <label for="supervisor">Would you discuss mental health issues with your supervisor?</label>
+                        <select name="supervisor" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="0">No</option>
+                            <option value="1">Some of them</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="15">
+                        <label for="mental_health_interview">Would you mention mental health in a job interview?</label>
+                        <select name="mental_health_interview" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Maybe</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="16">
+                        <label for="phys_health_interview">Would you mention physical health in a job interview?</label>
+                        <select name="phys_health_interview" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Maybe</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="17">
+                        <label for="mental_vs_physical">Does your employer take mental health as seriously as physical health?</label>
+                        <select name="mental_vs_physical" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Don't Know</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="18">
+                        <label for="obs_consequence">Have you observed negative consequences for coworkers with mental health conditions?</label>
+                        <select name="obs_consequence" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="1">Yes</option>
+                            <option value="0">No</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="19">
+                        <label for="benefits">Does your employer provide mental health benefits?</label>
+                        <select name="benefits" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Don't Know</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="20">
+                        <label for="care_options">Do you know the mental health care options your employer provides?</label>
+                        <select name="care_options" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="0">No</option>
+                            <option value="1">Not sure</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="21">
+                        <label for="wellness_program">Has your employer discussed mental health in a wellness program?</label>
+                        <select name="wellness_program" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Don't Know</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="22">
+                        <label for="seek_help">Does your employer provide resources to learn about mental health?</label>
+                        <select name="seek_help" required onchange="updateProgress()">
+                            <option disabled selected value="">Select your answer</option>
+                            <option value="2">Yes</option>
+                            <option value="1">No</option>
+                            <option value="0">Don't Know</option>
+                        </select>
+                    </div>
+
+                    <div class="input-container question-item" data-question="23">
+                        <label for="blood_sugar_level">Blood sugar level (most recent reading, mg/dL)</label>
+                        <input type="number" id="blood_sugar_level" name="blood_sugar_level" required
+                            min="70" max="180" step="1"
+                            placeholder="Blood sugar (mg/dL): 70–180"
+                            oninput="updateProgress()">
+                    </div>
+
+                    <div class="input-container question-item" data-question="24">
+                        <label for="blood_pressure_level">Blood pressure (systolic reading, mmHg)</label>
+                        <div class="sensor-row">
+                            <input type="number" id="blood_pressure_level" name="blood_pressure_level" required
+                                min="90" max="140" step="1"
+                                placeholder="Blood pressure (mmHg): 90–140"
+                                oninput="updateProgress()">
+                            <button type="button" class="sensor-btn" id="bpStartBtn" onclick="startBP()">
+                                Start Process
+                            </button>
+                        </div>
+                        <div class="sensor-status" id="bpStatus" aria-live="polite"></div>
+                    </div>
+
+                    <div class="submit">
+                        <input type="submit" value="Get My Results" onclick="return true" />
+                    </div>
+                </form>
+            </section>
+        </div>
+    </div>
+
+    <script>
+        const totalQuestions = 24;
+        const circumference = 2 * Math.PI * 34;
+        
+        function updateSliderLabel(sliderId, labelId, mapping) {
+            const slider = document.getElementById(sliderId);
+            const label = document.getElementById(labelId);
+            const hidden = document.getElementById(sliderId + '_hidden');
+            const value = parseInt(slider.value);
+            const labelText = mapping[value];
+            label.textContent = labelText;
+            if (hidden) {
+                hidden.value = labelText;
+            }
+        }
+        
+        function updateProgress() {
+            const form = document.getElementById('assessmentForm');
+            const selects = form.querySelectorAll('select');
+            let answered = 0;
+            
+            selects.forEach(select => {
+                if (select.value !== '') {
+                    answered++;
+                }
+            });
+            
+            // Add 5 for the symptom sliders (they always have a value)
+            answered += 5;
+
+            form.querySelectorAll('input[type="number"]').forEach(inp => {
+                const n = parseInt(inp.value, 10);
+                if (inp.value !== '' && !Number.isNaN(n)) {
+                    answered++;
+                }
+            });
+            
+            // Ensure we don't exceed total
+            answered = Math.min(answered, totalQuestions);
+            
+            // Update circular progress
+            const progressCircle = document.getElementById('progressCircle');
+            const progressText = document.getElementById('progressText');
+            
+            const progress = answered / totalQuestions;
+            const offset = circumference - (progress * circumference);
+            
+            progressCircle.style.strokeDashoffset = offset;
+            progressText.textContent = `${answered}/${totalQuestions}`;
+            
+            // Add animation class to recently changed question
+            const questions = document.querySelectorAll('.question-item');
+            questions.forEach(q => {
+                q.classList.remove('question-fade-in');
+            });
+        }
+        
+        // Initialize progress on load
+        document.addEventListener('DOMContentLoaded', function() {
+            updateProgress();
+            
+            // Add fade-in animation to questions as they scroll into view
+            const observer = new IntersectionObserver((entries) => {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.classList.add('question-fade-in');
+                    }
+                });
+            }, { threshold: 0.1 });
+            
+            document.querySelectorAll('.question-item').forEach(item => {
+                observer.observe(item);
+            });
+        });
+
+        async function startBP() {
+            const btn = document.getElementById('bpStartBtn');
+            const status = document.getElementById('bpStatus');
+            const input = document.getElementById('blood_pressure_level');
+            if (!btn || !status || !input) return;
+
+            btn.disabled = true;
+            status.textContent = "Place your finger on the sensor and wait 5–10 seconds.";
+
+            try {
+                const res = await fetch("{{ url_for('get_bp') }}", {
+                    method: "GET",
+                    headers: { "Accept": "application/json" },
+                });
+                if (!res.ok) {
+                    let msg = "Sensor measurement failed. Please try again.";
+                    try {
+                        const data = await res.json();
+                        if (data && data.error) msg = String(data.error);
+                    } catch {}
+                    throw new Error(msg);
+                }
+
+                const data = await res.json();
+                if (!data || typeof data.bp !== "number") {
+                    throw new Error("Invalid sensor response. Please try again.");
+                }
+
+                input.value = String(data.bp);
+                updateProgress();
+                status.textContent = "Measurement complete.";
+            } catch (err) {
+                const msg = err instanceof Error ? err.message : "Sensor not connected.";
+                status.textContent = "";
+                alert(msg);
+            } finally {
+                btn.disabled = false;
+            }
+        }
+    </script>
+</body>
+
+</html>
