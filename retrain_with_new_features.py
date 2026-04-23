@@ -75,30 +75,24 @@ for feature in df:
     elif feature in floatFeatures:
         df[feature] = df[feature].fillna(defaultFloat)
 
-# Gender normalization - Vectorized (Pandas 2.x compatible, no inplace=True)
-male_str = ["male", "m", "male-ish", "maile", "mal", "male (cis)", "make", "male ", "man", "msle", "mail", "malr", "cis man", "cis male"]
-female_str = ["cis female", "f", "female", "woman", "femake", "cis-female/femme", "femail"]
-trans_str = ["trans-female", "something kinda male?", "queer/she/they", "non-binary", "nah", "all", "enby", "fluid", "genderqueer", "androgyne", "agender", "male leaning androgynous", "guy (-ish) ^_^", "trans woman", "neuter", "female (trans)", "queer", "ostensibly male, unsure what that really means"]
+# Gender normalization
+df['Gender'] = df['Gender'].str.lower()
+male_str = [s.lower() for s in ["male", "m", "male-ish", "maile", "mal", "male (cis)", "make", "male ", "man","msle", "mail", "malr","cis man", "Cis Male", "cis male"]]
+trans_str = [s.lower() for s in ["trans-female", "something kinda male?", "queer/she/they", "non-binary","nah", "all", "enby", "fluid", "genderqueer", "androgyne", "agender", "male leaning androgynous", "guy (-ish) ^_^", "trans woman", "neuter", "female (trans)", "queer", "ostensibly male, unsure what that really means"]]
+female_str = [s.lower() for s in ["cis female", "f", "female", "woman",  "femake", "female ","cis-female/femme", "female (cis)", "femail"]]
 
-# Convert Gender to lowercase and map to categories
-df['Gender'] = df['Gender'].str.lower().map(
-    lambda x: 'male' if x in male_str
-    else 'female' if x in female_str
-    else 'trans' if x in trans_str
-    else x
-)
+df.loc[df['Gender'].isin(male_str), 'Gender'] = 'male'
+df.loc[df['Gender'].isin(female_str), 'Gender'] = 'female'
+df.loc[df['Gender'].isin(trans_str), 'Gender'] = 'trans'
 
-# Remove rows with unwanted gender values
-stk_list = ['a little about you', 'p']
+stk_list = [s.lower() for s in ['A little about you', 'p']]
 df = df[~df['Gender'].isin(stk_list)]
 
-# Handle Age column safely (Pandas 2.x compatible, no inplace=True)
+# Add Ranges to Age
 df['Age'] = df['Age'].fillna(df['Age'].median())
-
-# Clamp Age values to reasonable range
 median_age = df['Age'].median()
-df['Age'] = df['Age'].mask(df['Age'] < 18, median_age)
-df['Age'] = df['Age'].mask(df['Age'] > 120, median_age)
+df.loc[df['Age'] < 18, 'Age'] = median_age
+df.loc[df['Age'] > 120, 'Age'] = median_age
 
 df['age_range'] = pd.cut(df['Age'], [0,20,30,65,100], labels=["0-20", "21-30", "31-65", "66-100"], include_lowest=True)
 
